@@ -1,31 +1,56 @@
 'use client'
 
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useMemo, useRef, useState } from 'react'
 import Link from 'next/link'
 import ToolContent from './ToolContent'
 import { FOOTBALL_TEAMS, teamImageUrl } from '@/lib/teamData'
-import { rgbToHexValues, rgbToHslValues } from '@/lib/converters'
-import { useToast } from '@/components/ui/Toast'
+import { CRICKET_TEAMS, cricketImageUrl } from '@/lib/cricketData'
+import ImageColorWorkbench from './ImageColorWorkbench'
+import {
+  AlphabetFilter,
+  CheckIcon,
+  ReferenceHubHero,
+  SearchField,
+  letterOf,
+  useCopyValue,
+} from './ReferenceUi'
 
 interface TeamColorExplorerProps {
   title: string
   description: string
-}
-
-interface PickedColor {
-  r: number
-  g: number
-  b: number
-  hex: string
+  sport?: 'football' | 'cricket'
 }
 
 const PAGE_SIZE = 60
 
+const FOOTBALL_FEATURED_NAMES = ['Arsenal', 'Real Madrid', 'Barcelona', 'Manchester United', 'Bayern München', 'Liverpool', 'Chelsea', 'Juventus']
+const CRICKET_FEATURED_NAMES = ['India', 'Australia', 'England', 'Pakistan', 'Mumbai Indians', 'Chennai Super Kings', 'Royal Challengers Bangalore', 'Australia Women']
+
+function pickFeatured<T extends { name: string }>(teams: T[], names: string[]): T[] {
+  return names
+    .map(name => teams.find(team => team.name === name))
+    .filter((team): team is T => Boolean(team))
+}
+
+const FOOTBALL_FEATURED = pickFeatured(FOOTBALL_TEAMS, FOOTBALL_FEATURED_NAMES)
+const CRICKET_FEATURED = pickFeatured(CRICKET_TEAMS, CRICKET_FEATURED_NAMES)
+const FOOTBALL_TEAM_NAMES = FOOTBALL_TEAMS.map(team => team.name)
+const CRICKET_TEAM_NAMES = CRICKET_TEAMS.map(team => team.name)
+const FOOTBALL_TOTAL_COLORS = FOOTBALL_TEAMS.reduce((sum, team) => sum + team.colors.length, 0)
+const CRICKET_TOTAL_COLORS = CRICKET_TEAMS.reduce((sum, team) => sum + team.colors.length, 0)
+
 const HOW_TO_USE = [
-  'Search for your football club by name in the search box, or click any team crest to load it in the picker.',
+  'Search for your football club by name, filter by first letter, or click any team crest to load it in the picker.',
   'Click or drag anywhere on the crest image to sample an exact pixel color — HEX, RGB and HSL update instantly.',
-  'Copy any value from the picked color panel, or click the palette chips to copy the team color HEX codes.',
-  'Open the team’s dedicated color codes page to get RGB, HSL, HSV, CMYK values, CSS variables and ready-to-copy snippets.',
+  'Copy any value from the sampled color panel, copy the CSS variable, or click any palette card to copy its HEX code.',
+  'Open the team’s dedicated color codes page for RGB, HSL, HSV, CMYK values, CSS variables and ready-to-copy snippets.',
+]
+
+const CRICKET_HOW_TO_USE = [
+  'Search for your cricket team by name, filter by first letter, or click any team logo to load it in the picker.',
+  'Click or drag anywhere on the logo image to sample an exact pixel color — HEX, RGB and HSL update instantly.',
+  'Copy any value from the sampled color panel, copy the CSS variable, or click any palette card to copy its HEX code.',
+  'Open the team’s dedicated color codes page for RGB, HSL, HSV, CMYK values, CSS variables and ready-to-copy snippets.',
 ]
 
 const FAQ = [
@@ -47,358 +72,254 @@ const FAQ = [
   },
 ]
 
+const CRICKET_FAQ = [
+  {
+    q: 'How many cricket teams are in this color database?',
+    a: `This page includes logos and extracted color palettes for ${CRICKET_TEAMS.length.toLocaleString('en-US')} international and domestic cricket teams, with a dedicated color codes page for each one.`,
+  },
+  {
+    q: 'How are the cricket team colors extracted?',
+    a: 'Each palette is sampled directly from the team logo image. The most dominant opaque colors are grouped and listed with their HEX and RGB values, so the colors match the artwork.',
+  },
+  {
+    q: 'Can I pick a color from a team logo that is not listed in the palette?',
+    a: 'Yes. Click or drag on the team logo in the picker above. Any pixel color can be sampled and copied as HEX, RGB or HSL, including badge details and outlines.',
+  },
+  {
+    q: 'Are these official cricket team brand colors?',
+    a: 'The colors are extracted from the team logos shown on this page. Teams and boards sometimes use slightly different official brand guidelines, so use these as a practical reference for fan projects, design and CSS.',
+  },
+]
+
 const RELATED = [
   { name: 'Country Flag Colors', href: '/country-flag-colors/', description: 'Pick colors from flags of 200+ countries and territories' },
-  { name: 'Premier League Colors', href: '/premier-league-colors/', description: 'English Premier League club color schemes' },
   { name: 'FIFA Team Colors', href: '/fifa-team-colors/', description: 'National football team colors from around the world' },
+  { name: 'Premier League Colors', href: '/premier-league-colors/', description: 'English Premier League club color schemes' },
+  { name: 'NBA Team Colors', href: '/nba-team-colors/', description: 'Official NBA team color palettes' },
   { name: 'Image Color Picker', href: '/image-color-picker/', description: 'Upload any image and pick colors from its pixels' },
-  { name: 'Brand Colors Database', href: '/brand-colors-database/', description: 'Official brand color codes from top companies' },
   { name: 'Color Picker', href: '/color-picker/', description: 'Pick and fine-tune colors with a visual picker' },
 ]
 
-export default function TeamColorExplorer({ title, description }: TeamColorExplorerProps) {
-  const [selectedId, setSelectedId] = useState('8633')
+const CRICKET_RELATED = [
+  { name: 'All Football Team Colors', href: '/football-team-colors/', description: 'Browse colors and crests for 4,200+ football clubs and national teams' },
+  { name: 'Country Flag Colors', href: '/country-flag-colors/', description: 'Pick colors from flags of 200+ countries and territories' },
+  { name: 'FIFA Team Colors', href: '/fifa-team-colors/', description: 'National football team colors from around the world' },
+  { name: 'Image Color Picker', href: '/image-color-picker/', description: 'Upload any image and pick colors from its pixels' },
+  { name: 'Color Picker', href: '/color-picker/', description: 'Pick and fine-tune colors with a visual picker' },
+]
+
+export default function TeamColorExplorer({ title, description, sport = 'football' }: TeamColorExplorerProps) {
+  const isCricket = sport === 'cricket'
+  const teams = isCricket ? CRICKET_TEAMS : FOOTBALL_TEAMS
+  const featured = isCricket ? CRICKET_FEATURED : FOOTBALL_FEATURED
+  const teamNames = isCricket ? CRICKET_TEAM_NAMES : FOOTBALL_TEAM_NAMES
+  const totalColors = isCricket ? CRICKET_TOTAL_COLORS : FOOTBALL_TOTAL_COLORS
+  const sportLabel = isCricket ? 'cricket' : 'football'
+  const media = isCricket ? 'logo' : 'crest'
+  const MediaLabel = isCricket ? 'Logo' : 'Crest'
+  const imageUrl = (id: string) => (isCricket ? cricketImageUrl(id) : teamImageUrl(id))
+  const [selectedId, setSelectedId] = useState(isCricket ? 'india' : '8633')
   const [search, setSearch] = useState('')
+  const [letter, setLetter] = useState('ALL')
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE)
-  const [picked, setPicked] = useState<PickedColor | null>(null)
-  const [imageError, setImageError] = useState(false)
-  const [imageReady, setImageReady] = useState(false)
-  const [copiedValue, setCopiedValue] = useState('')
-  const canvasRef = useRef<HTMLCanvasElement>(null)
   const pickerRef = useRef<HTMLDivElement>(null)
-  const { addToast } = useToast()
+  const { copy, copiedKey } = useCopyValue()
 
   const selected = useMemo(
-    () => FOOTBALL_TEAMS.find(t => t.id === selectedId) ?? FOOTBALL_TEAMS[0],
-    [selectedId]
+    () => teams.find(team => team.id === selectedId) ?? teams[0],
+    [selectedId, teams]
   )
 
   const filtered = useMemo(() => {
     const q = search.trim().toLowerCase()
-    if (!q) return FOOTBALL_TEAMS
-    return FOOTBALL_TEAMS.filter(t => t.name.toLowerCase().includes(q) || t.id === q)
-  }, [search])
+    return teams.filter(team => {
+      if (letter !== 'ALL' && letterOf(team.name) !== letter) return false
+      if (!q) return true
+      return team.name.toLowerCase().includes(q) || team.id === q
+    })
+  }, [search, letter, teams])
 
   const visible = filtered.slice(0, visibleCount)
-
-  useEffect(() => {
-    const canvas = canvasRef.current
-    if (!canvas) return
-    let cancelled = false
-    const img = new Image()
-    img.crossOrigin = 'anonymous'
-    img.onload = () => {
-      if (cancelled) return
-      const maxDim = 192
-      const scale = Math.min(1, maxDim / Math.max(img.naturalWidth, img.naturalHeight))
-      canvas.width = Math.max(1, Math.round(img.naturalWidth * scale))
-      canvas.height = Math.max(1, Math.round(img.naturalHeight * scale))
-      const ctx = canvas.getContext('2d', { willReadFrequently: true })
-      if (!ctx) return
-      ctx.clearRect(0, 0, canvas.width, canvas.height)
-      ctx.drawImage(img, 0, 0, canvas.width, canvas.height)
-      setImageReady(true)
-    }
-    img.onerror = () => {
-      if (!cancelled) setImageError(true)
-    }
-    img.src = teamImageUrl(selectedId)
-    return () => { cancelled = true }
-  }, [selectedId])
-
-  const pickAt = useCallback((clientX: number, clientY: number) => {
-    const canvas = canvasRef.current
-    if (!canvas || !imageReady) return
-    const rect = canvas.getBoundingClientRect()
-    if (rect.width === 0 || rect.height === 0) return
-    const x = Math.floor(((clientX - rect.left) / rect.width) * canvas.width)
-    const y = Math.floor(((clientY - rect.top) / rect.height) * canvas.height)
-    const ctx = canvas.getContext('2d', { willReadFrequently: true })
-    if (!ctx || x < 0 || y < 0 || x >= canvas.width || y >= canvas.height) return
-    try {
-      const [r, g, b, a] = ctx.getImageData(x, y, 1, 1).data
-      if (a < 10) return
-      setPicked({ r, g, b, hex: rgbToHexValues(r, g, b) })
-    } catch {
-      addToast('Could not read the pixel color', 'error')
-    }
-  }, [imageReady, addToast])
-
-  const handleCopy = useCallback(async (value: string) => {
-    try {
-      await navigator.clipboard.writeText(value)
-      setCopiedValue(value)
-      addToast(`Copied ${value}`, 'success')
-      setTimeout(() => setCopiedValue(''), 1500)
-    } catch {
-      addToast('Failed to copy', 'error')
-    }
-  }, [addToast])
+  const hasFilters = search.trim() !== '' || letter !== 'ALL'
 
   const selectTeam = useCallback((id: string, scroll = false) => {
     setSelectedId(id)
-    setPicked(null)
-    setImageError(false)
-    setImageReady(false)
     if (scroll) pickerRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
   }, [])
 
-  const rgbValue = picked ? `rgb(${picked.r}, ${picked.g}, ${picked.b})` : ''
-  const hslValue = picked
-    ? (() => {
-        const [h, s, l] = rgbToHslValues(picked.r, picked.g, picked.b)
-        return `hsl(${Math.round(h)}, ${Math.round(s)}%, ${Math.round(l)}%)`
-      })()
-    : ''
+  const clearFilters = useCallback(() => {
+    setSearch('')
+    setLetter('ALL')
+    setVisibleCount(PAGE_SIZE)
+  }, [])
 
   return (
     <ToolContent
       title={title}
       description={description}
-      howToUse={HOW_TO_USE}
-      faq={FAQ}
-      relatedTools={RELATED}
+      howToUse={isCricket ? CRICKET_HOW_TO_USE : HOW_TO_USE}
+      faq={isCricket ? CRICKET_FAQ : FAQ}
+      relatedTools={isCricket ? CRICKET_RELATED : RELATED}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 animate-fade-in">
-        <div className="mb-8">
-          <h1 className="text-3xl font-bold text-slate-900 dark:text-white mb-3">{title}</h1>
-          <p className="text-slate-600 dark:text-slate-400 max-w-3xl">{description}</p>
+        <ReferenceHubHero
+          eyebrow={`Reference · ${isCricket ? 'Cricket Teams' : 'Football Teams'}`}
+          title={title}
+          description={description}
+          accent="rose"
+          stats={[
+            { value: teams.length.toLocaleString('en-US'), label: 'Teams indexed' },
+            { value: totalColors.toLocaleString('en-US'), label: 'Colors extracted' },
+            { value: '100%', label: 'Free & in-browser' },
+          ]}
+          images={featured.slice(0, 6).map(team => ({ src: imageUrl(team.id), alt: `${team.name} ${media}` }))}
+          media="crest"
+        />
+
+        <div className="relative z-10 -mt-5 mx-2 sm:mx-6 mb-9 rounded-2xl border border-slate-200 dark:border-slate-700 bg-white/95 dark:bg-slate-900/95 backdrop-blur shadow-xl shadow-slate-900/5 p-3 sm:p-4">
+          <div className="flex flex-col lg:flex-row lg:items-center gap-3">
+            <SearchField
+              className="flex-1"
+              value={search}
+              onChange={value => { setSearch(value); setVisibleCount(PAGE_SIZE) }}
+              placeholder={`Search ${teams.length.toLocaleString('en-US')} ${sportLabel} teams by name…`}
+              ariaLabel={`Search ${sportLabel} teams`}
+            />
+            <span className="text-xs font-medium text-slate-500 dark:text-slate-400 whitespace-nowrap px-1">
+              Showing <span className="font-semibold text-slate-700 dark:text-slate-200">{filtered.length.toLocaleString('en-US')}</span> of {teams.length.toLocaleString('en-US')} teams
+            </span>
+          </div>
+          <div className="mt-3 pt-3 border-t border-slate-100 dark:border-slate-800">
+            <AlphabetFilter
+              names={teamNames}
+              active={letter}
+              onChange={key => { setLetter(key); setVisibleCount(PAGE_SIZE) }}
+            />
+          </div>
         </div>
 
-        {/* Interactive team picker */}
-        <div
-          ref={pickerRef}
-          className="grid grid-cols-1 lg:grid-cols-5 gap-6 rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 p-5 sm:p-6 mb-10"
-        >
-          <div className="lg:col-span-3">
-            <div className="flex flex-wrap items-start justify-between gap-3 mb-3">
-              <div>
-                <h2 className="text-lg font-bold text-slate-900 dark:text-white">
-                  Pick Colors from {selected.name}&apos;s Crest
-                </h2>
-                <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
-                  Click or drag anywhere on the logo image to sample the exact color.
-                </p>
-              </div>
+        <div ref={pickerRef} className="scroll-mt-24 mb-10">
+          <ImageColorWorkbench
+            key={selected.id}
+            imageUrl={imageUrl(selected.id)}
+            imageAlt={`${selected.name} ${media}`}
+            title={`Pick Colors from the ${selected.name} ${MediaLabel}`}
+            description={`Click or drag anywhere on the team ${media} to sample the exact pixel color. Every sample updates HEX, RGB and HSL instantly.`}
+            colors={selected.colors}
+            media="crest"
+            cssPrefix={`team-${selected.id}`}
+            action={
               <Link
                 href={`/${selected.slug}/`}
                 prefetch={false}
-                className="text-xs font-medium text-rose-500 hover:text-rose-600 dark:hover:text-rose-400 whitespace-nowrap"
+                className="inline-flex items-center gap-1.5 rounded-xl bg-slate-900 dark:bg-white px-3.5 py-2 text-xs font-semibold text-white dark:text-slate-900 hover:bg-rose-500 dark:hover:bg-rose-500 dark:hover:text-white transition-colors whitespace-nowrap"
               >
-                {`View ${selected.name} color codes →`}
+                View {selected.name} color codes →
               </Link>
-            </div>
-
-            <div className="relative rounded-xl overflow-hidden bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 flex items-center justify-center">
-              {imageError ? (
-                <div className="p-10 text-center text-sm text-slate-500 dark:text-slate-400">
-                  Could not load the team logo.
-                  <a
-                    href={teamImageUrl(selectedId)}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="block mt-1 text-rose-500 hover:underline"
-                  >
-                    Open image in a new tab
-                  </a>
-                </div>
-              ) : (
-                <canvas
-                  ref={canvasRef}
-                  onPointerDown={e => {
-                    e.currentTarget.setPointerCapture(e.pointerId)
-                    pickAt(e.clientX, e.clientY)
-                  }}
-                  onPointerMove={e => {
-                    if (e.buttons === 1) pickAt(e.clientX, e.clientY)
-                  }}
-                  aria-label={`${selected.name} crest image. Click to pick a color.`}
-                  width={192}
-                  height={192}
-                  className={`w-[192px] h-[192px] max-w-full block touch-none ${imageReady ? 'cursor-crosshair' : 'opacity-0'}`}
-                />
-              )}
-              {!imageReady && !imageError && (
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <span className="text-xs text-slate-400 dark:text-slate-500 animate-pulse">Loading team logo…</span>
-                </div>
-              )}
-            </div>
-
-            {selected.colors.length > 0 && (
-              <div className="mt-4">
-                <div className="flex items-center justify-between mb-2">
-                  <span className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-                    {selected.name} Team Palette
-                  </span>
-                  <button
-                    onClick={() => handleCopy(selected.colors.map(c => c.hex).join(', '))}
-                    className="text-xs font-medium text-rose-500 hover:text-rose-600 dark:hover:text-rose-400"
-                  >
-                    Copy all colors
-                  </button>
-                </div>
-                <div className="flex flex-wrap gap-2">
-                  {selected.colors.map(color => (
-                    <button
-                      key={color.hex}
-                      onClick={() => handleCopy(color.hex)}
-                      title={`${color.name} — click to copy ${color.hex}`}
-                      className="group inline-flex items-center gap-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 pl-1.5 pr-2.5 py-1.5 hover:border-rose-300 dark:hover:border-rose-600 transition-colors"
-                    >
-                      <span
-                        className="w-5 h-5 rounded-md border border-black/10"
-                        style={{ backgroundColor: color.hex }}
-                      />
-                      <span className="text-left leading-tight">
-                        <span className="block text-[11px] font-mono text-slate-700 dark:text-slate-200">{color.hex}</span>
-                        <span className="block text-[10px] text-slate-400 dark:text-slate-500">{color.name}</span>
-                      </span>
-                    </button>
-                  ))}
-                </div>
-              </div>
-            )}
-          </div>
-
-          {/* Picked color panel */}
-          <div className="lg:col-span-2 flex flex-col gap-3">
-            <div className="rounded-xl border border-slate-200 dark:border-slate-700 overflow-hidden flex-1 flex">
-              <div
-                className="w-full min-h-[180px] flex items-end justify-between p-3 transition-colors"
-                style={{ backgroundColor: picked ? picked.hex : '#f1f5f9' }}
-              >
-                {picked ? (
-                  <span className="font-mono text-sm font-semibold text-white mix-blend-difference">
-                    {picked.hex}
-                  </span>
-                ) : (
-                  <span className="text-xs text-slate-400 dark:text-slate-500">
-                    Picked color appears here
-                  </span>
-                )}
-              </div>
-            </div>
-
-            <div className="space-y-2">
-              {[
-                { label: 'HEX', value: picked?.hex ?? '—' },
-                { label: 'RGB', value: rgbValue || '—' },
-                { label: 'HSL', value: hslValue || '—' },
-              ].map(row => (
-                <div
-                  key={row.label}
-                  className="flex items-center justify-between gap-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/50 px-3 py-2"
-                >
-                  <span className="text-[10px] font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500 w-8">
-                    {row.label}
-                  </span>
-                  <span className="flex-1 text-xs font-mono text-slate-700 dark:text-slate-200 truncate">
-                    {row.value}
-                  </span>
-                  <button
-                    onClick={() => row.value !== '—' && handleCopy(row.value)}
-                    disabled={row.value === '—'}
-                    className="text-xs font-medium text-rose-500 hover:text-rose-600 disabled:text-slate-300 dark:disabled:text-slate-600 disabled:cursor-not-allowed"
-                  >
-                    {copiedValue === row.value ? 'Copied' : 'Copy'}
-                  </button>
-                </div>
-              ))}
-            </div>
-            {picked && (
-              <p className="text-[11px] text-slate-400 dark:text-slate-500">
-                Sampled directly from the {selected.name} crest image at pixel level.
-              </p>
-            )}
-          </div>
+            }
+            hint={`Sampled directly from the ${selected.name} ${media}. Open the dedicated page for HSV, CMYK, CSS variables and shareable snippets.`}
+          />
         </div>
 
-        {/* Search all teams */}
-        <div className="flex flex-col sm:flex-row gap-3 mb-5">
-          <div className="relative flex-1">
-            <svg className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
-            </svg>
-            <input
-              type="text"
-              value={search}
-              onChange={e => {
-                setSearch(e.target.value)
-                setVisibleCount(PAGE_SIZE)
-              }}
-              placeholder={`Search ${FOOTBALL_TEAMS.length.toLocaleString('en-US')} football teams...`}
-              aria-label="Search football teams"
-              className="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-sm text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-rose-500/30 focus:border-rose-500 transition-all"
-            />
+        <div className="flex flex-wrap items-end justify-between gap-3 mb-4">
+          <div>
+            <h2 className="text-xl sm:text-2xl font-bold tracking-tight text-slate-900 dark:text-white">Browse all {sportLabel} team colors</h2>
+            <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">Select any {media} to load it in the picker above, or open its dedicated color codes page.</p>
           </div>
-          <span className="text-xs text-slate-400 dark:text-slate-500 self-center whitespace-nowrap">
-            {filtered.length.toLocaleString('en-US')} of {FOOTBALL_TEAMS.length.toLocaleString('en-US')} teams
-          </span>
+          {hasFilters && (
+            <button
+              onClick={clearFilters}
+              className="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-3.5 py-2 text-xs font-semibold text-slate-600 dark:text-slate-300 hover:border-rose-300 dark:hover:border-rose-700 hover:text-rose-600 dark:hover:text-rose-400 transition-colors cursor-pointer"
+            >
+              Clear filters
+            </button>
+          )}
         </div>
 
         {filtered.length === 0 ? (
-          <p className="text-center py-12 text-sm text-slate-500 dark:text-slate-400">
-            No teams match &ldquo;{search}&rdquo;. Try a club name or team ID.
-          </p>
+          <div className="rounded-2xl border border-dashed border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 py-16 px-6 text-center">
+            <p className="text-sm font-semibold text-slate-700 dark:text-slate-200">No teams match your filters</p>
+            <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+              {search.trim() ? `Nothing found for “${search.trim()}”. ` : ''}Try another club name or clear the letter filter.
+            </p>
+            <button
+              onClick={clearFilters}
+              className="mt-4 rounded-xl bg-rose-500 hover:bg-rose-600 px-4 py-2 text-sm font-semibold text-white transition-colors cursor-pointer"
+            >
+              Show all teams
+            </button>
+          </div>
         ) : (
           <>
-            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-3">
               {visible.map(team => {
                 const isActive = team.id === selectedId
                 return (
                   <div
                     key={team.id}
-                    className={`group rounded-xl border bg-white dark:bg-slate-900 overflow-hidden transition-all ${
+                    className={`group relative rounded-2xl border bg-white dark:bg-slate-900 overflow-hidden transition-all flex flex-col ${
                       isActive
-                        ? 'border-rose-400 dark:border-rose-500 ring-1 ring-rose-400/40'
-                        : 'border-slate-200 dark:border-slate-700 hover:border-rose-300 dark:hover:border-rose-700 hover:shadow-sm'
+                        ? 'border-rose-400 dark:border-rose-500 ring-2 ring-rose-400/25 shadow-md'
+                        : 'border-slate-200 dark:border-slate-700 hover:border-rose-300 dark:hover:border-rose-700 hover:shadow-lg hover:-translate-y-0.5'
                     }`}
                   >
-                    <button
-                      onClick={() => selectTeam(team.id, true)}
-                      className="block w-full text-left"
-                      aria-label={`Pick colors from ${team.name} crest`}
-                    >
-                      <div className="aspect-square bg-white dark:bg-slate-800 flex items-center justify-center overflow-hidden p-3">
+                    <div className="relative aspect-square overflow-hidden bg-gradient-to-br from-slate-50 to-slate-100 dark:from-slate-800 dark:to-slate-800/60">
+                      <button
+                        onClick={() => selectTeam(team.id, true)}
+                        className="absolute inset-0 flex items-center justify-center p-4 cursor-pointer"
+                        aria-label={`Pick colors from the ${team.name} ${media}`}
+                      >
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img
-                          src={teamImageUrl(team.id)}
-                          alt={`${team.name} logo`}
+                          src={imageUrl(team.id)}
+                          alt={`${team.name} ${media}`}
                           loading="lazy"
                           decoding="async"
                           width={192}
                           height={192}
-                          className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-200"
+                          className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
                         />
-                      </div>
-                      <div className="px-2.5 pt-2 pb-1 flex items-center justify-between gap-1">
-                        <span className="text-xs font-semibold text-slate-700 dark:text-slate-200 truncate">
+                        <span className="absolute bottom-2 right-2 translate-y-1 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all rounded-full bg-slate-900/85 backdrop-blur px-2.5 py-1 text-[10px] font-semibold text-white">
+                          Pick colors
+                        </span>
+                      </button>
+                      {isActive && (
+                        <span className="pointer-events-none absolute top-2 left-2 z-10 inline-flex items-center gap-1 rounded-full bg-rose-500 px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider text-white shadow-sm">
+                          Selected
+                        </span>
+                      )}
+                    </div>
+                    <div className="px-3 pt-2.5 pb-2">
+                      <button onClick={() => selectTeam(team.id, true)} className="block w-full text-left cursor-pointer">
+                        <span className="block truncate text-sm font-semibold text-slate-800 dark:text-slate-100 group-hover:text-rose-500 transition-colors">
                           {team.name}
                         </span>
-                        <span className="text-[10px] text-rose-500 opacity-0 group-hover:opacity-100 transition-opacity shrink-0">
-                          Pick →
-                        </span>
+                      </button>
+                      <div className="mt-2 flex items-center gap-1.5">
+                        {team.colors.slice(0, 5).map(color => (
+                          <button
+                            key={color.hex}
+                            onClick={() => copy(color.hex, `${color.name} ${color.hex}`)}
+                            title={`Copy ${color.name} ${color.hex}`}
+                            aria-label={`Copy ${color.name} ${color.hex}`}
+                            className="h-4 w-4 rounded-full ring-1 ring-black/10 dark:ring-white/20 transition-transform hover:scale-125 cursor-pointer"
+                            style={{ backgroundColor: color.hex }}
+                          />
+                        ))}
+                        {team.colors.length > 5 && (
+                          <span className="text-[10px] font-medium text-slate-400 dark:text-slate-500">+{team.colors.length - 5}</span>
+                        )}
+                        {copiedKey === `${team.colors[0]?.name} ${team.colors[0]?.hex}` && (
+                          <CheckIcon className="w-3 h-3 text-emerald-500" />
+                        )}
                       </div>
-                    </button>
-                    <div className="flex items-center gap-1 px-2.5 pb-2 pt-1">
-                      {team.colors.slice(0, 5).map(color => (
-                        <button
-                          key={color.hex}
-                          onClick={() => handleCopy(color.hex)}
-                          title={`Copy ${color.hex} (${color.name})`}
-                          aria-label={`Copy ${color.name} ${color.hex}`}
-                          className="w-5 h-5 rounded-md border border-black/10 hover:scale-110 transition-transform"
-                          style={{ backgroundColor: color.hex }}
-                        />
-                      ))}
                     </div>
                     <Link
                       href={`/${team.slug}/`}
                       prefetch={false}
-                      className="block border-t border-slate-100 dark:border-slate-800 px-2.5 py-1.5 text-center text-[10px] font-medium text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-500/10 transition-colors"
+                      className="mt-auto flex items-center justify-between border-t border-slate-100 dark:border-slate-800 px-3 py-2 text-[11px] font-semibold text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-500/10 transition-colors"
                     >
-                      {`View ${team.name} color codes →`}
+                      Color codes <span aria-hidden="true">→</span>
                     </Link>
                   </div>
                 )
@@ -406,12 +327,15 @@ export default function TeamColorExplorer({ title, description }: TeamColorExplo
             </div>
 
             {visibleCount < filtered.length && (
-              <div className="text-center mt-6">
+              <div className="text-center mt-7">
                 <button
-                  onClick={() => setVisibleCount(c => c + PAGE_SIZE)}
-                  className="px-5 py-2.5 rounded-xl bg-rose-500 hover:bg-rose-600 text-white text-sm font-semibold transition-colors"
+                  onClick={() => setVisibleCount(count => count + PAGE_SIZE)}
+                  className="inline-flex items-center gap-2 rounded-xl bg-slate-900 dark:bg-white px-5 py-2.5 text-sm font-semibold text-white dark:text-slate-900 hover:bg-rose-500 dark:hover:bg-rose-500 dark:hover:text-white transition-colors cursor-pointer"
                 >
-                  Load more teams ({(filtered.length - visibleCount).toLocaleString('en-US')} remaining)
+                  Load more teams
+                  <span className="rounded-full bg-white/15 dark:bg-slate-900/10 px-2 py-0.5 text-[11px] font-bold tabular-nums">
+                    {(filtered.length - visibleCount).toLocaleString('en-US')} left
+                  </span>
                 </button>
               </div>
             )}

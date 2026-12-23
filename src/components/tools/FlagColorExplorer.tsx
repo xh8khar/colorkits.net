@@ -1,13 +1,20 @@
 'use client'
 
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useMemo, useRef, useState } from 'react'
 import Link from 'next/link'
 import ToolContent from './ToolContent'
 import type { ToolContent as ToolContentData } from '@/lib/toolContent'
-import { FLAG_COUNTRIES, flagImageUrl } from '@/lib/flagData'
+import { FLAG_COUNTRIES, flagImageUrl, type FlagCountry } from '@/lib/flagData'
 import { flagCountryPath } from '@/lib/flagSlugs'
-import { rgbToHexValues, rgbToHslValues } from '@/lib/converters'
-import { useToast } from '@/components/ui/Toast'
+import ImageColorWorkbench from './ImageColorWorkbench'
+import {
+  AlphabetFilter,
+  CheckIcon,
+  ReferenceHubHero,
+  SearchField,
+  letterOf,
+  useCopyValue,
+} from './ReferenceUi'
 
 interface FlagColorExplorerProps {
   title: string
@@ -15,298 +22,137 @@ interface FlagColorExplorerProps {
   content: ToolContentData
 }
 
-interface PickedColor {
-  r: number
-  g: number
-  b: number
-  hex: string
+const FEATURED_NAMES = ['Brazil', 'USA', 'Japan', 'France', 'Germany', 'India']
+
+function pickFeatured(names: string[]): FlagCountry[] {
+  return names
+    .map(name => FLAG_COUNTRIES.find(country => country.name === name))
+    .filter((country): country is FlagCountry => Boolean(country))
 }
 
-function toHex(r: number, g: number, b: number): string {
-  return rgbToHexValues(r, g, b)
-}
+const FEATURED = pickFeatured(FEATURED_NAMES)
+const COUNTRY_NAMES = FLAG_COUNTRIES.map(country => country.name)
+const TOTAL_COLORS = FLAG_COUNTRIES.reduce((sum, country) => sum + country.colors.length, 0)
 
 export default function FlagColorExplorer({ title, description, content }: FlagColorExplorerProps) {
   const [selectedId, setSelectedId] = useState(FLAG_COUNTRIES[0].id)
   const [search, setSearch] = useState('')
-  const [picked, setPicked] = useState<PickedColor | null>(null)
-  const [imageError, setImageError] = useState(false)
-  const [imageReady, setImageReady] = useState(false)
-  const [copiedValue, setCopiedValue] = useState('')
-  const canvasRef = useRef<HTMLCanvasElement>(null)
+  const [letter, setLetter] = useState('ALL')
   const pickerRef = useRef<HTMLDivElement>(null)
-  const { addToast } = useToast()
+  const { copy, copiedKey } = useCopyValue()
 
   const selected = useMemo(
-    () => FLAG_COUNTRIES.find(c => c.id === selectedId) ?? FLAG_COUNTRIES[0],
+    () => FLAG_COUNTRIES.find(country => country.id === selectedId) ?? FLAG_COUNTRIES[0],
     [selectedId]
   )
 
   const filtered = useMemo(() => {
     const q = search.trim().toLowerCase()
-    if (!q) return FLAG_COUNTRIES
-    return FLAG_COUNTRIES.filter(
-      c => c.name.toLowerCase().includes(q) || c.id.replace(/_/g, ' ').includes(q)
-    )
-  }, [search])
+    return FLAG_COUNTRIES.filter(country => {
+      if (letter !== 'ALL' && letterOf(country.name) !== letter) return false
+      if (!q) return true
+      return country.name.toLowerCase().includes(q) || country.id.replace(/_/g, ' ').includes(q)
+    })
+  }, [search, letter])
 
-  useEffect(() => {
-    const canvas = canvasRef.current
-    if (!canvas) return
-    let cancelled = false
-    const img = new Image()
-    img.crossOrigin = 'anonymous'
-    img.onload = () => {
-      if (cancelled) return
-      const maxDim = 600
-      const scale = Math.min(1, maxDim / Math.max(img.naturalWidth, img.naturalHeight))
-      canvas.width = Math.round(img.naturalWidth * scale)
-      canvas.height = Math.round(img.naturalHeight * scale)
-      const ctx = canvas.getContext('2d', { willReadFrequently: true })
-      if (!ctx) return
-      ctx.clearRect(0, 0, canvas.width, canvas.height)
-      ctx.drawImage(img, 0, 0, canvas.width, canvas.height)
-      setImageReady(true)
-    }
-    img.onerror = () => {
-      if (!cancelled) setImageError(true)
-    }
-    img.src = flagImageUrl(selectedId)
-    return () => { cancelled = true }
-  }, [selectedId])
-
-  const pickAt = useCallback((clientX: number, clientY: number) => {
-    const canvas = canvasRef.current
-    if (!canvas || !imageReady) return
-    const rect = canvas.getBoundingClientRect()
-    if (rect.width === 0 || rect.height === 0) return
-    const x = Math.floor(((clientX - rect.left) / rect.width) * canvas.width)
-    const y = Math.floor(((clientY - rect.top) / rect.height) * canvas.height)
-    const ctx = canvas.getContext('2d', { willReadFrequently: true })
-    if (!ctx || x < 0 || y < 0 || x >= canvas.width || y >= canvas.height) return
-    try {
-      const [r, g, b, a] = ctx.getImageData(x, y, 1, 1).data
-      if (a < 10) return
-      setPicked({ r, g, b, hex: toHex(r, g, b) })
-    } catch {
-      addToast('Could not read the pixel color', 'error')
-    }
-  }, [imageReady, addToast])
-
-  const handleCopy = useCallback(async (value: string) => {
-    try {
-      await navigator.clipboard.writeText(value)
-      setCopiedValue(value)
-      addToast(`Copied ${value}`, 'success')
-      setTimeout(() => setCopiedValue(''), 1500)
-    } catch {
-      addToast('Failed to copy', 'error')
-    }
-  }, [addToast])
+  const hasFilters = search.trim() !== '' || letter !== 'ALL'
 
   const selectFlag = useCallback((id: string, scroll = false) => {
     setSelectedId(id)
-    setPicked(null)
-    setImageError(false)
-    setImageReady(false)
-    if (scroll) {
-      setSearch('')
-      pickerRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
-    }
+    if (scroll) pickerRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
   }, [])
 
-  const rgbValue = picked ? `rgb(${picked.r}, ${picked.g}, ${picked.b})` : ''
-  const hslValue = picked
-    ? (() => {
-        const [h, s, l] = rgbToHslValues(picked.r, picked.g, picked.b)
-        return `hsl(${Math.round(h)}, ${Math.round(s)}%, ${Math.round(l)}%)`
-      })()
-    : ''
+  const clearFilters = useCallback(() => {
+    setSearch('')
+    setLetter('ALL')
+  }, [])
 
   return (
     <ToolContent title={title} description={description} howToUse={content.howToUse} faq={content.faq} relatedTools={content.relatedTools}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 animate-fade-in">
-        <div className="mb-8">
-          <h1 className="text-3xl font-bold text-slate-900 dark:text-white mb-3">{title}</h1>
-          <p className="text-slate-600 dark:text-slate-400 max-w-3xl">{description}</p>
-        </div>
+        <ReferenceHubHero
+          eyebrow="Reference · Country Flags"
+          title={title}
+          description={description}
+          accent="indigo"
+          stats={[
+            { value: FLAG_COUNTRIES.length.toLocaleString('en-US'), label: 'Flags indexed' },
+            { value: TOTAL_COLORS.toLocaleString('en-US'), label: 'Colors extracted' },
+            { value: '100%', label: 'Free & in-browser' },
+          ]}
+          images={FEATURED.map(country => ({ src: flagImageUrl(country.id), alt: `Flag of ${country.name}` }))}
+          media="flag"
+        />
 
-        {/* Interactive flag color picker */}
-        <div
-          ref={pickerRef}
-          className="grid grid-cols-1 lg:grid-cols-5 gap-6 rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 p-5 sm:p-6 mb-10"
-        >
-          <div className="lg:col-span-3">
-            <div className="flex flex-wrap items-center justify-between gap-3 mb-3">
-              <div>
-                <h2 className="text-lg font-bold text-slate-900 dark:text-white">
-                  Pick Colors from {selected.name}&apos;s Flag
-                </h2>
-                <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
-                  Click or drag anywhere on the flag image to sample the exact color.
-                </p>
-              </div>
-              <label className="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
-                <span className="sr-only">Choose a country</span>
-                <select
-                  value={selectedId}
-                  onChange={e => selectFlag(e.target.value)}
-                  className="rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-1.5 text-sm text-slate-700 dark:text-slate-200 focus:outline-none focus:ring-2 focus:ring-rose-500/30"
-                >
-                  {FLAG_COUNTRIES.map(c => (
-                    <option key={c.id} value={c.id}>{c.name}</option>
-                  ))}
-                </select>
-              </label>
-            </div>
-
-            <div className="relative rounded-xl overflow-hidden bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 flex items-center justify-center">
-              {imageError ? (
-                <div className="p-10 text-center text-sm text-slate-500 dark:text-slate-400">
-                  Could not load the flag image.
-                  <a
-                    href={flagImageUrl(selectedId)}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="block mt-1 text-rose-500 hover:underline"
-                  >
-                    Open image in a new tab
-                  </a>
-                </div>
-              ) : (
-                <canvas
-                  ref={canvasRef}
-                  onPointerDown={e => {
-                    e.currentTarget.setPointerCapture(e.pointerId)
-                    pickAt(e.clientX, e.clientY)
-                  }}
-                  onPointerMove={e => {
-                    if (e.buttons === 1) pickAt(e.clientX, e.clientY)
-                  }}
-                  aria-label={`${selected.name} flag image. Click to pick a color.`}
-                  className={`w-full max-w-[420px] h-auto block touch-none ${imageReady ? 'cursor-crosshair' : 'opacity-0'}`}
-                />
-              )}
-              {!imageReady && !imageError && (
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <span className="text-xs text-slate-400 dark:text-slate-500 animate-pulse">Loading flag image…</span>
-                </div>
-              )}
-            </div>
-
-            {selected.colors.length > 0 && (
-              <div className="mt-4">
-                <div className="flex items-center justify-between mb-2">
-                  <span className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-                    Flag Palette
-                  </span>
-                  <button
-                    onClick={() => handleCopy(selected.colors.map(c => c.hex).join(', '))}
-                    className="text-xs font-medium text-rose-500 hover:text-rose-600 dark:hover:text-rose-400"
-                  >
-                    Copy all colors
-                  </button>
-                </div>
-                <div className="flex flex-wrap gap-2">
-                  {selected.colors.map(color => (
-                    <button
-                      key={color.hex}
-                      onClick={() => handleCopy(color.hex)}
-                      title={`${color.name} — click to copy ${color.hex}`}
-                      className="group inline-flex items-center gap-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 pl-1.5 pr-2.5 py-1.5 hover:border-rose-300 dark:hover:border-rose-600 transition-colors"
-                    >
-                      <span
-                        className="w-5 h-5 rounded-md border border-black/10"
-                        style={{ backgroundColor: color.hex }}
-                      />
-                      <span className="text-left leading-tight">
-                        <span className="block text-[11px] font-mono text-slate-700 dark:text-slate-200">{color.hex}</span>
-                        <span className="block text-[10px] text-slate-400 dark:text-slate-500">{color.name}</span>
-                      </span>
-                    </button>
-                  ))}
-                </div>
-              </div>
-            )}
-          </div>
-
-          {/* Picked color panel */}
-          <div className="lg:col-span-2 flex flex-col gap-3">
-            <div className="rounded-xl border border-slate-200 dark:border-slate-700 overflow-hidden flex-1 flex">
-              <div
-                className="w-full min-h-[180px] flex items-end justify-between p-3 transition-colors"
-                style={{ backgroundColor: picked ? picked.hex : '#f1f5f9' }}
-              >
-                {picked ? (
-                  <span className="font-mono text-sm font-semibold text-white mix-blend-difference">
-                    {picked.hex}
-                  </span>
-                ) : (
-                  <span className="text-xs text-slate-400 dark:text-slate-500">
-                    Picked color appears here
-                  </span>
-                )}
-              </div>
-            </div>
-
-            <div className="space-y-2">
-              {[
-                { label: 'HEX', value: picked?.hex ?? '—' },
-                { label: 'RGB', value: rgbValue || '—' },
-                { label: 'HSL', value: hslValue || '—' },
-              ].map(row => (
-                <div
-                  key={row.label}
-                  className="flex items-center justify-between gap-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/50 px-3 py-2"
-                >
-                  <span className="text-[10px] font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500 w-8">
-                    {row.label}
-                  </span>
-                  <span className="flex-1 text-xs font-mono text-slate-700 dark:text-slate-200 truncate">
-                    {row.value}
-                  </span>
-                  <button
-                    onClick={() => row.value !== '—' && handleCopy(row.value)}
-                    disabled={row.value === '—'}
-                    className="text-xs font-medium text-rose-500 hover:text-rose-600 disabled:text-slate-300 dark:disabled:text-slate-600 disabled:cursor-not-allowed"
-                  >
-                    {copiedValue === row.value ? 'Copied' : 'Copy'}
-                  </button>
-                </div>
-              ))}
-            </div>
-            {picked && (
-              <p className="text-[11px] text-slate-400 dark:text-slate-500">
-                Sampled directly from the {selected.name} flag image at pixel level — colors are exact to the source file.
-              </p>
-            )}
-          </div>
-        </div>
-
-        {/* Search all flags */}
-        <div className="flex flex-col sm:flex-row gap-3 mb-5">
-          <div className="relative flex-1">
-            <svg className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
-            </svg>
-            <input
-              type="text"
+        <div className="relative z-10 -mt-5 mx-2 sm:mx-6 mb-9 rounded-2xl border border-slate-200 dark:border-slate-700 bg-white/95 dark:bg-slate-900/95 backdrop-blur shadow-xl shadow-slate-900/5 p-3 sm:p-4">
+          <div className="flex flex-col lg:flex-row lg:items-center gap-3">
+            <SearchField
+              className="flex-1"
               value={search}
-              onChange={e => setSearch(e.target.value)}
-              placeholder={`Search ${FLAG_COUNTRIES.length} countries and territories...`}
-              aria-label="Search countries"
-              className="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-sm text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-rose-500/30 focus:border-rose-500 transition-all"
+              onChange={setSearch}
+              placeholder={`Search ${FLAG_COUNTRIES.length} countries and territories…`}
+              ariaLabel="Search countries"
             />
+            <span className="text-xs font-medium text-slate-500 dark:text-slate-400 whitespace-nowrap px-1">
+              Showing <span className="font-semibold text-slate-700 dark:text-slate-200">{filtered.length}</span> of {FLAG_COUNTRIES.length} flags
+            </span>
           </div>
-          <span className="text-xs text-slate-400 dark:text-slate-500 self-center whitespace-nowrap">
-            {filtered.length} of {FLAG_COUNTRIES.length} flags
-          </span>
+          <div className="mt-3 pt-3 border-t border-slate-100 dark:border-slate-800">
+            <AlphabetFilter names={COUNTRY_NAMES} active={letter} onChange={setLetter} />
+          </div>
+        </div>
+
+        <div ref={pickerRef} className="scroll-mt-24 mb-10">
+          <ImageColorWorkbench
+            key={selected.id}
+            imageUrl={flagImageUrl(selected.id)}
+            imageAlt={`Flag of ${selected.name}`}
+            title={`Pick Colors from the ${selected.name} Flag`}
+            description="Click or drag anywhere on the flag image to sample the exact pixel color. Every sample updates HEX, RGB and HSL instantly."
+            colors={selected.colors}
+            media="flag"
+            cssPrefix={`flag-${selected.id}`}
+            action={
+              <Link
+                href={flagCountryPath(selected.id)}
+                prefetch={false}
+                className="inline-flex items-center gap-1.5 rounded-xl bg-slate-900 dark:bg-white px-3.5 py-2 text-xs font-semibold text-white dark:text-slate-900 hover:bg-rose-500 dark:hover:bg-rose-500 dark:hover:text-white transition-colors whitespace-nowrap"
+              >
+                View {selected.name} flag codes →
+              </Link>
+            }
+            hint={`Sampled directly from the ${selected.name} flag artwork. Colors are exact to the source image file shown above.`}
+          />
+        </div>
+
+        <div className="flex flex-wrap items-end justify-between gap-3 mb-4">
+          <div>
+            <h2 className="text-xl sm:text-2xl font-bold tracking-tight text-slate-900 dark:text-white">Browse all country flag colors</h2>
+            <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">Select any flag to load it in the picker above, or open its dedicated flag color codes page.</p>
+          </div>
+          {hasFilters && (
+            <button
+              onClick={clearFilters}
+              className="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-3.5 py-2 text-xs font-semibold text-slate-600 dark:text-slate-300 hover:border-rose-300 dark:hover:border-rose-700 hover:text-rose-600 dark:hover:text-rose-400 transition-colors cursor-pointer"
+            >
+              Clear filters
+            </button>
+          )}
         </div>
 
         {filtered.length === 0 ? (
-          <p className="text-center py-12 text-sm text-slate-500 dark:text-slate-400">
-            No flags match &ldquo;{search}&rdquo;. Try a country or territory name.
-          </p>
+          <div className="rounded-2xl border border-dashed border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 py-16 px-6 text-center">
+            <p className="text-sm font-semibold text-slate-700 dark:text-slate-200">No flags match your filters</p>
+            <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+              {search.trim() ? `Nothing found for “${search.trim()}”. ` : ''}Try another country or territory name.
+            </p>
+            <button
+              onClick={clearFilters}
+              className="mt-4 rounded-xl bg-rose-500 hover:bg-rose-600 px-4 py-2 text-sm font-semibold text-white transition-colors cursor-pointer"
+            >
+              Show all flags
+            </button>
+          </div>
         ) : (
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3">
             {filtered.map(country => {
@@ -314,18 +160,18 @@ export default function FlagColorExplorer({ title, description, content }: FlagC
               return (
                 <div
                   key={country.id}
-                  className={`group rounded-xl border bg-white dark:bg-slate-900 overflow-hidden transition-all ${
+                  className={`group relative rounded-2xl border bg-white dark:bg-slate-900 overflow-hidden transition-all flex flex-col ${
                     isActive
-                      ? 'border-rose-400 dark:border-rose-500 ring-1 ring-rose-400/40'
-                      : 'border-slate-200 dark:border-slate-700 hover:border-rose-300 dark:hover:border-rose-700 hover:shadow-sm'
+                      ? 'border-rose-400 dark:border-rose-500 ring-2 ring-rose-400/25 shadow-md'
+                      : 'border-slate-200 dark:border-slate-700 hover:border-rose-300 dark:hover:border-rose-700 hover:shadow-lg hover:-translate-y-0.5'
                   }`}
                 >
-                  <button
-                    onClick={() => selectFlag(country.id, true)}
-                    className="block w-full text-left"
-                    aria-label={`Pick colors from ${country.name} flag`}
-                  >
-                    <div className="aspect-[3/2] bg-slate-100 dark:bg-slate-800 flex items-center justify-center overflow-hidden">
+                  <div className="relative aspect-[3/2] overflow-hidden bg-gradient-to-br from-slate-50 to-slate-100 dark:from-slate-800 dark:to-slate-800/60">
+                    <button
+                      onClick={() => selectFlag(country.id, true)}
+                      className="absolute inset-0 flex items-center justify-center p-3 cursor-pointer"
+                      aria-label={`Pick colors from the ${country.name} flag`}
+                    >
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img
                         src={flagImageUrl(country.id)}
@@ -334,35 +180,49 @@ export default function FlagColorExplorer({ title, description, content }: FlagC
                         decoding="async"
                         width={300}
                         height={200}
-                        className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-200"
+                        className="w-full h-full object-contain drop-shadow-sm group-hover:scale-105 transition-transform duration-300"
                       />
-                    </div>
-                    <div className="px-2.5 pt-2 pb-1 flex items-center justify-between gap-1">
-                      <span className="text-xs font-semibold text-slate-700 dark:text-slate-200 truncate">
+                      <span className="absolute bottom-2 right-2 translate-y-1 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all rounded-full bg-slate-900/85 backdrop-blur px-2.5 py-1 text-[10px] font-semibold text-white">
+                        Pick colors
+                      </span>
+                    </button>
+                    {isActive && (
+                      <span className="pointer-events-none absolute top-2 left-2 z-10 inline-flex items-center gap-1 rounded-full bg-rose-500 px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider text-white shadow-sm">
+                        Selected
+                      </span>
+                    )}
+                  </div>
+                  <div className="px-3 pt-2.5 pb-2">
+                    <button onClick={() => selectFlag(country.id, true)} className="block w-full text-left cursor-pointer">
+                      <span className="block truncate text-sm font-semibold text-slate-800 dark:text-slate-100 group-hover:text-rose-500 transition-colors">
                         {country.name}
                       </span>
-                      <span className="text-[10px] text-rose-500 opacity-0 group-hover:opacity-100 transition-opacity shrink-0">
-                        Pick →
-                      </span>
+                    </button>
+                    <div className="mt-2 flex items-center gap-1.5">
+                      {country.colors.slice(0, 5).map(color => (
+                        <button
+                          key={color.hex}
+                          onClick={() => copy(color.hex, `${color.name} ${color.hex}`)}
+                          title={`Copy ${color.name} ${color.hex}`}
+                          aria-label={`Copy ${color.name} ${color.hex}`}
+                          className="h-4 w-4 rounded-full ring-1 ring-black/10 dark:ring-white/20 transition-transform hover:scale-125 cursor-pointer"
+                          style={{ backgroundColor: color.hex }}
+                        />
+                      ))}
+                      {country.colors.length > 5 && (
+                        <span className="text-[10px] font-medium text-slate-400 dark:text-slate-500">+{country.colors.length - 5}</span>
+                      )}
+                      {copiedKey === `${country.colors[0]?.name} ${country.colors[0]?.hex}` && (
+                        <CheckIcon className="w-3 h-3 text-emerald-500" />
+                      )}
                     </div>
-                  </button>
-                  <div className="flex items-center gap-1 px-2.5 pb-2 pt-1">
-                    {country.colors.slice(0, 5).map(color => (
-                      <button
-                        key={color.hex}
-                        onClick={() => handleCopy(color.hex)}
-                        title={`Copy ${color.hex} (${color.name})`}
-                        aria-label={`Copy ${color.name} ${color.hex}`}
-                        className="w-5 h-5 rounded-md border border-black/10 hover:scale-110 transition-transform"
-                        style={{ backgroundColor: color.hex }}
-                      />
-                    ))}
                   </div>
                   <Link
                     href={flagCountryPath(country.id)}
-                    className="block border-t border-slate-100 dark:border-slate-800 px-2.5 py-1.5 text-center text-[10px] font-medium text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-500/10 transition-colors"
+                    prefetch={false}
+                    className="mt-auto flex items-center justify-between border-t border-slate-100 dark:border-slate-800 px-3 py-2 text-[11px] font-semibold text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-500/10 transition-colors"
                   >
-                    {`View ${country.name} colors & codes →`}
+                    Flag codes <span aria-hidden="true">→</span>
                   </Link>
                 </div>
               )

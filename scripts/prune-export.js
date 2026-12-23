@@ -9,7 +9,10 @@ const fs = require('fs')
 const path = require('path')
 
 const outDir = path.join(__dirname, '..', 'out')
-const teamDataPath = path.join(__dirname, '..', 'src', 'lib', 'teamData.ts')
+const teamDataPaths = [
+  path.join(__dirname, '..', 'src', 'lib', 'teamData.ts'),
+  path.join(__dirname, '..', 'src', 'lib', 'cricketData.ts'),
+]
 
 if (!fs.existsSync(outDir)) {
   console.error('out/ not found — run next build first')
@@ -19,7 +22,9 @@ if (!fs.existsSync(outDir)) {
 // Only team pages need pruning to stay under the limit; keep segment
 // payloads for the rest of the site so their prefetches stay fast.
 const teamSlugs = new Set(
-  [...fs.readFileSync(teamDataPath, 'utf8').matchAll(/slug: '([^']+)'/g)].map(m => m[1])
+  teamDataPaths.flatMap(file =>
+    [...fs.readFileSync(file, 'utf8').matchAll(/slug: '([^']+)'/g)].map(m => m[1])
+  )
 )
 
 let removed = 0

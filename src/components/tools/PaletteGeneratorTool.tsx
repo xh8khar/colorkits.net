@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, useEffect, useCallback, useMemo } from 'react'
+import { useState, useCallback, useMemo } from 'react'
 import ToolContent from './ToolContent'
 import { getToolContent } from '@/lib/toolContent'
 import { usePathname } from 'next/navigation'
@@ -267,11 +267,14 @@ const typeLabels: Record<string, { name: string; description: string }> = {
 
 export default function PaletteGeneratorTool({ title, description, paletteType }: PaletteGeneratorToolProps) {
   const { addToast } = useToast()
-  const [baseColor, setBaseColor] = useState<string>(() => defaultBaseColors[paletteType] || '#f43f5e')
-  const [colors, setColors] = useState<PaletteColor[]>([])
-  const [genKey, setGenKey] = useState(0)
-  const [hueOffset, setHueOffset] = useState(0)
+  const initialBase = defaultBaseColors[paletteType] || '#f43f5e'
+  const [baseColor, setBaseColor] = useState<string>(initialBase)
+  const [colors, setColors] = useState<PaletteColor[]>(() =>
+    generatePalette(initialBase, paletteType, 0).map(hex => ({ hex, locked: false }))
+  )
+  const [copied, setCopied] = useState<string | null>(null)
   const needsBase = !noBaseColorTypes.has(paletteType)
+  const typeLabel = typeLabels[paletteType]?.name || 'Palette'
 
   const pathname = usePathname()
   const toolId = pathname?.replace(/^\//, '')?.replace(/\/$/, '') || ''
@@ -279,33 +282,19 @@ export default function PaletteGeneratorTool({ title, description, paletteType }
 
   const regenerate = useCallback(() => {
     const offset = Math.random() * 360
-    setHueOffset(offset)
     setColors(prev => {
       const hexes = generatePalette(baseColor, paletteType, offset)
-      return hexes.map((hex, i) => ({
-        hex,
-        locked: prev[i]?.locked || false,
-      }))
+      return hexes.map((hex, i) => (prev[i]?.locked ? prev[i] : { hex, locked: false }))
     })
-    setGenKey(k => k + 1)
   }, [baseColor, paletteType])
-
-  useEffect(() => {
-    const def = defaultBaseColors[paletteType] || '#f43f5e'
-    setBaseColor(def)
-    setHueOffset(0)
-    setColors(generatePalette(def, paletteType, 0).map(hex => ({ hex, locked: false })))
-    setGenKey(k => k + 1)
-  }, [paletteType])
 
   const handleBaseColorChange = useCallback((e: React.ChangeEvent<HTMLInputElement>) => {
     const val = e.target.value
     setBaseColor(val)
-    setHueOffset(0)
     if (needsBase) {
       setColors(prev => {
         const hexes = generatePalette(val, paletteType, 0)
-        return hexes.map((hex, i) => ({ hex, locked: prev[i]?.locked || false }))
+        return hexes.map((hex, i) => (prev[i]?.locked ? prev[i] : { hex, locked: false }))
       })
     }
   }, [paletteType, needsBase])
@@ -313,11 +302,10 @@ export default function PaletteGeneratorTool({ title, description, paletteType }
   const handleHexInput = useCallback((e: React.ChangeEvent<HTMLInputElement>) => {
     const val = e.target.value
     setBaseColor(val)
-    setHueOffset(0)
     if (/^#[0-9a-fA-F]{6}$/.test(val) && needsBase) {
       setColors(prev => {
         const hexes = generatePalette(val, paletteType, 0)
-        return hexes.map((hex, i) => ({ hex, locked: prev[i]?.locked || false }))
+        return hexes.map((hex, i) => (prev[i]?.locked ? prev[i] : { hex, locked: false }))
       })
     }
   }, [paletteType, needsBase])
@@ -329,7 +317,9 @@ export default function PaletteGeneratorTool({ title, description, paletteType }
   const copyColor = useCallback(async (hex: string) => {
     try {
       await navigator.clipboard.writeText(hex)
+      setCopied(hex)
       addToast(`Copied ${hex}`, 'success')
+      setTimeout(() => setCopied(prev => (prev === hex ? null : prev)), 1200)
     } catch {
       addToast('Failed to copy', 'error')
     }
@@ -371,93 +361,186 @@ export default function PaletteGeneratorTool({ title, description, paletteType }
   return (
     <ToolContent title={title} description={description} howToUse={content.howToUse} faq={content.faq} relatedTools={content.relatedTools}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 animate-fade-in">
-      <div className="mb-8">
-        <h1 className="text-3xl font-bold text-slate-900 dark:text-white mb-3">{title}</h1>
-        <p className="text-slate-600 dark:text-slate-400 max-w-2xl">
-          {typeLabels[paletteType]?.description || description}
+        {/* Header */}
+        <div className="mb-7 flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
+          <div className="max-w-3xl">
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-purple-200 bg-purple-50 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-purple-600 dark:border-purple-500/30 dark:bg-purple-500/10 dark:text-purple-400">
+              <span className="h-1.5 w-1.5 rounded-full bg-purple-500" />
+              Palette Generator · {typeLabel}
+            </span>
+            <h1 className="mt-3 text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white mb-2">{title}</h1>
+            <p className="text-slate-600 dark:text-slate-400 leading-relaxed">
+              {typeLabels[paletteType]?.description || description}
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-2 text-[11px] font-medium">
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1 text-slate-600 dark:text-slate-300">
+              <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse" />
+              {colors.length} color bars
+            </span>
+            <span className="inline-flex items-center rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1 text-slate-600 dark:text-slate-300">Click to copy</span>
+            <span className="inline-flex items-center rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1 text-slate-600 dark:text-slate-300">Lock &amp; regenerate</span>
+          </div>
+        </div>
+
+        {/* Controls */}
+        <section className="rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm overflow-hidden mb-4">
+          <div className="flex flex-col xl:flex-row xl:items-center gap-4 p-4">
+            {needsBase ? (
+              <div className="flex flex-wrap items-center gap-3">
+                <span className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Base Color</span>
+                <div className="relative">
+                  <input
+                    type="color"
+                    value={baseColor}
+                    onChange={handleBaseColorChange}
+                    aria-label="Choose base color"
+                    className="w-10 h-10 rounded-lg border border-slate-200 dark:border-slate-700 cursor-pointer bg-transparent p-0.5"
+                  />
+                </div>
+                <input
+                  type="text"
+                  value={baseColor}
+                  onChange={handleHexInput}
+                  spellCheck={false}
+                  aria-label="Base color HEX value"
+                  className="px-3 py-2 text-sm border border-slate-200 dark:border-slate-700 rounded-lg bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white w-28 font-mono focus:outline-none focus:ring-2 focus:ring-rose-500/40 focus:border-rose-400"
+                  placeholder="#ff0000"
+                />
+                <span className="text-[11px] text-slate-500 dark:text-slate-400 hidden sm:inline">Generates a palette from this color</span>
+              </div>
+            ) : (
+              <p className="text-xs text-slate-500 dark:text-slate-400 max-w-md">
+                This palette uses a curated {typeLabel.toLowerCase()} formula — regenerate for a fresh variation.
+              </p>
+            )}
+
+            <div className="flex flex-wrap items-center gap-2 xl:ml-auto">
+              <Button
+                onClick={regenerate}
+                size="sm"
+                icon={
+                  <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+                  </svg>
+                }
+              >
+                Regenerate
+              </Button>
+              <Button
+                variant="secondary"
+                size="sm"
+                onClick={exportCss}
+                icon={
+                  <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                  </svg>
+                }
+              >
+                CSS Variables
+              </Button>
+              <Button variant="secondary" size="sm" onClick={exportJson}>JSON</Button>
+              <Button variant="secondary" size="sm" onClick={exportArray}>Array</Button>
+            </div>
+          </div>
+          <div className="px-4 py-2.5 border-t border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-800/40 flex flex-wrap items-center gap-x-4 gap-y-1 text-[11px] text-slate-500 dark:text-slate-400">
+            <span>{anyLocked ? 'Locked colors are preserved when you regenerate or change the base color.' : 'Tip: lock any bar to keep its color when regenerating.'}</span>
+            <span className="hidden sm:inline text-slate-300 dark:text-slate-600">•</span>
+            <span>Click any bar or HEX code to copy it.</span>
+          </div>
+        </section>
+
+        {/* Palette bars */}
+        <section className="rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm overflow-hidden mb-4">
+          <div className="flex w-full h-[280px] sm:h-[360px] overflow-x-auto">
+            {colors.map((color, i) => {
+              const textColor = textColorForBg(color.hex)
+              const isCopied = copied === color.hex
+              return (
+                <div
+                  key={`${paletteType}-${i}-${color.hex}`}
+                  className="group relative flex-1 min-w-[84px] sm:min-w-[104px] transition-[flex-grow] duration-300"
+                  style={{ backgroundColor: color.hex }}
+                >
+                  <button
+                    onClick={() => copyColor(color.hex)}
+                    className="absolute inset-0 w-full h-full cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-white/80"
+                    aria-label={`Copy ${color.hex.toUpperCase()}`}
+                    title={`Copy ${color.hex.toUpperCase()}`}
+                  />
+
+                  <div className="relative z-10 pointer-events-none flex items-start justify-between p-3">
+                    <span
+                      className="text-[10px] font-mono font-semibold tracking-wider opacity-60"
+                      style={{ color: textColor }}
+                    >
+                      {String(i + 1).padStart(2, '0')}
+                    </span>
+                    <button
+                      onClick={(e) => { e.stopPropagation(); toggleLock(i) }}
+                      className="pointer-events-auto p-1.5 rounded-lg backdrop-blur-sm transition-all hover:scale-105 cursor-pointer"
+                      style={{
+                        color: color.locked ? '#ffffff' : textColor,
+                        backgroundColor: color.locked ? 'rgba(244,63,94,0.92)' : 'rgba(0,0,0,0.16)',
+                      }}
+                      title={color.locked ? 'Unlock color' : 'Lock color'}
+                      aria-label={color.locked ? `Unlock ${color.hex}` : `Lock ${color.hex}`}
+                      aria-pressed={color.locked}
+                    >
+                      {color.locked ? (
+                        <svg className="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24">
+                          <path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z" />
+                        </svg>
+                      ) : (
+                        <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={2}>
+                          <path strokeLinecap="round" strokeLinejoin="round" d="M8 11V7a4 4 0 118 0m-4 8v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2z" />
+                        </svg>
+                      )}
+                    </button>
+                  </div>
+
+                  <button
+                    onClick={() => copyColor(color.hex)}
+                    className="absolute inset-x-0 bottom-0 z-10 p-3 text-left cursor-pointer focus:outline-none"
+                    aria-label={`Copy ${color.hex.toUpperCase()}`}
+                    title={`Copy ${color.hex.toUpperCase()}`}
+                  >
+                    <span
+                      className="block font-mono text-xs sm:text-sm font-bold tracking-wide truncate"
+                      style={{ color: textColor }}
+                    >
+                      {color.hex.toUpperCase()}
+                    </span>
+                    <span
+                      className="mt-0.5 flex items-center gap-1 text-[10px] font-medium opacity-70 group-hover:opacity-100 transition-opacity"
+                      style={{ color: textColor }}
+                    >
+                      {isCopied ? (
+                        'Copied!'
+                      ) : (
+                        <>
+                          <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                          </svg>
+                          Click to copy
+                        </>
+                      )}
+                    </span>
+                  </button>
+
+                  {color.locked && (
+                    <span className="absolute inset-0 z-0 ring-2 ring-inset ring-white/50 pointer-events-none" />
+                  )}
+                </div>
+              )
+            })}
+          </div>
+        </section>
+
+        <p className="text-xs text-slate-500 dark:text-slate-400">
+          {typeLabel} palette · {colors.length} bars · all colors are generated in your browser and never uploaded.
         </p>
       </div>
-
-      {needsBase && (
-        <div className="flex flex-wrap items-center gap-4 mb-6 p-4 bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700">
-          <span className="text-sm font-medium text-slate-700 dark:text-slate-300">Base Color</span>
-          <input
-            type="color"
-            value={baseColor}
-            onChange={handleBaseColorChange}
-            className="w-10 h-10 rounded-lg border border-slate-200 dark:border-slate-700 cursor-pointer bg-transparent"
-          />
-          <input
-            type="text"
-            value={baseColor}
-            onChange={handleHexInput}
-            className="px-3 py-1.5 text-sm border border-slate-200 dark:border-slate-700 rounded-lg bg-white dark:bg-slate-800 text-slate-900 dark:text-white w-28 font-mono focus:outline-none focus:ring-2 focus:ring-rose-500/50"
-            placeholder="#ff0000"
-          />
-        </div>
-      )}
-
-      <div key={genKey} className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3 mb-6">
-        {colors.map((color, i) => {
-          const textColor = textColorForBg(color.hex)
-          return (
-            <div
-              key={`${genKey}-${i}`}
-              className="relative rounded-xl overflow-hidden border border-slate-200 dark:border-slate-700 shadow-sm hover:shadow-md transition-shadow group bg-white dark:bg-slate-800"
-            >
-              <div
-                className="h-24 sm:h-28 cursor-pointer flex items-end justify-center pb-2 transition-transform active:scale-95"
-                style={{ backgroundColor: color.hex }}
-                onClick={() => copyColor(color.hex)}
-                title="Click to copy"
-              >
-                <span
-                  className="text-xs font-mono font-medium px-2 py-0.5 rounded-full bg-black/30 backdrop-blur-sm text-white"
-                >
-                  {color.hex}
-                </span>
-              </div>
-              <div className="flex items-center justify-between px-3 py-2 bg-white dark:bg-slate-800">
-                <span className="text-xs font-mono text-slate-700 dark:text-slate-300 font-medium">{color.hex.toUpperCase()}</span>
-                <button
-                  onClick={() => toggleLock(i)}
-                  className={`p-1 rounded transition-colors ${
-                    color.locked
-                      ? 'text-rose-500 hover:text-rose-600'
-                      : 'text-slate-400 hover:text-slate-600 dark:hover:text-slate-300'
-                  }`}
-                  title={color.locked ? 'Unlock color' : 'Lock color'}
-                >
-                  {color.locked ? (
-                    <svg className="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></svg>
-                  ) : (
-                    <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M8 11V7a4 4 0 118 0m-4 8v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2z"/></svg>
-                  )}
-                </button>
-              </div>
-            </div>
-          )
-        })}
-      </div>
-
-      <div className="flex flex-wrap items-center gap-3 mb-6">
-        <Button onClick={regenerate} icon={
-          <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
-        }>
-          Regenerate
-        </Button>
-        <Button variant="secondary" onClick={exportCss} icon={
-          <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
-        }>
-          CSS Variables
-        </Button>
-        <Button variant="secondary" onClick={exportJson}>JSON</Button>
-        <Button variant="secondary" onClick={exportArray}>Array</Button>
-        <span className="text-xs text-slate-500 dark:text-slate-400 ml-1">
-          {anyLocked ? 'Locked colors preserved on regenerate' : 'Click lock icon to preserve colors'}
-        </span>
-      </div>
-    </div>
     </ToolContent>
   )
 }

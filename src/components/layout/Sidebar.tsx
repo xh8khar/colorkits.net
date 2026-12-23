@@ -79,6 +79,7 @@ export default function Sidebar({ mobileOpen, onMobileClose }: SidebarProps) {
       >
         <div className="flex items-center justify-between h-16 px-4 border-b border-slate-200 dark:border-slate-800 shrink-0">
           <Link href="/" className="flex items-center gap-2 font-bold text-lg text-slate-900 dark:text-white">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/favicon.svg" alt="ColorKits" className="w-7 h-7" />
             ColorKits
           </Link>
@@ -191,6 +192,17 @@ export default function Sidebar({ mobileOpen, onMobileClose }: SidebarProps) {
                   }`}
                 >
                   Football Team Colors
+                </Link>
+                <Link
+                  href="/cricket-team-colors/"
+                  onClick={onMobileClose}
+                  className={`block px-2 py-1.5 rounded-lg text-sm transition-colors ${
+                    pathname === '/cricket-team-colors' || pathname === '/cricket-team-colors/'
+                      ? 'bg-rose-50 dark:bg-rose-900/30 text-rose-600 dark:text-rose-400 font-medium'
+                      : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
+                  }`}
+                >
+                  Cricket Team Colors
                 </Link>
                 <Link
                   href="/country-flag-colors/"

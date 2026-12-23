@@ -51,7 +51,7 @@ export function buildTeamCssVariables(team: FootballTeam): string {
   return `:root {\n${lines.join('\n')}\n}`
 }
 
-export function buildTeamFaq(team: FootballTeam, codes: TeamColorCodes[]) {
+export function buildTeamFaq(team: FootballTeam, codes: TeamColorCodes[], media = 'crest') {
   const name = team.name
   const colorList = team.colors.map(c => `${c.name} (${c.hex})`).join(', ')
   const hexList = team.colors.map(c => c.hex).join(', ')
@@ -59,7 +59,7 @@ export function buildTeamFaq(team: FootballTeam, codes: TeamColorCodes[]) {
   return [
     {
       q: `What are the main colors of ${name}?`,
-      a: `The ${name} crest uses ${team.colors.length} primary colors: ${colorList}.`,
+      a: `The ${name} ${media} uses ${team.colors.length} primary colors: ${colorList}.`,
     },
     {
       q: `What are the ${name} color codes?`,
@@ -67,7 +67,7 @@ export function buildTeamFaq(team: FootballTeam, codes: TeamColorCodes[]) {
     },
     {
       q: `Can I pick exact colors from the ${name} logo image?`,
-      a: `Yes. Click or drag anywhere on the ${name} crest at the top of this page to sample any pixel. The picked color appears instantly as HEX, RGB and HSL so you can copy it.`,
+      a: `Yes. Click or drag anywhere on the ${name} ${media} at the top of this page to sample any pixel. The picked color appears instantly as HEX, RGB and HSL so you can copy it.`,
     },
     {
       q: `How do I use ${name} colors in CSS?`,

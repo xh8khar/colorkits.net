@@ -272,6 +272,7 @@ export const tools: Tool[] = [
   { id: 'brand-colors-database', name: 'Brand Colors Database', description: 'Search through a database of official brand color codes from top companies.', category: 'reference', slug: '/brand-colors-database/', icon: 'swatch' },
   { id: 'country-flag-colors', name: 'Country Flag Colors', description: 'Explore the official colors used in national flags around the world.', category: 'reference', slug: '/country-flag-colors/', icon: 'swatch' },
   { id: 'football-team-colors', name: 'Football Team Colors', description: 'Pick colors from football club crests and logos with HEX, RGB and HSL codes.', category: 'reference', slug: '/football-team-colors/', icon: 'swatch' },
+  { id: 'cricket-team-colors', name: 'Cricket Team Colors', description: 'Pick colors from cricket team logos with HEX, RGB and HSL codes.', category: 'reference', slug: '/cricket-team-colors/', icon: 'swatch' },
   { id: 'google-colors', name: 'Google Colors', description: 'Browse official Google brand colors and product palette references.', category: 'reference', slug: '/google-colors/', icon: 'swatch' },
   { id: 'apple-colors', name: 'Apple Colors', description: 'Explore Apple design system colors and brand palette references.', category: 'reference', slug: '/apple-colors/', icon: 'swatch' },
   { id: 'microsoft-colors', name: 'Microsoft Colors', description: 'Browse official Microsoft brand colors and Fluent Design palette.', category: 'reference', slug: '/microsoft-colors/', icon: 'swatch' },

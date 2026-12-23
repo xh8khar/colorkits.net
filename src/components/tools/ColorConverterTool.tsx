@@ -1,7 +1,7 @@
 'use client'
 
 import { useState, useCallback, useMemo } from 'react'
-import ToolLayout from './ToolLayout'
+import ConverterWorkspace from './ConverterWorkspace'
 import ToolContent from './ToolContent'
 import { getToolContent } from '@/lib/toolContent'
 import { usePathname } from 'next/navigation'
@@ -147,11 +147,11 @@ export default function ColorConverterTool(props: ColorConverterToolProps) {
   if (mode === 'simple') {
     return (
       <ToolContent title={title} description={description} howToUse={content.howToUse} faq={content.faq} relatedTools={content.relatedTools}>
-        <ToolLayout
+        <ConverterWorkspace
           title={title}
           description={description}
-          onConvert={convertFn}
-          onReverse={reverseFn}
+          convertFn={convertFn}
+          reverseFn={reverseFn}
           exampleInput={exampleInput}
           colorPreview={colorPreview}
           bidirectional={bidirectional}
@@ -163,9 +163,22 @@ export default function ColorConverterTool(props: ColorConverterToolProps) {
   return (
     <ToolContent title={title} description={description} howToUse={content.howToUse} faq={content.faq} relatedTools={content.relatedTools}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 animate-fade-in">
-      <div className="mb-8">
-        <h1 className="text-3xl font-bold text-slate-900 dark:text-white mb-3">{title}</h1>
-        <p className="text-slate-600 dark:text-slate-400 max-w-7xl">{description}</p>
+      <div className="mb-7 flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
+        <div className="max-w-3xl">
+          <span className="inline-flex items-center gap-1.5 rounded-full border border-rose-200 bg-rose-50 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-rose-600 dark:border-rose-500/30 dark:bg-rose-500/10 dark:text-rose-400">
+            <span className="h-1.5 w-1.5 rounded-full bg-rose-500" />
+            {mode === 'batch' ? 'Batch Converter' : 'Format Detector'}
+          </span>
+          <h1 className="mt-3 text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white mb-2">{title}</h1>
+          <p className="text-slate-600 dark:text-slate-400 leading-relaxed">{description}</p>
+        </div>
+        <div className="flex flex-wrap gap-2 text-[11px] font-medium">
+          <span className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1 text-slate-600 dark:text-slate-300">
+            <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
+            {mode === 'batch' ? 'Multiple colors at once' : 'Auto format detection'}
+          </span>
+          <span className="inline-flex items-center rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1 text-slate-600 dark:text-slate-300">10 color formats</span>
+        </div>
       </div>
 
       <div className="flex flex-col rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 overflow-hidden mb-4">

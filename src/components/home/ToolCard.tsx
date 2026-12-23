@@ -1,83 +1,157 @@
 import Link from 'next/link'
+import type { ReactNode } from 'react'
 import type { Tool } from '@/types'
+import { getCategoryMeta } from './categories'
 
-const iconMap: Record<string, React.ReactNode> = {
+const iconProps = {
+  className: 'w-5 h-5',
+  fill: 'none',
+  stroke: 'currentColor',
+  strokeWidth: 1.8,
+  strokeLinecap: 'round' as const,
+  strokeLinejoin: 'round' as const,
+  viewBox: '0 0 24 24',
+}
+
+export const toolIcons: Record<string, ReactNode> = {
   palette: (
-    <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01" />
+    <svg {...iconProps}>
+      <path d="M12 3a9 9 0 1 0 0 18h1.5a2.5 2.5 0 0 0 0-5H13a1.5 1.5 0 0 1 0-3h3a5 5 0 0 0 0-10h-4Z" />
+      <circle cx="7.5" cy="10.5" r="1" fill="currentColor" stroke="none" />
+      <circle cx="10.5" cy="7" r="1" fill="currentColor" stroke="none" />
+      <circle cx="15" cy="7.5" r="1" fill="currentColor" stroke="none" />
+      <circle cx="7.5" cy="15" r="1" fill="currentColor" stroke="none" />
+    </svg>
+  ),
+  swatch: (
+    <svg {...iconProps}>
+      <rect x="3" y="3" width="8" height="8" rx="2" />
+      <rect x="13" y="3" width="8" height="8" rx="2" />
+      <rect x="3" y="13" width="8" height="8" rx="2" />
+      <path d="M17 13v8M13 17h8" />
+    </svg>
+  ),
+  code: (
+    <svg {...iconProps}>
+      <path d="m8 6-6 6 6 6M16 6l6 6-6 6M14 4l-4 16" />
     </svg>
   ),
   layout: (
-    <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z" />
+    <svg {...iconProps}>
+      <rect x="3" y="3" width="18" height="18" rx="2" />
+      <path d="M3 9h18M9 21V9" />
     </svg>
   ),
   eye: (
-    <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+    <svg {...iconProps}>
+      <path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z" />
+      <circle cx="12" cy="12" r="3" />
     </svg>
   ),
   eyedropper: (
-    <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+    <svg {...iconProps}>
+      <path d="m14 4 6 6M17 7l-9.5 9.5-3.5 1 1-3.5L14.5 4.5a1.8 1.8 0 0 1 2.5 0Z" />
+      <path d="m6.5 14.5 3 3" />
     </svg>
   ),
   search: (
-    <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+    <svg {...iconProps}>
+      <circle cx="11" cy="11" r="7" />
+      <path d="m20 20-3.5-3.5" />
     </svg>
   ),
   blend: (
-    <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+    <svg {...iconProps}>
+      <circle cx="9" cy="12" r="5" />
+      <circle cx="15" cy="12" r="5" />
+    </svg>
+  ),
+  gradient: (
+    <svg {...iconProps}>
+      <rect x="3" y="3" width="18" height="18" rx="2" />
+      <path d="M3 16 16 3M8 21 21 8" />
+    </svg>
+  ),
+  image: (
+    <svg {...iconProps}>
+      <rect x="3" y="3" width="18" height="18" rx="2" />
+      <circle cx="8.5" cy="8.5" r="1.5" />
+      <path d="m21 15-5-5L5 21" />
+    </svg>
+  ),
+  adjust: (
+    <svg {...iconProps}>
+      <path d="M4 6h10M18 6h2M4 12h2M10 12h10M4 18h6M14 18h6" />
+      <circle cx="16" cy="6" r="2" />
+      <circle cx="8" cy="12" r="2" />
+      <circle cx="12" cy="18" r="2" />
+    </svg>
+  ),
+  wand: (
+    <svg {...iconProps}>
+      <path d="m15 4 5 5L8 21l-5-5L15 4Z" />
+      <path d="M6 3v3M4.5 4.5h3M19 15v4M17 17h4" />
     </svg>
   ),
   sun: (
-    <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+    <svg {...iconProps}>
+      <circle cx="12" cy="12" r="4" />
+      <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
     </svg>
   ),
   contrast: (
-    <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+    <svg {...iconProps}>
+      <circle cx="12" cy="12" r="9" />
+      <path d="M12 3a9 9 0 0 1 0 18Z" fill="currentColor" stroke="none" />
+    </svg>
+  ),
+  picker: (
+    <svg {...iconProps}>
+      <path d="M12 3 4 7v10l8 4 8-4V7l-8-4Z" />
+      <path d="m4 7 8 4 8-4M12 11v10" />
     </svg>
   ),
   thermometer: (
-    <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+    <svg {...iconProps}>
+      <path d="M14 14.8V5a2 2 0 0 0-4 0v9.8a4 4 0 1 0 4 0Z" />
+      <path d="M12 9v6" />
     </svg>
   ),
 }
 
-const categoryColors: Record<string, string> = {
-  converter: 'border-blue-200 dark:border-blue-800 hover:border-blue-400 dark:hover:border-blue-500',
-  picker: 'border-amber-200 dark:border-amber-800 hover:border-amber-400 dark:hover:border-amber-500',
-  palette: 'border-purple-200 dark:border-purple-800 hover:border-purple-400 dark:hover:border-purple-500',
-  gradient: 'border-pink-200 dark:border-pink-800 hover:border-pink-400 dark:hover:border-pink-500',
-  accessibility: 'border-emerald-200 dark:border-emerald-800 hover:border-emerald-400 dark:hover:border-emerald-500',
-  image: 'border-orange-200 dark:border-orange-800 hover:border-orange-400 dark:hover:border-orange-500',
-  adjustment: 'border-teal-200 dark:border-teal-800 hover:border-teal-400 dark:hover:border-teal-500',
-  reference: 'border-indigo-200 dark:border-indigo-800 hover:border-indigo-400 dark:hover:border-indigo-500',
-  utility: 'border-cyan-200 dark:border-cyan-800 hover:border-cyan-400 dark:hover:border-cyan-500',
+export function ToolIcon({ icon }: { icon: string }) {
+  return <>{toolIcons[icon] ?? toolIcons.palette}</>
 }
 
 export default function ToolCard({ tool }: { tool: Tool }) {
+  const meta = getCategoryMeta(tool.category)
+
   return (
     <Link
       href={tool.slug}
-      className={`group block p-5 rounded-xl border bg-white dark:bg-slate-900 transition-all duration-200 hover:shadow-lg ${categoryColors[tool.category] || 'border-slate-200 dark:border-slate-700'}`}
+      className="group flex h-full flex-col rounded-xl border border-stone-200 bg-white p-4 transition-colors hover:border-stone-400 hover:bg-stone-50/60 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-slate-600 dark:hover:bg-slate-900"
     >
-      <div className="flex items-start gap-3 mb-2">
-        <div className="p-2 rounded-lg shrink-0 bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">
-          {iconMap[tool.icon] || iconMap.palette}
-        </div>
-        <div className="min-w-0">
-          <h3 className="font-semibold text-slate-900 dark:text-white group-hover:text-rose-500 dark:group-hover:text-rose-400 transition-colors truncate">
+      <div className="flex items-start gap-3.5">
+        <span className={`inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg ${meta.accent.icon}`}>
+          <ToolIcon icon={tool.icon} />
+        </span>
+        <div className="min-w-0 flex-1">
+          <h3 className="truncate text-[15px] font-semibold text-stone-900 transition-colors group-hover:text-rose-700 dark:text-white dark:group-hover:text-rose-400">
             {tool.name}
           </h3>
-          <p className="text-sm text-slate-500 dark:text-slate-400 mt-0.5 line-clamp-2">{tool.description}</p>
+          <p className="mt-1 line-clamp-2 text-sm leading-relaxed text-stone-500 dark:text-slate-400">
+            {tool.description}
+          </p>
         </div>
+      </div>
+      <div className="mt-3.5 flex items-center justify-between border-t border-stone-100 pt-3 text-[11px] font-medium text-stone-400 dark:border-slate-800 dark:text-slate-500">
+        <span className="inline-flex items-center gap-1.5">
+          <span className={`h-1.5 w-1.5 rounded-full ${meta.accent.dot}`} />
+          {meta.label}
+        </span>
+        <span className="inline-flex items-center gap-1 text-stone-500 transition-colors group-hover:text-rose-600 dark:text-slate-400 dark:group-hover:text-rose-400">
+          Open <span aria-hidden="true" className="transition-transform group-hover:translate-x-0.5">→</span>
+        </span>
       </div>
     </Link>
   )
