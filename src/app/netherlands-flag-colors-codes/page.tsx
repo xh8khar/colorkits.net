@@ -8,19 +8,23 @@ const country = getFlagCountry('netherlands')!
 
 export const metadata: Metadata = {
   title: "Netherlands Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Netherlands flag colors and color codes: #ffffff, #003da5, #ec2f00, #2b2c2d, #972e14. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Netherlands flag in exact numbers: #ffffff, #003da5, #ec2f00, #2b2c2d, #972e14. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/netherlands-flag-colors-codes/' },
   keywords: ["netherlands flag colors","netherlands flag color codes","netherlands flag hex","netherlands flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/netherlands.png', width: 1200, height: 630, alt: 'Flag of Netherlands' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Netherlands Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Netherlands flag colors and color codes: #ffffff, #003da5, #ec2f00, #2b2c2d, #972e14. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Netherlands flag in exact numbers: #ffffff, #003da5, #ec2f00, #2b2c2d, #972e14. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/netherlands-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/netherlands.png'],
     card: 'summary_large_image',
     title: "Netherlands Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Netherlands flag colors and color codes: #ffffff, #003da5, #ec2f00, #2b2c2d, #972e14. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Netherlands flag in exact numbers: #ffffff, #003da5, #ec2f00, #2b2c2d, #972e14. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Netherlands Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Netherlands flag colors and color codes: #ffffff, #003da5, #ec2f00, #2b2c2d, #972e14. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Netherlands flag in exact numbers: #ffffff, #003da5, #ec2f00, #2b2c2d, #972e14. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

@@ -8,19 +8,23 @@ const country = getFlagCountry('croatia')!
 
 export const metadata: Metadata = {
   title: "Croatia Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Croatia flag colors and color codes: #ff0000, #171796, #ffffff, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Croatia flag in exact numbers: #ff0000, #171796, #ffffff, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/croatia-flag-colors-codes/' },
   keywords: ["croatia flag colors","croatia flag color codes","croatia flag hex","croatia flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/croatia.png', width: 1200, height: 630, alt: 'Flag of Croatia' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Croatia Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Croatia flag colors and color codes: #ff0000, #171796, #ffffff, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Croatia flag in exact numbers: #ff0000, #171796, #ffffff, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/croatia-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/croatia.png'],
     card: 'summary_large_image',
     title: "Croatia Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Croatia flag colors and color codes: #ff0000, #171796, #ffffff, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Croatia flag in exact numbers: #ff0000, #171796, #ffffff, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Croatia Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Croatia flag colors and color codes: #ff0000, #171796, #ffffff, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Croatia flag in exact numbers: #ff0000, #171796, #ffffff, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

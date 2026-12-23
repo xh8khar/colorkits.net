@@ -8,19 +8,23 @@ const country = getFlagCountry('eswatini')!
 
 export const metadata: Metadata = {
   title: "Eswatini Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Eswatini flag colors and color codes: #2845be, #f70606, #fffd13, #000000, #ffffff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Eswatini flag in exact numbers: #2845be, #f70606, #fffd13, #000000, #ffffff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/eswatini-flag-colors-codes/' },
   keywords: ["eswatini flag colors","eswatini flag color codes","eswatini flag hex","eswatini flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/eswatini.png', width: 1200, height: 630, alt: 'Flag of Eswatini' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Eswatini Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Eswatini flag colors and color codes: #2845be, #f70606, #fffd13, #000000, #ffffff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Eswatini flag in exact numbers: #2845be, #f70606, #fffd13, #000000, #ffffff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/eswatini-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/eswatini.png'],
     card: 'summary_large_image',
     title: "Eswatini Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Eswatini flag colors and color codes: #2845be, #f70606, #fffd13, #000000, #ffffff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Eswatini flag in exact numbers: #2845be, #f70606, #fffd13, #000000, #ffffff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Eswatini Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Eswatini flag colors and color codes: #2845be, #f70606, #fffd13, #000000, #ffffff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Eswatini flag in exact numbers: #2845be, #f70606, #fffd13, #000000, #ffffff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

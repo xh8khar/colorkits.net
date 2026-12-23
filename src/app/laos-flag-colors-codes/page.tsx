@@ -8,19 +8,23 @@ const country = getFlagCountry('laos')!
 
 export const metadata: Metadata = {
   title: "Laos Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Laos flag colors and color codes: #ce1126, #002868, #ffffff, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Laos flag in exact numbers: #ce1126, #002868, #ffffff, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/laos-flag-colors-codes/' },
   keywords: ["laos flag colors","laos flag color codes","laos flag hex","laos flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/laos.png', width: 1200, height: 630, alt: 'Flag of Laos' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Laos Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Laos flag colors and color codes: #ce1126, #002868, #ffffff, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Laos flag in exact numbers: #ce1126, #002868, #ffffff, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/laos-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/laos.png'],
     card: 'summary_large_image',
     title: "Laos Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Laos flag colors and color codes: #ce1126, #002868, #ffffff, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Laos flag in exact numbers: #ce1126, #002868, #ffffff, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Laos Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Laos flag colors and color codes: #ce1126, #002868, #ffffff, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Laos flag in exact numbers: #ce1126, #002868, #ffffff, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

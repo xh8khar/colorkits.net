@@ -8,19 +8,23 @@ const country = getFlagCountry('guam')!
 
 export const metadata: Metadata = {
   title: "Guam Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Guam flag colors and color codes: #044ec5, #d33646, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Guam flag in exact numbers: #044ec5, #d33646, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/guam-flag-colors-codes/' },
   keywords: ["guam flag colors","guam flag color codes","guam flag hex","guam flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/guam.png', width: 1200, height: 630, alt: 'Flag of Guam' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Guam Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Guam flag colors and color codes: #044ec5, #d33646, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Guam flag in exact numbers: #044ec5, #d33646, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/guam-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/guam.png'],
     card: 'summary_large_image',
     title: "Guam Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Guam flag colors and color codes: #044ec5, #d33646, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Guam flag in exact numbers: #044ec5, #d33646, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Guam Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Guam flag colors and color codes: #044ec5, #d33646, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Guam flag in exact numbers: #044ec5, #d33646, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

@@ -8,19 +8,23 @@ const country = getFlagCountry('slovakia')!
 
 export const metadata: Metadata = {
   title: "Slovakia Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Slovakia flag colors and color codes: #ce1126, #ffffff, #0038a8, #000000, #672567. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Slovakia flag in exact numbers: #ce1126, #ffffff, #0038a8, #000000, #672567. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/slovakia-flag-colors-codes/' },
   keywords: ["slovakia flag colors","slovakia flag color codes","slovakia flag hex","slovakia flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/slovakia.png', width: 1200, height: 630, alt: 'Flag of Slovakia' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Slovakia Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Slovakia flag colors and color codes: #ce1126, #ffffff, #0038a8, #000000, #672567. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Slovakia flag in exact numbers: #ce1126, #ffffff, #0038a8, #000000, #672567. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/slovakia-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/slovakia.png'],
     card: 'summary_large_image',
     title: "Slovakia Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Slovakia flag colors and color codes: #ce1126, #ffffff, #0038a8, #000000, #672567. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Slovakia flag in exact numbers: #ce1126, #ffffff, #0038a8, #000000, #672567. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Slovakia Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Slovakia flag colors and color codes: #ce1126, #ffffff, #0038a8, #000000, #672567. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Slovakia flag in exact numbers: #ce1126, #ffffff, #0038a8, #000000, #672567. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

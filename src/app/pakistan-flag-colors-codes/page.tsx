@@ -8,19 +8,23 @@ const country = getFlagCountry('pakistan')!
 
 export const metadata: Metadata = {
   title: "Pakistan Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Pakistan flag colors and color codes: #01411c, #ffffff, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Pakistan flag in exact numbers: #01411c, #ffffff, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/pakistan-flag-colors-codes/' },
   keywords: ["pakistan flag colors","pakistan flag color codes","pakistan flag hex","pakistan flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/pakistan.png', width: 1200, height: 630, alt: 'Flag of Pakistan' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Pakistan Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Pakistan flag colors and color codes: #01411c, #ffffff, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Pakistan flag in exact numbers: #01411c, #ffffff, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/pakistan-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/pakistan.png'],
     card: 'summary_large_image',
     title: "Pakistan Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Pakistan flag colors and color codes: #01411c, #ffffff, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Pakistan flag in exact numbers: #01411c, #ffffff, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Pakistan Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Pakistan flag colors and color codes: #01411c, #ffffff, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Pakistan flag in exact numbers: #01411c, #ffffff, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

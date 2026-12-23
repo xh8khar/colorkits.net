@@ -8,19 +8,23 @@ const country = getFlagCountry('oman')!
 
 export const metadata: Metadata = {
   title: "Oman Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Oman flag colors and color codes: #de0023, #ffffff, #009f3c, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Oman flag in exact numbers: #de0023, #ffffff, #009f3c, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/oman-flag-colors-codes/' },
   keywords: ["oman flag colors","oman flag color codes","oman flag hex","oman flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/oman.png', width: 1200, height: 630, alt: 'Flag of Oman' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Oman Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Oman flag colors and color codes: #de0023, #ffffff, #009f3c, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Oman flag in exact numbers: #de0023, #ffffff, #009f3c, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/oman-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/oman.png'],
     card: 'summary_large_image',
     title: "Oman Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Oman flag colors and color codes: #de0023, #ffffff, #009f3c, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Oman flag in exact numbers: #de0023, #ffffff, #009f3c, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Oman Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Oman flag colors and color codes: #de0023, #ffffff, #009f3c, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Oman flag in exact numbers: #de0023, #ffffff, #009f3c, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

@@ -8,19 +8,23 @@ const country = getFlagCountry('latvia')!
 
 export const metadata: Metadata = {
   title: "Latvia Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Latvia flag colors and color codes: #770000, #ffffff, #000000, #ead8d8, #c28e8e. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Latvia flag in exact numbers: #770000, #ffffff, #000000, #ead8d8, #c28e8e. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/latvia-flag-colors-codes/' },
   keywords: ["latvia flag colors","latvia flag color codes","latvia flag hex","latvia flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/latvia.png', width: 1200, height: 630, alt: 'Flag of Latvia' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Latvia Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Latvia flag colors and color codes: #770000, #ffffff, #000000, #ead8d8, #c28e8e. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Latvia flag in exact numbers: #770000, #ffffff, #000000, #ead8d8, #c28e8e. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/latvia-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/latvia.png'],
     card: 'summary_large_image',
     title: "Latvia Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Latvia flag colors and color codes: #770000, #ffffff, #000000, #ead8d8, #c28e8e. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Latvia flag in exact numbers: #770000, #ffffff, #000000, #ead8d8, #c28e8e. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Latvia Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Latvia flag colors and color codes: #770000, #ffffff, #000000, #ead8d8, #c28e8e. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Latvia flag in exact numbers: #770000, #ffffff, #000000, #ead8d8, #c28e8e. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

@@ -8,19 +8,23 @@ const country = getFlagCountry('zambia')!
 
 export const metadata: Metadata = {
   title: "Zambia Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Zambia flag colors and color codes: #198a00, #000000, #ef7d00, #de2010. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Zambia flag in exact numbers: #198a00, #000000, #ef7d00, #de2010. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/zambia-flag-colors-codes/' },
   keywords: ["zambia flag colors","zambia flag color codes","zambia flag hex","zambia flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/zambia.png', width: 1200, height: 630, alt: 'Flag of Zambia' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Zambia Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Zambia flag colors and color codes: #198a00, #000000, #ef7d00, #de2010. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Zambia flag in exact numbers: #198a00, #000000, #ef7d00, #de2010. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/zambia-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/zambia.png'],
     card: 'summary_large_image',
     title: "Zambia Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Zambia flag colors and color codes: #198a00, #000000, #ef7d00, #de2010. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Zambia flag in exact numbers: #198a00, #000000, #ef7d00, #de2010. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Zambia Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Zambia flag colors and color codes: #198a00, #000000, #ef7d00, #de2010. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Zambia flag in exact numbers: #198a00, #000000, #ef7d00, #de2010. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

@@ -7,11 +7,17 @@ export const metadata: Metadata = {
   alternates: { canonical: '/color-equalizer/' },
   keywords: ['color equalizer', 'color equalizer tool', 'color equalizer online', 'color equalizer color tool'],
   openGraph: {
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'ColorKits — Free Online Color Tools' }],
+    type: 'website',
+    siteName: 'ColorKits',
+    locale: 'en_US',
     url: 'https://www.colorkits.net/color-equalizer/',
     title: 'Color Equalizer - Free Online Color Tool | ColorKits',
     description: 'Fine-tune individual color channels with an equalizer interface.',
   },
   twitter: {
+    card: 'summary_large_image',
+    images: ['/og-image.png'],
     title: 'Color Equalizer - Free Online Color Tool | ColorKits',
     description: 'Fine-tune individual color channels with an equalizer interface.',
   },

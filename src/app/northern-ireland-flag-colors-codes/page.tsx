@@ -8,19 +8,23 @@ const country = getFlagCountry('northern_ireland')!
 
 export const metadata: Metadata = {
   title: "Northern Ireland Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Northern Ireland flag colors and color codes: #ffffff, #cf142b, #2b2c2d, #070809, #efb3bb. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Northern Ireland flag in exact numbers: #ffffff, #cf142b, #2b2c2d, #070809, #efb3bb. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/northern-ireland-flag-colors-codes/' },
   keywords: ["northern ireland flag colors","northern ireland flag color codes","northern ireland flag hex","northern ireland flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/northern_ireland.png', width: 1200, height: 630, alt: 'Flag of Northern Ireland' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Northern Ireland Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Northern Ireland flag colors and color codes: #ffffff, #cf142b, #2b2c2d, #070809, #efb3bb. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Northern Ireland flag in exact numbers: #ffffff, #cf142b, #2b2c2d, #070809, #efb3bb. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/northern-ireland-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/northern_ireland.png'],
     card: 'summary_large_image',
     title: "Northern Ireland Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Northern Ireland flag colors and color codes: #ffffff, #cf142b, #2b2c2d, #070809, #efb3bb. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Northern Ireland flag in exact numbers: #ffffff, #cf142b, #2b2c2d, #070809, #efb3bb. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Northern Ireland Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Northern Ireland flag colors and color codes: #ffffff, #cf142b, #2b2c2d, #070809, #efb3bb. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Northern Ireland flag in exact numbers: #ffffff, #cf142b, #2b2c2d, #070809, #efb3bb. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

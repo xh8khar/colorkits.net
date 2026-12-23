@@ -8,19 +8,23 @@ const country = getFlagCountry('liechtenstein')!
 
 export const metadata: Metadata = {
   title: "Liechtenstein Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Liechtenstein flag colors and color codes: #ce1127, #012b7f, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Liechtenstein flag in exact numbers: #ce1127, #012b7f, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/liechtenstein-flag-colors-codes/' },
   keywords: ["liechtenstein flag colors","liechtenstein flag color codes","liechtenstein flag hex","liechtenstein flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/liechtenstein.png', width: 1200, height: 630, alt: 'Flag of Liechtenstein' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Liechtenstein Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Liechtenstein flag colors and color codes: #ce1127, #012b7f, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Liechtenstein flag in exact numbers: #ce1127, #012b7f, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/liechtenstein-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/liechtenstein.png'],
     card: 'summary_large_image',
     title: "Liechtenstein Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Liechtenstein flag colors and color codes: #ce1127, #012b7f, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Liechtenstein flag in exact numbers: #ce1127, #012b7f, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Liechtenstein Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Liechtenstein flag colors and color codes: #ce1127, #012b7f, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Liechtenstein flag in exact numbers: #ce1127, #012b7f, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

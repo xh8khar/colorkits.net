@@ -8,19 +8,23 @@ const country = getFlagCountry('uruguay')!
 
 export const metadata: Metadata = {
   title: "Uruguay Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Uruguay flag colors and color codes: #ffffff, #0038a8, #5a5c5d, #868788, #3b3d3f. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Uruguay flag in exact numbers: #ffffff, #0038a8, #5a5c5d, #868788, #3b3d3f. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/uruguay-flag-colors-codes/' },
   keywords: ["uruguay flag colors","uruguay flag color codes","uruguay flag hex","uruguay flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/uruguay.png', width: 1200, height: 630, alt: 'Flag of Uruguay' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Uruguay Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Uruguay flag colors and color codes: #ffffff, #0038a8, #5a5c5d, #868788, #3b3d3f. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Uruguay flag in exact numbers: #ffffff, #0038a8, #5a5c5d, #868788, #3b3d3f. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/uruguay-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/uruguay.png'],
     card: 'summary_large_image',
     title: "Uruguay Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Uruguay flag colors and color codes: #ffffff, #0038a8, #5a5c5d, #868788, #3b3d3f. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Uruguay flag in exact numbers: #ffffff, #0038a8, #5a5c5d, #868788, #3b3d3f. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Uruguay Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Uruguay flag colors and color codes: #ffffff, #0038a8, #5a5c5d, #868788, #3b3d3f. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Uruguay flag in exact numbers: #ffffff, #0038a8, #5a5c5d, #868788, #3b3d3f. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { blogPosts } from '@/lib/blog/posts'
+import { SITE_URL } from '@/lib/site'
 
 export const metadata: Metadata = {
   alternates: { canonical: '/blog/' },
@@ -8,7 +9,18 @@ export const metadata: Metadata = {
   description: 'Explore tutorials, guides, and articles about color theory, color conversion, accessibility, and web design. Learn how to use color effectively in your projects.',
   keywords: 'color blog, color tutorial, color guide, color how to, color tips, color theory blog, color design blog, web color tutorials',
   openGraph: {
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'ColorKits — Free Online Color Tools' }],
+    type: 'website',
+    siteName: 'ColorKits',
+    locale: 'en_US',
+    url: 'https://www.colorkits.net/blog/',
     title: 'ColorKits Blog — Color Tutorials and Developer Guides',
+    description: 'Learn color theory, HEX/RGB/HSL conversion, WCAG accessibility, and more with our free tutorials and guides.',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    images: ['/og-image.png'],
+    title: 'ColorKits Blog — Color Tutorials and Developer Guides | ColorKits',
     description: 'Learn color theory, HEX/RGB/HSL conversion, WCAG accessibility, and more with our free tutorials and guides.',
   },
 }

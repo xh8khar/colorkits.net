@@ -8,19 +8,23 @@ const country = getFlagCountry('turkey')!
 
 export const metadata: Metadata = {
   title: "Turkey Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Turkey flag colors and color codes: #e22d34, #ffffff, #eb7176. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Turkey flag in exact numbers: #e22d34, #ffffff, #eb7176. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/turkey-flag-colors-codes/' },
   keywords: ["turkey flag colors","turkey flag color codes","turkey flag hex","turkey flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/turkey.png', width: 1200, height: 630, alt: 'Flag of Turkey' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Turkey Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Turkey flag colors and color codes: #e22d34, #ffffff, #eb7176. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Turkey flag in exact numbers: #e22d34, #ffffff, #eb7176. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/turkey-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/turkey.png'],
     card: 'summary_large_image',
     title: "Turkey Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Turkey flag colors and color codes: #e22d34, #ffffff, #eb7176. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Turkey flag in exact numbers: #e22d34, #ffffff, #eb7176. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Turkey Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Turkey flag colors and color codes: #e22d34, #ffffff, #eb7176. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Turkey flag in exact numbers: #e22d34, #ffffff, #eb7176. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

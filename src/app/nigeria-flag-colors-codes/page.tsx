@@ -8,19 +8,23 @@ const country = getFlagCountry('nigeria')!
 
 export const metadata: Metadata = {
   title: "Nigeria Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Nigeria flag colors and color codes: #008751, #ffffff, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Nigeria flag in exact numbers: #008751, #ffffff, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/nigeria-flag-colors-codes/' },
   keywords: ["nigeria flag colors","nigeria flag color codes","nigeria flag hex","nigeria flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/nigeria.png', width: 1200, height: 630, alt: 'Flag of Nigeria' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Nigeria Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Nigeria flag colors and color codes: #008751, #ffffff, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Nigeria flag in exact numbers: #008751, #ffffff, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/nigeria-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/nigeria.png'],
     card: 'summary_large_image',
     title: "Nigeria Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Nigeria flag colors and color codes: #008751, #ffffff, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Nigeria flag in exact numbers: #008751, #ffffff, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Nigeria Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Nigeria flag colors and color codes: #008751, #ffffff, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Nigeria flag in exact numbers: #008751, #ffffff, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

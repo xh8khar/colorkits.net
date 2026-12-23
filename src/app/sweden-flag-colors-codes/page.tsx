@@ -8,19 +8,23 @@ const country = getFlagCountry('sweden')!
 
 export const metadata: Metadata = {
   title: "Sweden Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Sweden flag colors and color codes: #006aa7, #fecc00, #28798d, #618f67. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Sweden flag in exact numbers: #006aa7, #fecc00, #28798d, #618f67. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/sweden-flag-colors-codes/' },
   keywords: ["sweden flag colors","sweden flag color codes","sweden flag hex","sweden flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/sweden.png', width: 1200, height: 630, alt: 'Flag of Sweden' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Sweden Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Sweden flag colors and color codes: #006aa7, #fecc00, #28798d, #618f67. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Sweden flag in exact numbers: #006aa7, #fecc00, #28798d, #618f67. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/sweden-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/sweden.png'],
     card: 'summary_large_image',
     title: "Sweden Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Sweden flag colors and color codes: #006aa7, #fecc00, #28798d, #618f67. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Sweden flag in exact numbers: #006aa7, #fecc00, #28798d, #618f67. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Sweden Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Sweden flag colors and color codes: #006aa7, #fecc00, #28798d, #618f67. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Sweden flag in exact numbers: #006aa7, #fecc00, #28798d, #618f67. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

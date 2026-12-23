@@ -7,11 +7,17 @@ export const metadata: Metadata = {
   alternates: { canonical: '/light-mode-contrast-checker/' },
   keywords: ['light mode contrast checker', 'light mode contrast checker tool', 'web accessibility contrast', 'wcag 2.2 compliance', 'accessibility checker'],
   openGraph: {
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'ColorKits — Free Online Color Tools' }],
+    type: 'website',
+    siteName: 'ColorKits',
+    locale: 'en_US',
     url: 'https://www.colorkits.net/light-mode-contrast-checker/',
     title: 'Light Mode Contrast Checker - Free Online Color Tool | ColorKits',
     description: 'Check color contrast against WCAG accessibility standards.',
   },
   twitter: {
+    card: 'summary_large_image',
+    images: ['/og-image.png'],
     title: 'Light Mode Contrast Checker - Free Online Color Tool | ColorKits',
     description: 'Check color contrast against WCAG accessibility standards.',
   },

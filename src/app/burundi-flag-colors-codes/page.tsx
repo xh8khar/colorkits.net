@@ -8,19 +8,23 @@ const country = getFlagCountry('burundi')!
 
 export const metadata: Metadata = {
   title: "Burundi Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Burundi flag colors and color codes: #ffffff, #318c00, #d61908, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Burundi flag in exact numbers: #ffffff, #318c00, #d61908, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/burundi-flag-colors-codes/' },
   keywords: ["burundi flag colors","burundi flag color codes","burundi flag hex","burundi flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/burundi.png', width: 1200, height: 630, alt: 'Flag of Burundi' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Burundi Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Burundi flag colors and color codes: #ffffff, #318c00, #d61908, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Burundi flag in exact numbers: #ffffff, #318c00, #d61908, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/burundi-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/burundi.png'],
     card: 'summary_large_image',
     title: "Burundi Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Burundi flag colors and color codes: #ffffff, #318c00, #d61908, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Burundi flag in exact numbers: #ffffff, #318c00, #d61908, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Burundi Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Burundi flag colors and color codes: #ffffff, #318c00, #d61908, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Burundi flag in exact numbers: #ffffff, #318c00, #d61908, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

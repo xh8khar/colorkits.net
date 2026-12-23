@@ -8,19 +8,23 @@ const country = getFlagCountry('cyprus')!
 
 export const metadata: Metadata = {
   title: "Cyprus Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Cyprus flag colors and color codes: #ffffff, #f7991d, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Cyprus flag in exact numbers: #ffffff, #f7991d, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/cyprus-flag-colors-codes/' },
   keywords: ["cyprus flag colors","cyprus flag color codes","cyprus flag hex","cyprus flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/cyprus.png', width: 1200, height: 630, alt: 'Flag of Cyprus' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Cyprus Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Cyprus flag colors and color codes: #ffffff, #f7991d, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Cyprus flag in exact numbers: #ffffff, #f7991d, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/cyprus-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/cyprus.png'],
     card: 'summary_large_image',
     title: "Cyprus Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Cyprus flag colors and color codes: #ffffff, #f7991d, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Cyprus flag in exact numbers: #ffffff, #f7991d, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Cyprus Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Cyprus flag colors and color codes: #ffffff, #f7991d, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Cyprus flag in exact numbers: #ffffff, #f7991d, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

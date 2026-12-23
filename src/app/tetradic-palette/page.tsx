@@ -7,11 +7,17 @@ export const metadata: Metadata = {
   alternates: { canonical: '/tetradic-palette/' },
   keywords: ['tetradic palette', 'tetradic palette tool', 'tetradic palette online', 'tetradic palette color tool'],
   openGraph: {
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'ColorKits — Free Online Color Tools' }],
+    type: 'website',
+    siteName: 'ColorKits',
+    locale: 'en_US',
     url: 'https://www.colorkits.net/tetradic-palette/',
     title: 'Tetradic Palette Generator - Free Online Color Tool | ColorKits',
     description: 'Generate stunning tetradic palette color schemes instantly.',
   },
   twitter: {
+    card: 'summary_large_image',
+    images: ['/og-image.png'],
     title: 'Tetradic Palette Generator - Free Online Color Tool | ColorKits',
     description: 'Generate stunning tetradic palette color schemes instantly.',
   },

@@ -8,19 +8,23 @@ const country = getFlagCountry('indonesia')!
 
 export const metadata: Metadata = {
   title: "Indonesia Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Indonesia flag colors and color codes: #fe0000, #ffffff, #000000, #ffb0af. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Indonesia flag in exact numbers: #fe0000, #ffffff, #000000, #ffb0af. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/indonesia-flag-colors-codes/' },
   keywords: ["indonesia flag colors","indonesia flag color codes","indonesia flag hex","indonesia flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/indonesia.png', width: 1200, height: 630, alt: 'Flag of Indonesia' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Indonesia Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Indonesia flag colors and color codes: #fe0000, #ffffff, #000000, #ffb0af. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Indonesia flag in exact numbers: #fe0000, #ffffff, #000000, #ffb0af. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/indonesia-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/indonesia.png'],
     card: 'summary_large_image',
     title: "Indonesia Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Indonesia flag colors and color codes: #fe0000, #ffffff, #000000, #ffb0af. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Indonesia flag in exact numbers: #fe0000, #ffffff, #000000, #ffb0af. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Indonesia Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Indonesia flag colors and color codes: #fe0000, #ffffff, #000000, #ffb0af. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Indonesia flag in exact numbers: #fe0000, #ffffff, #000000, #ffb0af. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

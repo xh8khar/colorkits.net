@@ -8,19 +8,23 @@ const country = getFlagCountry('ecuador')!
 
 export const metadata: Metadata = {
   title: "Ecuador Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Ecuador flag colors and color codes: #ffdd00, #ed1c24, #034ea2, #2b2c2d, #635b21. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Ecuador flag in exact numbers: #ffdd00, #ed1c24, #034ea2, #2b2c2d, #635b21. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/ecuador-flag-colors-codes/' },
   keywords: ["ecuador flag colors","ecuador flag color codes","ecuador flag hex","ecuador flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/ecuador.png', width: 1200, height: 630, alt: 'Flag of Ecuador' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Ecuador Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Ecuador flag colors and color codes: #ffdd00, #ed1c24, #034ea2, #2b2c2d, #635b21. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Ecuador flag in exact numbers: #ffdd00, #ed1c24, #034ea2, #2b2c2d, #635b21. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/ecuador-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/ecuador.png'],
     card: 'summary_large_image',
     title: "Ecuador Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Ecuador flag colors and color codes: #ffdd00, #ed1c24, #034ea2, #2b2c2d, #635b21. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Ecuador flag in exact numbers: #ffdd00, #ed1c24, #034ea2, #2b2c2d, #635b21. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Ecuador Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Ecuador flag colors and color codes: #ffdd00, #ed1c24, #034ea2, #2b2c2d, #635b21. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Ecuador flag in exact numbers: #ffdd00, #ed1c24, #034ea2, #2b2c2d, #635b21. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

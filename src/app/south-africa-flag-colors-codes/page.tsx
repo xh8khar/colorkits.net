@@ -8,19 +8,23 @@ const country = getFlagCountry('south_africa')!
 
 export const metadata: Metadata = {
   title: "South Africa Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "South Africa flag colors and color codes: #087d5a, #2b3382, #e23f29, #ffffff, #121212. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The South Africa flag in exact numbers: #087d5a, #2b3382, #e23f29, #ffffff, #121212. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/south-africa-flag-colors-codes/' },
   keywords: ["south africa flag colors","south africa flag color codes","south africa flag hex","south africa flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/south_africa.png', width: 1200, height: 630, alt: 'Flag of South Africa' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "South Africa Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "South Africa flag colors and color codes: #087d5a, #2b3382, #e23f29, #ffffff, #121212. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The South Africa flag in exact numbers: #087d5a, #2b3382, #e23f29, #ffffff, #121212. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/south-africa-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/south_africa.png'],
     card: 'summary_large_image',
     title: "South Africa Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "South Africa flag colors and color codes: #087d5a, #2b3382, #e23f29, #ffffff, #121212. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The South Africa flag in exact numbers: #087d5a, #2b3382, #e23f29, #ffffff, #121212. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "South Africa Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "South Africa flag colors and color codes: #087d5a, #2b3382, #e23f29, #ffffff, #121212. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The South Africa flag in exact numbers: #087d5a, #2b3382, #e23f29, #ffffff, #121212. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

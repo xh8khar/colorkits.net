@@ -121,14 +121,14 @@ export default function FlagColorExplorer({ title, description, content }: FlagC
                 View {selected.name} flag codes →
               </Link>
             }
-            hint={`Sampled directly from the ${selected.name} flag artwork. Colors are exact to the source image file shown above.`}
+            hint={`Taken straight from the ${selected.name} flag image above — no approximations.`}
           />
         </div>
 
         <div className="flex flex-wrap items-end justify-between gap-3 mb-4">
           <div>
             <h2 className="text-xl sm:text-2xl font-bold tracking-tight text-slate-900 dark:text-white">Browse all country flag colors</h2>
-            <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">Select any flag to load it in the picker above, or open its dedicated flag color codes page.</p>
+            <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">Click any flag to load it in the picker, or head straight to its color codes page.</p>
           </div>
           {hasFilters && (
             <button
@@ -144,7 +144,7 @@ export default function FlagColorExplorer({ title, description, content }: FlagC
           <div className="rounded-2xl border border-dashed border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 py-16 px-6 text-center">
             <p className="text-sm font-semibold text-slate-700 dark:text-slate-200">No flags match your filters</p>
             <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
-              {search.trim() ? `Nothing found for “${search.trim()}”. ` : ''}Try another country or territory name.
+              {search.trim() ? `Nothing found for “${search.trim()}”. ` : ''}Give another country or territory name a go.
             </p>
             <button
               onClick={clearFilters}

@@ -8,19 +8,23 @@ const country = getFlagCountry('seychelles')!
 
 export const metadata: Metadata = {
   title: "Seychelles Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Seychelles flag colors and color codes: #fc0201, #ffffff, #fefb01, #0909b7, #018c01. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Seychelles flag in exact numbers: #fc0201, #ffffff, #fefb01, #0909b7, #018c01. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/seychelles-flag-colors-codes/' },
   keywords: ["seychelles flag colors","seychelles flag color codes","seychelles flag hex","seychelles flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/seychelles.png', width: 1200, height: 630, alt: 'Flag of Seychelles' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Seychelles Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Seychelles flag colors and color codes: #fc0201, #ffffff, #fefb01, #0909b7, #018c01. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Seychelles flag in exact numbers: #fc0201, #ffffff, #fefb01, #0909b7, #018c01. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/seychelles-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/seychelles.png'],
     card: 'summary_large_image',
     title: "Seychelles Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Seychelles flag colors and color codes: #fc0201, #ffffff, #fefb01, #0909b7, #018c01. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Seychelles flag in exact numbers: #fc0201, #ffffff, #fefb01, #0909b7, #018c01. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Seychelles Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Seychelles flag colors and color codes: #fc0201, #ffffff, #fefb01, #0909b7, #018c01. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Seychelles flag in exact numbers: #fc0201, #ffffff, #fefb01, #0909b7, #018c01. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

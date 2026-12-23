@@ -8,19 +8,23 @@ const country = getFlagCountry('lebanon')!
 
 export const metadata: Metadata = {
   title: "Lebanon Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Lebanon flag colors and color codes: #d32329, #ffffff, #007825, #000000, #e78184. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Lebanon flag in exact numbers: #d32329, #ffffff, #007825, #000000, #e78184. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/lebanon-flag-colors-codes/' },
   keywords: ["lebanon flag colors","lebanon flag color codes","lebanon flag hex","lebanon flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/lebanon.png', width: 1200, height: 630, alt: 'Flag of Lebanon' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Lebanon Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Lebanon flag colors and color codes: #d32329, #ffffff, #007825, #000000, #e78184. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Lebanon flag in exact numbers: #d32329, #ffffff, #007825, #000000, #e78184. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/lebanon-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/lebanon.png'],
     card: 'summary_large_image',
     title: "Lebanon Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Lebanon flag colors and color codes: #d32329, #ffffff, #007825, #000000, #e78184. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Lebanon flag in exact numbers: #d32329, #ffffff, #007825, #000000, #e78184. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Lebanon Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Lebanon flag colors and color codes: #d32329, #ffffff, #007825, #000000, #e78184. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Lebanon flag in exact numbers: #d32329, #ffffff, #007825, #000000, #e78184. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

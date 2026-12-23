@@ -8,19 +8,23 @@ const country = getFlagCountry('singapore')!
 
 export const metadata: Metadata = {
   title: "Singapore Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Singapore flag colors and color codes: #ffffff, #e62625, #000000, #f9c7c7. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Singapore flag in exact numbers: #ffffff, #e62625, #000000, #f9c7c7. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/singapore-flag-colors-codes/' },
   keywords: ["singapore flag colors","singapore flag color codes","singapore flag hex","singapore flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/singapore.png', width: 1200, height: 630, alt: 'Flag of Singapore' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Singapore Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Singapore flag colors and color codes: #ffffff, #e62625, #000000, #f9c7c7. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Singapore flag in exact numbers: #ffffff, #e62625, #000000, #f9c7c7. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/singapore-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/singapore.png'],
     card: 'summary_large_image',
     title: "Singapore Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Singapore flag colors and color codes: #ffffff, #e62625, #000000, #f9c7c7. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Singapore flag in exact numbers: #ffffff, #e62625, #000000, #f9c7c7. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Singapore Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Singapore flag colors and color codes: #ffffff, #e62625, #000000, #f9c7c7. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Singapore flag in exact numbers: #ffffff, #e62625, #000000, #f9c7c7. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

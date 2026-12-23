@@ -8,19 +8,23 @@ const country = getFlagCountry('mali')!
 
 export const metadata: Metadata = {
   title: "Mali Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Mali flag colors and color codes: #1eb53a, #ce1126, #fcd116, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Mali flag in exact numbers: #1eb53a, #ce1126, #fcd116, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/mali-flag-colors-codes/' },
   keywords: ["mali flag colors","mali flag color codes","mali flag hex","mali flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/mali.png', width: 1200, height: 630, alt: 'Flag of Mali' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Mali Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Mali flag colors and color codes: #1eb53a, #ce1126, #fcd116, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Mali flag in exact numbers: #1eb53a, #ce1126, #fcd116, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/mali-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/mali.png'],
     card: 'summary_large_image',
     title: "Mali Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Mali flag colors and color codes: #1eb53a, #ce1126, #fcd116, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Mali flag in exact numbers: #1eb53a, #ce1126, #fcd116, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Mali Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Mali flag colors and color codes: #1eb53a, #ce1126, #fcd116, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Mali flag in exact numbers: #1eb53a, #ce1126, #fcd116, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

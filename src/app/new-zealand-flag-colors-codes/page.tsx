@@ -8,19 +8,23 @@ const country = getFlagCountry('new_zealand')!
 
 export const metadata: Metadata = {
   title: "New Zealand Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "New Zealand flag colors and color codes: #273476, #ffffff, #ed2224. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The New Zealand flag in exact numbers: #273476, #ffffff, #ed2224. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/new-zealand-flag-colors-codes/' },
   keywords: ["new zealand flag colors","new zealand flag color codes","new zealand flag hex","new zealand flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/new_zealand.png', width: 1200, height: 630, alt: 'Flag of New Zealand' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "New Zealand Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "New Zealand flag colors and color codes: #273476, #ffffff, #ed2224. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The New Zealand flag in exact numbers: #273476, #ffffff, #ed2224. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/new-zealand-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/new_zealand.png'],
     card: 'summary_large_image',
     title: "New Zealand Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "New Zealand flag colors and color codes: #273476, #ffffff, #ed2224. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The New Zealand flag in exact numbers: #273476, #ffffff, #ed2224. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "New Zealand Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "New Zealand flag colors and color codes: #273476, #ffffff, #ed2224. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The New Zealand flag in exact numbers: #273476, #ffffff, #ed2224. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

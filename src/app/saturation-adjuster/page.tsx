@@ -7,11 +7,17 @@ export const metadata: Metadata = {
   alternates: { canonical: '/saturation-adjuster/' },
   keywords: ['saturation adjuster', 'saturation adjuster tool', 'saturation adjuster online', 'color adjuster', 'color fine tuner'],
   openGraph: {
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'ColorKits — Free Online Color Tools' }],
+    type: 'website',
+    siteName: 'ColorKits',
+    locale: 'en_US',
     url: 'https://www.colorkits.net/saturation-adjuster/',
     title: 'Saturation Adjuster - Free Online Color Tool | ColorKits',
     description: 'Adjust saturation adjuster with precision controls for your design projects.',
   },
   twitter: {
+    card: 'summary_large_image',
+    images: ['/og-image.png'],
     title: 'Saturation Adjuster - Free Online Color Tool | ColorKits',
     description: 'Adjust saturation adjuster with precision controls for your design projects.',
   },

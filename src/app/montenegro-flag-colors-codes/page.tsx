@@ -8,19 +8,23 @@ const country = getFlagCountry('montenegro')!
 
 export const metadata: Metadata = {
   title: "Montenegro Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Montenegro flag colors and color codes: #c50009, #d4af3c, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Montenegro flag in exact numbers: #c50009, #d4af3c, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/montenegro-flag-colors-codes/' },
   keywords: ["montenegro flag colors","montenegro flag color codes","montenegro flag hex","montenegro flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/montenegro.png', width: 1200, height: 630, alt: 'Flag of Montenegro' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Montenegro Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Montenegro flag colors and color codes: #c50009, #d4af3c, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Montenegro flag in exact numbers: #c50009, #d4af3c, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/montenegro-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/montenegro.png'],
     card: 'summary_large_image',
     title: "Montenegro Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Montenegro flag colors and color codes: #c50009, #d4af3c, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Montenegro flag in exact numbers: #c50009, #d4af3c, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Montenegro Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Montenegro flag colors and color codes: #c50009, #d4af3c, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Montenegro flag in exact numbers: #c50009, #d4af3c, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

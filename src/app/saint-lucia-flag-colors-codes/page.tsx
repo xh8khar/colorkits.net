@@ -8,19 +8,23 @@ const country = getFlagCountry('saint_lucia')!
 
 export const metadata: Metadata = {
   title: "Saint Lucia Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Saint Lucia flag colors and color codes: #0b51a1, #000000, #fcd116, #ffffff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Saint Lucia flag in exact numbers: #0b51a1, #000000, #fcd116, #ffffff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/saint-lucia-flag-colors-codes/' },
   keywords: ["saint lucia flag colors","saint lucia flag color codes","saint lucia flag hex","saint lucia flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/saint_lucia.png', width: 1200, height: 630, alt: 'Flag of Saint Lucia' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Saint Lucia Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Saint Lucia flag colors and color codes: #0b51a1, #000000, #fcd116, #ffffff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Saint Lucia flag in exact numbers: #0b51a1, #000000, #fcd116, #ffffff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/saint-lucia-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/saint_lucia.png'],
     card: 'summary_large_image',
     title: "Saint Lucia Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Saint Lucia flag colors and color codes: #0b51a1, #000000, #fcd116, #ffffff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Saint Lucia flag in exact numbers: #0b51a1, #000000, #fcd116, #ffffff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Saint Lucia Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Saint Lucia flag colors and color codes: #0b51a1, #000000, #fcd116, #ffffff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Saint Lucia flag in exact numbers: #0b51a1, #000000, #fcd116, #ffffff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

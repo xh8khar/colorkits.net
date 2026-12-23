@@ -8,19 +8,23 @@ const country = getFlagCountry('maldives')!
 
 export const metadata: Metadata = {
   title: "Maldives Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Maldives flag colors and color codes: #e82221, #009c40, #000000, #ffffff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Maldives flag in exact numbers: #e82221, #009c40, #000000, #ffffff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/maldives-flag-colors-codes/' },
   keywords: ["maldives flag colors","maldives flag color codes","maldives flag hex","maldives flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/maldives.png', width: 1200, height: 630, alt: 'Flag of Maldives' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Maldives Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Maldives flag colors and color codes: #e82221, #009c40, #000000, #ffffff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Maldives flag in exact numbers: #e82221, #009c40, #000000, #ffffff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/maldives-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/maldives.png'],
     card: 'summary_large_image',
     title: "Maldives Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Maldives flag colors and color codes: #e82221, #009c40, #000000, #ffffff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Maldives flag in exact numbers: #e82221, #009c40, #000000, #ffffff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Maldives Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Maldives flag colors and color codes: #e82221, #009c40, #000000, #ffffff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Maldives flag in exact numbers: #e82221, #009c40, #000000, #ffffff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

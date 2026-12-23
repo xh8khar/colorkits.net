@@ -8,19 +8,23 @@ const country = getFlagCountry('kenya')!
 
 export const metadata: Metadata = {
   title: "Kenya Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Kenya flag colors and color codes: #000000, #006600, #ba0001, #ffffff, #d8d8d8. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Kenya flag in exact numbers: #000000, #006600, #ba0001, #ffffff, #d8d8d8. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/kenya-flag-colors-codes/' },
   keywords: ["kenya flag colors","kenya flag color codes","kenya flag hex","kenya flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/kenya.png', width: 1200, height: 630, alt: 'Flag of Kenya' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Kenya Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Kenya flag colors and color codes: #000000, #006600, #ba0001, #ffffff, #d8d8d8. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Kenya flag in exact numbers: #000000, #006600, #ba0001, #ffffff, #d8d8d8. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/kenya-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/kenya.png'],
     card: 'summary_large_image',
     title: "Kenya Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Kenya flag colors and color codes: #000000, #006600, #ba0001, #ffffff, #d8d8d8. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Kenya flag in exact numbers: #000000, #006600, #ba0001, #ffffff, #d8d8d8. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Kenya Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Kenya flag colors and color codes: #000000, #006600, #ba0001, #ffffff, #d8d8d8. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Kenya flag in exact numbers: #000000, #006600, #ba0001, #ffffff, #d8d8d8. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

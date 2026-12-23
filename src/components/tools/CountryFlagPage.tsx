@@ -43,10 +43,9 @@ export default function CountryFlagPage({ country, related }: CountryFlagPagePro
         cssVars={cssVars}
         description={
           <>
-            The {country.name} flag uses {colorCount} primary color{colorCount === 1 ? '' : 's'}:{' '}
-            <strong className="font-semibold text-white">{hexList}</strong>. Find exact HEX, RGB, HSL, HSV and
-            CMYK values below, sample any pixel straight from the flag, or copy ready-made CSS variables for
-            your project.
+            The {country.name} flag comes down to {colorCount} main color{colorCount === 1 ? '' : 's'} —{' '}
+            <strong className="font-semibold text-white">{hexList}</strong>. Below you'll find the full HEX,
+            RGB, HSL, HSV and CMYK values. Or skip the list and pick any pixel straight from the flag above.
           </>
         }
       />
@@ -57,7 +56,7 @@ export default function CountryFlagPage({ country, related }: CountryFlagPagePro
           imageUrl={flagImageUrl(country.id)}
           imageAlt={`Flag of ${country.name}`}
           title={`Sample Any Color from the ${country.name} Flag`}
-          description="Click or drag anywhere on the flag image to sample the exact pixel color — every sample updates HEX, RGB and HSL instantly."
+          description="Click or drag anywhere on the flag to sample the exact pixel color. HEX, RGB and HSL update as you move."
           colors={country.colors}
           media="flag"
           cssPrefix={`flag-${country.id}`}
@@ -70,7 +69,7 @@ export default function CountryFlagPage({ country, related }: CountryFlagPagePro
               ← All country flags
             </Link>
           }
-          hint={`Sampled directly from the ${country.name} flag artwork. Colors are exact to the source image file shown above.`}
+          hint={`These swatches come straight from the ${country.name} flag image above. After a shade that isn't listed? Pick any pixel and copy its HEX, RGB or HSL.`}
         />
       </section>
 
@@ -78,7 +77,7 @@ export default function CountryFlagPage({ country, related }: CountryFlagPagePro
         <div className="mb-4">
           <span className="text-[11px] font-semibold uppercase tracking-wider text-indigo-500">Color Values</span>
           <h2 className="mt-1 text-xl sm:text-2xl font-bold tracking-tight text-slate-900 dark:text-white">{country.name} Flag Color Codes</h2>
-          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">Exact color values for every color in the {country.name} flag — click any value to copy it.</p>
+          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">Every color on the {country.name} flag, with exact values. Click any one to copy it.</p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {codes.map(code => (
@@ -127,11 +126,11 @@ export default function CountryFlagPage({ country, related }: CountryFlagPagePro
               classroom projects or print work. For CSS, copy the custom properties block above and reference
               each color with{' '}
               <code className="px-1 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-[0.85em] font-mono text-rose-600 dark:text-rose-400">var(--flag-{country.id.replace(/_/g, '-')}-…)</code>.
-              Need a different shade? Sample any pixel from the flag above, then copy the picked HEX, RGB or
-              HSL value.
+              After a shade that isn't listed? Pick any pixel from the flag above, then copy the HEX, RGB or HSL
+              value.
             </p>
             <p>
-              Looking for another country?{' '}
+              Want to compare with a neighbor?{' '}
               <Link href="/country-flag-colors/" className="text-rose-500 hover:underline font-medium">
                 Browse all country flag colors
               </Link>{' '}
@@ -142,7 +141,7 @@ export default function CountryFlagPage({ country, related }: CountryFlagPagePro
 
         <div className="lg:col-span-7">
           <span className="text-[11px] font-semibold uppercase tracking-wider text-indigo-500">FAQ</span>
-          <h2 className="mt-1 text-xl font-bold tracking-tight text-slate-900 dark:text-white mb-4">{country.name} Flag Colors — FAQ</h2>
+          <h2 className="mt-1 text-xl font-bold tracking-tight text-slate-900 dark:text-white mb-4">{country.name} flag colors: quick answers</h2>
           <FaqAccordion items={faq} />
         </div>
       </section>

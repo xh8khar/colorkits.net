@@ -8,19 +8,23 @@ const country = getFlagCountry('hong_kong')!
 
 export const metadata: Metadata = {
   title: "Hong Kong Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Hong Kong flag colors and color codes: #fc0204, #000000, #fcfcfc. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Hong Kong flag in exact numbers: #fc0204, #000000, #fcfcfc. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/hong-kong-flag-colors-codes/' },
   keywords: ["hong kong flag colors","hong kong flag color codes","hong kong flag hex","hong kong flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/hong_kong.png', width: 1200, height: 630, alt: 'Flag of Hong Kong' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Hong Kong Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Hong Kong flag colors and color codes: #fc0204, #000000, #fcfcfc. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Hong Kong flag in exact numbers: #fc0204, #000000, #fcfcfc. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/hong-kong-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/hong_kong.png'],
     card: 'summary_large_image',
     title: "Hong Kong Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Hong Kong flag colors and color codes: #fc0204, #000000, #fcfcfc. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Hong Kong flag in exact numbers: #fc0204, #000000, #fcfcfc. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Hong Kong Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Hong Kong flag colors and color codes: #fc0204, #000000, #fcfcfc. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Hong Kong flag in exact numbers: #fc0204, #000000, #fcfcfc. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

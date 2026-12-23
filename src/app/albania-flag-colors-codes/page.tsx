@@ -8,19 +8,23 @@ const country = getFlagCountry('albania')!
 
 export const metadata: Metadata = {
   title: "Albania Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Albania flag colors and color codes: #da251c, #000000, #4d080d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Albania flag in exact numbers: #da251c, #000000, #4d080d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/albania-flag-colors-codes/' },
   keywords: ["albania flag colors","albania flag color codes","albania flag hex","albania flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/albania.png', width: 1200, height: 630, alt: 'Flag of Albania' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Albania Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Albania flag colors and color codes: #da251c, #000000, #4d080d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Albania flag in exact numbers: #da251c, #000000, #4d080d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/albania-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/albania.png'],
     card: 'summary_large_image',
     title: "Albania Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Albania flag colors and color codes: #da251c, #000000, #4d080d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Albania flag in exact numbers: #da251c, #000000, #4d080d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Albania Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Albania flag colors and color codes: #da251c, #000000, #4d080d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Albania flag in exact numbers: #da251c, #000000, #4d080d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

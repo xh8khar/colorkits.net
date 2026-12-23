@@ -8,19 +8,23 @@ const country = getFlagCountry('gibraltar')!
 
 export const metadata: Metadata = {
   title: "Gibraltar Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Gibraltar flag colors and color codes: #ffffff, #da000c, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Gibraltar flag in exact numbers: #ffffff, #da000c, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/gibraltar-flag-colors-codes/' },
   keywords: ["gibraltar flag colors","gibraltar flag color codes","gibraltar flag hex","gibraltar flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/gibraltar.png', width: 1200, height: 630, alt: 'Flag of Gibraltar' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Gibraltar Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Gibraltar flag colors and color codes: #ffffff, #da000c, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Gibraltar flag in exact numbers: #ffffff, #da000c, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/gibraltar-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/gibraltar.png'],
     card: 'summary_large_image',
     title: "Gibraltar Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Gibraltar flag colors and color codes: #ffffff, #da000c, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Gibraltar flag in exact numbers: #ffffff, #da000c, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Gibraltar Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Gibraltar flag colors and color codes: #ffffff, #da000c, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Gibraltar flag in exact numbers: #ffffff, #da000c, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

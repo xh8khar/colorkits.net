@@ -8,19 +8,23 @@ const country = getFlagCountry('costa_rica')!
 
 export const metadata: Metadata = {
   title: "Costa Rica Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Costa Rica flag colors and color codes: #ffffff, #002b7f, #ce1126, #2b2c2d, #9eaece. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Costa Rica flag in exact numbers: #ffffff, #002b7f, #ce1126, #2b2c2d, #9eaece. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/costa-rica-flag-colors-codes/' },
   keywords: ["costa rica flag colors","costa rica flag color codes","costa rica flag hex","costa rica flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/costa_rica.png', width: 1200, height: 630, alt: 'Flag of Costa Rica' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Costa Rica Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Costa Rica flag colors and color codes: #ffffff, #002b7f, #ce1126, #2b2c2d, #9eaece. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Costa Rica flag in exact numbers: #ffffff, #002b7f, #ce1126, #2b2c2d, #9eaece. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/costa-rica-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/costa_rica.png'],
     card: 'summary_large_image',
     title: "Costa Rica Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Costa Rica flag colors and color codes: #ffffff, #002b7f, #ce1126, #2b2c2d, #9eaece. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Costa Rica flag in exact numbers: #ffffff, #002b7f, #ce1126, #2b2c2d, #9eaece. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Costa Rica Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Costa Rica flag colors and color codes: #ffffff, #002b7f, #ce1126, #2b2c2d, #9eaece. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Costa Rica flag in exact numbers: #ffffff, #002b7f, #ce1126, #2b2c2d, #9eaece. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

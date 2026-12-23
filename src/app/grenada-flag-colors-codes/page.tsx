@@ -8,19 +8,23 @@ const country = getFlagCountry('grenada')!
 
 export const metadata: Metadata = {
   title: "Grenada Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Grenada flag colors and color codes: #d10525, #f9d005, #017a5d, #000000, #e15c18. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Grenada flag in exact numbers: #d10525, #f9d005, #017a5d, #000000, #e15c18. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/grenada-flag-colors-codes/' },
   keywords: ["grenada flag colors","grenada flag color codes","grenada flag hex","grenada flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/grenada.png', width: 1200, height: 630, alt: 'Flag of Grenada' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Grenada Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Grenada flag colors and color codes: #d10525, #f9d005, #017a5d, #000000, #e15c18. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Grenada flag in exact numbers: #d10525, #f9d005, #017a5d, #000000, #e15c18. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/grenada-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/grenada.png'],
     card: 'summary_large_image',
     title: "Grenada Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Grenada flag colors and color codes: #d10525, #f9d005, #017a5d, #000000, #e15c18. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Grenada flag in exact numbers: #d10525, #f9d005, #017a5d, #000000, #e15c18. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Grenada Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Grenada flag colors and color codes: #d10525, #f9d005, #017a5d, #000000, #e15c18. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Grenada flag in exact numbers: #d10525, #f9d005, #017a5d, #000000, #e15c18. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

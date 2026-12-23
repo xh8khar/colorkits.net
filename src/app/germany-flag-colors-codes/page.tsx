@@ -8,19 +8,23 @@ const country = getFlagCountry('germany')!
 
 export const metadata: Metadata = {
   title: "Germany Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Germany flag colors and color codes: #db2c32, #121212, #fed733, #9a2428, #d2b332. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Germany flag in exact numbers: #db2c32, #121212, #fed733, #9a2428, #d2b332. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/germany-flag-colors-codes/' },
   keywords: ["germany flag colors","germany flag color codes","germany flag hex","germany flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/germany.png', width: 1200, height: 630, alt: 'Flag of Germany' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Germany Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Germany flag colors and color codes: #db2c32, #121212, #fed733, #9a2428, #d2b332. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Germany flag in exact numbers: #db2c32, #121212, #fed733, #9a2428, #d2b332. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/germany-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/germany.png'],
     card: 'summary_large_image',
     title: "Germany Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Germany flag colors and color codes: #db2c32, #121212, #fed733, #9a2428, #d2b332. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Germany flag in exact numbers: #db2c32, #121212, #fed733, #9a2428, #d2b332. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Germany Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Germany flag colors and color codes: #db2c32, #121212, #fed733, #9a2428, #d2b332. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Germany flag in exact numbers: #db2c32, #121212, #fed733, #9a2428, #d2b332. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

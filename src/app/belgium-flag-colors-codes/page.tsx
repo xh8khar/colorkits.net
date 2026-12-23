@@ -8,19 +8,23 @@ const country = getFlagCountry('belgium')!
 
 export const metadata: Metadata = {
   title: "Belgium Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Belgium flag colors and color codes: #ffe533, #ef3340, #121212. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Belgium flag in exact numbers: #ffe533, #ef3340, #121212. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/belgium-flag-colors-codes/' },
   keywords: ["belgium flag colors","belgium flag color codes","belgium flag hex","belgium flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/belgium.png', width: 1200, height: 630, alt: 'Flag of Belgium' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Belgium Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Belgium flag colors and color codes: #ffe533, #ef3340, #121212. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Belgium flag in exact numbers: #ffe533, #ef3340, #121212. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/belgium-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/belgium.png'],
     card: 'summary_large_image',
     title: "Belgium Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Belgium flag colors and color codes: #ffe533, #ef3340, #121212. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Belgium flag in exact numbers: #ffe533, #ef3340, #121212. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Belgium Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Belgium flag colors and color codes: #ffe533, #ef3340, #121212. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Belgium flag in exact numbers: #ffe533, #ef3340, #121212. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

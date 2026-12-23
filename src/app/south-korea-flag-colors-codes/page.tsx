@@ -8,19 +8,23 @@ const country = getFlagCountry('south_korea')!
 
 export const metadata: Metadata = {
   title: "South Korea Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "South Korea flag colors and color codes: #fafafa, #5a5c5d, #1e4384, #ce2028, #010101. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The South Korea flag in exact numbers: #fafafa, #5a5c5d, #1e4384, #ce2028, #010101. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/south-korea-flag-colors-codes/' },
   keywords: ["south korea flag colors","south korea flag color codes","south korea flag hex","south korea flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/south_korea.png', width: 1200, height: 630, alt: 'Flag of South Korea' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "South Korea Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "South Korea flag colors and color codes: #fafafa, #5a5c5d, #1e4384, #ce2028, #010101. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The South Korea flag in exact numbers: #fafafa, #5a5c5d, #1e4384, #ce2028, #010101. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/south-korea-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/south_korea.png'],
     card: 'summary_large_image',
     title: "South Korea Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "South Korea flag colors and color codes: #fafafa, #5a5c5d, #1e4384, #ce2028, #010101. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The South Korea flag in exact numbers: #fafafa, #5a5c5d, #1e4384, #ce2028, #010101. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "South Korea Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "South Korea flag colors and color codes: #fafafa, #5a5c5d, #1e4384, #ce2028, #010101. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The South Korea flag in exact numbers: #fafafa, #5a5c5d, #1e4384, #ce2028, #010101. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

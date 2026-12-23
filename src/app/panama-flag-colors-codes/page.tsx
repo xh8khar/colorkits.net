@@ -8,19 +8,23 @@ const country = getFlagCountry('panama')!
 
 export const metadata: Metadata = {
   title: "Panama Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Panama flag colors and color codes: #ffffff, #d21034, #005293, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Panama flag in exact numbers: #ffffff, #d21034, #005293, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/panama-flag-colors-codes/' },
   keywords: ["panama flag colors","panama flag color codes","panama flag hex","panama flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/panama.png', width: 1200, height: 630, alt: 'Flag of Panama' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Panama Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Panama flag colors and color codes: #ffffff, #d21034, #005293, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Panama flag in exact numbers: #ffffff, #d21034, #005293, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/panama-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/panama.png'],
     card: 'summary_large_image',
     title: "Panama Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Panama flag colors and color codes: #ffffff, #d21034, #005293, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Panama flag in exact numbers: #ffffff, #d21034, #005293, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Panama Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Panama flag colors and color codes: #ffffff, #d21034, #005293, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Panama flag in exact numbers: #ffffff, #d21034, #005293, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

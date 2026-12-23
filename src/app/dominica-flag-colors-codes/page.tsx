@@ -8,19 +8,23 @@ const country = getFlagCountry('dominica')!
 
 export const metadata: Metadata = {
   title: "Dominica Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Dominica flag colors and color codes: #006b3f, #fcd116, #ffffff, #000000, #d41c30. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Dominica flag in exact numbers: #006b3f, #fcd116, #ffffff, #000000, #d41c30. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/dominica-flag-colors-codes/' },
   keywords: ["dominica flag colors","dominica flag color codes","dominica flag hex","dominica flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/dominica.png', width: 1200, height: 630, alt: 'Flag of Dominica' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Dominica Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Dominica flag colors and color codes: #006b3f, #fcd116, #ffffff, #000000, #d41c30. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Dominica flag in exact numbers: #006b3f, #fcd116, #ffffff, #000000, #d41c30. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/dominica-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/dominica.png'],
     card: 'summary_large_image',
     title: "Dominica Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Dominica flag colors and color codes: #006b3f, #fcd116, #ffffff, #000000, #d41c30. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Dominica flag in exact numbers: #006b3f, #fcd116, #ffffff, #000000, #d41c30. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Dominica Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Dominica flag colors and color codes: #006b3f, #fcd116, #ffffff, #000000, #d41c30. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Dominica flag in exact numbers: #006b3f, #fcd116, #ffffff, #000000, #d41c30. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

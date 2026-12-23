@@ -7,11 +7,17 @@ export const metadata: Metadata = {
   alternates: { canonical: '/magnifier-color-picker/' },
   keywords: ['magnifier color picker', 'magnifier color picker tool', 'magnifier color picker online', 'magnifier color picker color tool'],
   openGraph: {
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'ColorKits — Free Online Color Tools' }],
+    type: 'website',
+    siteName: 'ColorKits',
+    locale: 'en_US',
     url: 'https://www.colorkits.net/magnifier-color-picker/',
     title: 'Magnifier Color Picker - Free Online Color Tool | ColorKits',
     description: 'Magnify and pick colors from images with precision zoom controls.',
   },
   twitter: {
+    card: 'summary_large_image',
+    images: ['/og-image.png'],
     title: 'Magnifier Color Picker - Free Online Color Tool | ColorKits',
     description: 'Magnify and pick colors from images with precision zoom controls.',
   },

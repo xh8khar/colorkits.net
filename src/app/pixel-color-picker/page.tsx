@@ -7,11 +7,17 @@ export const metadata: Metadata = {
   alternates: { canonical: '/pixel-color-picker/' },
   keywords: ['pixel color picker', 'pixel color picker tool', 'pixel color picker online', 'pixel color picker color tool'],
   openGraph: {
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'ColorKits — Free Online Color Tools' }],
+    type: 'website',
+    siteName: 'ColorKits',
+    locale: 'en_US',
     url: 'https://www.colorkits.net/pixel-color-picker/',
     title: 'Pixel Color Picker - Free Online Color Tool | ColorKits',
     description: 'Pick individual pixel colors from images with precision zoom.',
   },
   twitter: {
+    card: 'summary_large_image',
+    images: ['/og-image.png'],
     title: 'Pixel Color Picker - Free Online Color Tool | ColorKits',
     description: 'Pick individual pixel colors from images with precision zoom.',
   },

@@ -8,19 +8,23 @@ const country = getFlagCountry('georgia')!
 
 export const metadata: Metadata = {
   title: "Georgia Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Georgia flag colors and color codes: #fafafa, #e72e3f, #2b2c2d, #e4091d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Georgia flag in exact numbers: #fafafa, #e72e3f, #2b2c2d, #e4091d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/georgia-flag-colors-codes/' },
   keywords: ["georgia flag colors","georgia flag color codes","georgia flag hex","georgia flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/georgia.png', width: 1200, height: 630, alt: 'Flag of Georgia' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Georgia Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Georgia flag colors and color codes: #fafafa, #e72e3f, #2b2c2d, #e4091d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Georgia flag in exact numbers: #fafafa, #e72e3f, #2b2c2d, #e4091d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/georgia-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/georgia.png'],
     card: 'summary_large_image',
     title: "Georgia Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Georgia flag colors and color codes: #fafafa, #e72e3f, #2b2c2d, #e4091d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Georgia flag in exact numbers: #fafafa, #e72e3f, #2b2c2d, #e4091d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Georgia Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Georgia flag colors and color codes: #fafafa, #e72e3f, #2b2c2d, #e4091d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Georgia flag in exact numbers: #fafafa, #e72e3f, #2b2c2d, #e4091d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

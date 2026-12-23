@@ -8,19 +8,23 @@ const country = getFlagCountry('ukraine')!
 
 export const metadata: Metadata = {
   title: "Ukraine Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Ukraine flag colors and color codes: #005bbb, #ffd500, #2b2c2d, #13467c, #d2b10a. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Ukraine flag in exact numbers: #005bbb, #ffd500, #2b2c2d, #13467c, #d2b10a. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/ukraine-flag-colors-codes/' },
   keywords: ["ukraine flag colors","ukraine flag color codes","ukraine flag hex","ukraine flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/ukraine.png', width: 1200, height: 630, alt: 'Flag of Ukraine' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Ukraine Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Ukraine flag colors and color codes: #005bbb, #ffd500, #2b2c2d, #13467c, #d2b10a. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Ukraine flag in exact numbers: #005bbb, #ffd500, #2b2c2d, #13467c, #d2b10a. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/ukraine-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/ukraine.png'],
     card: 'summary_large_image',
     title: "Ukraine Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Ukraine flag colors and color codes: #005bbb, #ffd500, #2b2c2d, #13467c, #d2b10a. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Ukraine flag in exact numbers: #005bbb, #ffd500, #2b2c2d, #13467c, #d2b10a. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Ukraine Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Ukraine flag colors and color codes: #005bbb, #ffd500, #2b2c2d, #13467c, #d2b10a. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Ukraine flag in exact numbers: #005bbb, #ffd500, #2b2c2d, #13467c, #d2b10a. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

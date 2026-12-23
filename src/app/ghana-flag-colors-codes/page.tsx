@@ -8,19 +8,23 @@ const country = getFlagCountry('ghana')!
 
 export const metadata: Metadata = {
   title: "Ghana Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Ghana flag colors and color codes: #ce2931, #166c48, #fbd632, #121212. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Ghana flag in exact numbers: #ce2931, #166c48, #fbd632, #121212. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/ghana-flag-colors-codes/' },
   keywords: ["ghana flag colors","ghana flag color codes","ghana flag hex","ghana flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/ghana.png', width: 1200, height: 630, alt: 'Flag of Ghana' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Ghana Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Ghana flag colors and color codes: #ce2931, #166c48, #fbd632, #121212. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Ghana flag in exact numbers: #ce2931, #166c48, #fbd632, #121212. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/ghana-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/ghana.png'],
     card: 'summary_large_image',
     title: "Ghana Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Ghana flag colors and color codes: #ce2931, #166c48, #fbd632, #121212. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Ghana flag in exact numbers: #ce2931, #166c48, #fbd632, #121212. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Ghana Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Ghana flag colors and color codes: #ce2931, #166c48, #fbd632, #121212. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Ghana flag in exact numbers: #ce2931, #166c48, #fbd632, #121212. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

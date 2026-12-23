@@ -8,19 +8,23 @@ const country = getFlagCountry('kosovo')!
 
 export const metadata: Metadata = {
   title: "Kosovo Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Kosovo flag colors and color codes: #244aa5, #d0a650, #ffffff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Kosovo flag in exact numbers: #244aa5, #d0a650, #ffffff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/kosovo-flag-colors-codes/' },
   keywords: ["kosovo flag colors","kosovo flag color codes","kosovo flag hex","kosovo flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/kosovo.png', width: 1200, height: 630, alt: 'Flag of Kosovo' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Kosovo Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Kosovo flag colors and color codes: #244aa5, #d0a650, #ffffff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Kosovo flag in exact numbers: #244aa5, #d0a650, #ffffff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/kosovo-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/kosovo.png'],
     card: 'summary_large_image',
     title: "Kosovo Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Kosovo flag colors and color codes: #244aa5, #d0a650, #ffffff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Kosovo flag in exact numbers: #244aa5, #d0a650, #ffffff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Kosovo Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Kosovo flag colors and color codes: #244aa5, #d0a650, #ffffff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Kosovo flag in exact numbers: #244aa5, #d0a650, #ffffff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

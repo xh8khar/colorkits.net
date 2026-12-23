@@ -8,19 +8,23 @@ const country = getFlagCountry('united_arab_emirates')!
 
 export const metadata: Metadata = {
   title: "United Arab Emirates Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "United Arab Emirates flag colors and color codes: #d71700, #ffffff, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The United Arab Emirates flag in exact numbers: #d71700, #ffffff, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/united-arab-emirates-flag-colors-codes/' },
   keywords: ["united arab emirates flag colors","united arab emirates flag color codes","united arab emirates flag hex","united arab emirates flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/united_arab_emirates.png', width: 1200, height: 630, alt: 'Flag of United Arab Emirates' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "United Arab Emirates Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "United Arab Emirates flag colors and color codes: #d71700, #ffffff, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The United Arab Emirates flag in exact numbers: #d71700, #ffffff, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/united-arab-emirates-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/united_arab_emirates.png'],
     card: 'summary_large_image',
     title: "United Arab Emirates Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "United Arab Emirates flag colors and color codes: #d71700, #ffffff, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The United Arab Emirates flag in exact numbers: #d71700, #ffffff, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "United Arab Emirates Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "United Arab Emirates flag colors and color codes: #d71700, #ffffff, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The United Arab Emirates flag in exact numbers: #d71700, #ffffff, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

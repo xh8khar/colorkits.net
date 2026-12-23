@@ -8,19 +8,23 @@ const country = getFlagCountry('libya')!
 
 export const metadata: Metadata = {
   title: "Libya Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Libya flag colors and color codes: #000000, #e70013, #239e46, #ffffff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Libya flag in exact numbers: #000000, #e70013, #239e46, #ffffff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/libya-flag-colors-codes/' },
   keywords: ["libya flag colors","libya flag color codes","libya flag hex","libya flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/libya.png', width: 1200, height: 630, alt: 'Flag of Libya' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Libya Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Libya flag colors and color codes: #000000, #e70013, #239e46, #ffffff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Libya flag in exact numbers: #000000, #e70013, #239e46, #ffffff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/libya-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/libya.png'],
     card: 'summary_large_image',
     title: "Libya Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Libya flag colors and color codes: #000000, #e70013, #239e46, #ffffff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Libya flag in exact numbers: #000000, #e70013, #239e46, #ffffff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Libya Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Libya flag colors and color codes: #000000, #e70013, #239e46, #ffffff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Libya flag in exact numbers: #000000, #e70013, #239e46, #ffffff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

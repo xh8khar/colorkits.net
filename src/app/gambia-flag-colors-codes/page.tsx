@@ -8,19 +8,23 @@ const country = getFlagCountry('gambia')!
 
 export const metadata: Metadata = {
   title: "Gambia Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Gambia flag colors and color codes: #fc0000, #039102, #141490, #ffffff, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Gambia flag in exact numbers: #fc0000, #039102, #141490, #ffffff, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/gambia-flag-colors-codes/' },
   keywords: ["gambia flag colors","gambia flag color codes","gambia flag hex","gambia flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/gambia.png', width: 1200, height: 630, alt: 'Flag of Gambia' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Gambia Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Gambia flag colors and color codes: #fc0000, #039102, #141490, #ffffff, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Gambia flag in exact numbers: #fc0000, #039102, #141490, #ffffff, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/gambia-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/gambia.png'],
     card: 'summary_large_image',
     title: "Gambia Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Gambia flag colors and color codes: #fc0000, #039102, #141490, #ffffff, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Gambia flag in exact numbers: #fc0000, #039102, #141490, #ffffff, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Gambia Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Gambia flag colors and color codes: #fc0000, #039102, #141490, #ffffff, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Gambia flag in exact numbers: #fc0000, #039102, #141490, #ffffff, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

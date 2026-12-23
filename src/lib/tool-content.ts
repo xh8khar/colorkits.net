@@ -1,4 +1,5 @@
 import { tools } from '@/lib/navigation'
+import { FLAG_COUNTRIES } from '@/lib/flagData'
 
 export interface ToolContent {
   whatIs: string
@@ -268,9 +269,35 @@ const categoryFaq: Record<string, { question: string; answer: string }[]> = {
 
 const specificWhatIs: Record<string, string> = {}
 
-const specificHowToUse: Record<string, string[]> = {}
+const specificHowToUse: Record<string, string[]> = {
+  'country-flag-colors': [
+    'Search for a country or territory by name, or filter by the first letter if you already know what you want.',
+    'Click a flag in the grid to load it into the picker above. Then click or drag on the flag to sample any pixel — stripes, stars, emblems, whatever you need.',
+    'Copy HEX, RGB or HSL straight from the sample panel, or tap a palette swatch to copy that hex code.',
+    'Open a country page for the full CMYK and HSV numbers, ready-to-paste CSS variables and a few common questions answered.',
+  ],
+}
 
-const specificFaq: Record<string, { question: string; answer: string }[]> = {}
+const specificFaq: Record<string, { question: string; answer: string }[]> = {
+  'country-flag-colors': [
+    {
+      question: 'How many flags are in this reference?',
+      answer: `There are ${FLAG_COUNTRIES.length} countries and territories in the list, each with its own flag image, extracted palette and dedicated color page.`,
+    },
+    {
+      question: 'Where do the flag colors come from?',
+      answer: 'We sample each palette directly from the flag image shown on the page. You get the main colors with exact HEX and RGB values, plus HSL, HSV and CMYK on the individual country pages.',
+    },
+    {
+      question: 'Can I pick a color that is not in the palette?',
+      answer: 'Yes — click or drag anywhere on the flag in the picker. Any pixel works, and the sampled color appears as HEX, RGB and HSL so you can copy it right away.',
+    },
+    {
+      question: 'Can I use these colors in CSS?',
+      answer: 'Of course. Each country page includes a :root block of CSS custom properties, so you can copy it and reference the colors with var(--flag-…) in your stylesheet.',
+    },
+  ],
+}
 
 function getToolsByCategory(category: string) {
   return tools.filter(t => t.category === category)
@@ -527,7 +554,7 @@ function buildAltWhatIs(name: string): string {
     if (lower.includes('material colors')) return 'The **Material Colors** reference provides the complete Material Design 3 color system, including primary, secondary, tertiary, neutral, and error color palettes. Each palette contains multiple tones for light and dark themes, plus additional colors for specific Material components.'
     if (lower.includes('bootstrap')) return 'The **Bootstrap Colors** reference catalogs all default Bootstrap 5 color variables including semantic colors (primary, secondary, success, danger, warning, info, light, dark) and their utility class equivalents.'
     if (lower.includes('brand colors database')) return 'The **Brand Colors Database** is a searchable collection of official color codes from thousands of companies and brands worldwide. From Fortune 500 companies to popular startups, find the exact brand colors with hex values for competitive analysis, partnerships, and design reference.'
-    if (lower.includes('country flag') || lower.includes('national flag')) return `The **${name}** reference catalogs the official colors used in national flags from countries around the world. Flag colors carry deep cultural and historical significance, and this tool provides the exact color codes for each flag\'s design elements.`
+    if (lower.includes('country flag') || lower.includes('national flag')) return `The **${name}** page is a hand-on-heart reference for flag colors around the world. Pick any flag, hover over a stripe or emblem, and you'll get the exact pixel color as HEX, RGB and HSL. Every country also has its own page with CMYK values, CSS variables and a quick FAQ.`
     if (lower.includes('google')) return 'The **Google Colors** reference provides the official Google brand colors including the primary Google logo colors (blue, red, yellow, green) and extended product palette for Google Workspace, Android, Chrome, and other Google products.'
     if (lower.includes('apple')) return 'The **Apple Colors** reference catalogs Apple\'s design system colors used across iOS, macOS, watchOS, and their brand materials. It includes system colors, semantic interface colors, and brand palette references for Apple platform design.'
     if (lower.includes('microsoft')) return 'The **Microsoft Colors** reference documents Microsoft brand colors and Fluent Design system palette. It includes the official Microsoft logo colors and the comprehensive Fluent UI color tokens used across Microsoft 365 and Windows.'

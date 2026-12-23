@@ -7,11 +7,17 @@ export const metadata: Metadata = {
   alternates: { canonical: '/gradient-exporter/' },
   keywords: ['gradient exporter', 'export gradient', 'gradient to css', 'gradient to svg', 'gradient download'],
   openGraph: {
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'ColorKits — Free Online Color Tools' }],
+    type: 'website',
+    siteName: 'ColorKits',
+    locale: 'en_US',
     url: 'https://www.colorkits.net/gradient-exporter/',
     title: 'Gradient Exporter - Free Online Color Tool | ColorKits',
     description: 'Create beautiful gradient exporter with customizable options.',
   },
   twitter: {
+    card: 'summary_large_image',
+    images: ['/og-image.png'],
     title: 'Gradient Exporter - Free Online Color Tool | ColorKits',
     description: 'Create beautiful gradient exporter with customizable options.',
   },

@@ -8,19 +8,23 @@ const country = getFlagCountry('guatemala')!
 
 export const metadata: Metadata = {
   title: "Guatemala Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Guatemala flag colors and color codes: #4997d0, #ffffff, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Guatemala flag in exact numbers: #4997d0, #ffffff, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/guatemala-flag-colors-codes/' },
   keywords: ["guatemala flag colors","guatemala flag color codes","guatemala flag hex","guatemala flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/guatemala.png', width: 1200, height: 630, alt: 'Flag of Guatemala' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Guatemala Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Guatemala flag colors and color codes: #4997d0, #ffffff, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Guatemala flag in exact numbers: #4997d0, #ffffff, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/guatemala-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/guatemala.png'],
     card: 'summary_large_image',
     title: "Guatemala Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Guatemala flag colors and color codes: #4997d0, #ffffff, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Guatemala flag in exact numbers: #4997d0, #ffffff, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Guatemala Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Guatemala flag colors and color codes: #4997d0, #ffffff, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Guatemala flag in exact numbers: #4997d0, #ffffff, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

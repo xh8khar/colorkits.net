@@ -8,19 +8,23 @@ const country = getFlagCountry('france')!
 
 export const metadata: Metadata = {
   title: "France Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "France flag colors and color codes: #ffffff, #ce2c23, #002f79, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The France flag in exact numbers: #ffffff, #ce2c23, #002f79, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/france-flag-colors-codes/' },
   keywords: ["france flag colors","france flag color codes","france flag hex","france flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/france.png', width: 1200, height: 630, alt: 'Flag of France' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "France Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "France flag colors and color codes: #ffffff, #ce2c23, #002f79, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The France flag in exact numbers: #ffffff, #ce2c23, #002f79, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/france-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/france.png'],
     card: 'summary_large_image',
     title: "France Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "France flag colors and color codes: #ffffff, #ce2c23, #002f79, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The France flag in exact numbers: #ffffff, #ce2c23, #002f79, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "France Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "France flag colors and color codes: #ffffff, #ce2c23, #002f79, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The France flag in exact numbers: #ffffff, #ce2c23, #002f79, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

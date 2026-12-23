@@ -8,19 +8,23 @@ const country = getFlagCountry('scotland')!
 
 export const metadata: Metadata = {
   title: "Scotland Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Scotland flag colors and color codes: #010080, #ffffff, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Scotland flag in exact numbers: #010080, #ffffff, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/scotland-flag-colors-codes/' },
   keywords: ["scotland flag colors","scotland flag color codes","scotland flag hex","scotland flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/scotland.png', width: 1200, height: 630, alt: 'Flag of Scotland' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Scotland Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Scotland flag colors and color codes: #010080, #ffffff, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Scotland flag in exact numbers: #010080, #ffffff, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/scotland-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/scotland.png'],
     card: 'summary_large_image',
     title: "Scotland Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Scotland flag colors and color codes: #010080, #ffffff, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Scotland flag in exact numbers: #010080, #ffffff, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Scotland Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Scotland flag colors and color codes: #010080, #ffffff, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Scotland flag in exact numbers: #010080, #ffffff, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

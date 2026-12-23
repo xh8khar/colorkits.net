@@ -7,11 +7,17 @@ export const metadata: Metadata = {
   alternates: { canonical: '/brand-color-finder/' },
   keywords: ['brand color finder', 'brand color finder tool', 'brand color finder online', 'color extractor', 'color analyzer'],
   openGraph: {
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'ColorKits — Free Online Color Tools' }],
+    type: 'website',
+    siteName: 'ColorKits',
+    locale: 'en_US',
     url: 'https://www.colorkits.net/brand-color-finder/',
     title: 'Brand Color Finder - Free Online Color Tool | ColorKits',
     description: 'Find and identify brand colors from any website or logo.',
   },
   twitter: {
+    card: 'summary_large_image',
+    images: ['/og-image.png'],
     title: 'Brand Color Finder - Free Online Color Tool | ColorKits',
     description: 'Find and identify brand colors from any website or logo.',
   },

@@ -8,19 +8,23 @@ const country = getFlagCountry('morocco')!
 
 export const metadata: Metadata = {
   title: "Morocco Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Morocco flag colors and color codes: #df2027, #000000, #009865. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Morocco flag in exact numbers: #df2027, #000000, #009865. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/morocco-flag-colors-codes/' },
   keywords: ["morocco flag colors","morocco flag color codes","morocco flag hex","morocco flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/morocco.png', width: 1200, height: 630, alt: 'Flag of Morocco' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Morocco Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Morocco flag colors and color codes: #df2027, #000000, #009865. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Morocco flag in exact numbers: #df2027, #000000, #009865. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/morocco-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/morocco.png'],
     card: 'summary_large_image',
     title: "Morocco Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Morocco flag colors and color codes: #df2027, #000000, #009865. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Morocco flag in exact numbers: #df2027, #000000, #009865. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Morocco Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Morocco flag colors and color codes: #df2027, #000000, #009865. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Morocco flag in exact numbers: #df2027, #000000, #009865. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

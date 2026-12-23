@@ -7,11 +7,17 @@ export const metadata: Metadata = {
   alternates: { canonical: '/website-screenshot-color-extractor/' },
   keywords: ['website screenshot color extractor', 'website screenshot color extractor tool', 'website screenshot color extractor online', 'color extractor', 'color analyzer'],
   openGraph: {
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'ColorKits — Free Online Color Tools' }],
+    type: 'website',
+    siteName: 'ColorKits',
+    locale: 'en_US',
     url: 'https://www.colorkits.net/website-screenshot-color-extractor/',
     title: 'Website Screenshot Color Extractor - Free Online Color Tool | ColorKits',
     description: 'Analyze and detect colors in images and designs.',
   },
   twitter: {
+    card: 'summary_large_image',
+    images: ['/og-image.png'],
     title: 'Website Screenshot Color Extractor - Free Online Color Tool | ColorKits',
     description: 'Analyze and detect colors in images and designs.',
   },

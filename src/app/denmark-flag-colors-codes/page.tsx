@@ -8,19 +8,23 @@ const country = getFlagCountry('denmark')!
 
 export const metadata: Metadata = {
   title: "Denmark Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Denmark flag colors and color codes: #d02a3e, #fafafa, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Denmark flag in exact numbers: #d02a3e, #fafafa, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/denmark-flag-colors-codes/' },
   keywords: ["denmark flag colors","denmark flag color codes","denmark flag hex","denmark flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/denmark.png', width: 1200, height: 630, alt: 'Flag of Denmark' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Denmark Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Denmark flag colors and color codes: #d02a3e, #fafafa, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Denmark flag in exact numbers: #d02a3e, #fafafa, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/denmark-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/denmark.png'],
     card: 'summary_large_image',
     title: "Denmark Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Denmark flag colors and color codes: #d02a3e, #fafafa, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Denmark flag in exact numbers: #d02a3e, #fafafa, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Denmark Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Denmark flag colors and color codes: #d02a3e, #fafafa, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Denmark flag in exact numbers: #d02a3e, #fafafa, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

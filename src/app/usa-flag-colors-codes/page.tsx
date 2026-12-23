@@ -8,19 +8,23 @@ const country = getFlagCountry('usa')!
 
 export const metadata: Metadata = {
   title: "USA Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "USA flag colors and color codes: #ffffff, #bf2033, #213065, #2b2c2d, #e39da5. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The USA flag in exact numbers: #ffffff, #bf2033, #213065, #2b2c2d, #e39da5. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/usa-flag-colors-codes/' },
   keywords: ["usa flag colors","usa flag color codes","usa flag hex","usa flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/usa.png', width: 1200, height: 630, alt: 'Flag of USA' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "USA Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "USA flag colors and color codes: #ffffff, #bf2033, #213065, #2b2c2d, #e39da5. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The USA flag in exact numbers: #ffffff, #bf2033, #213065, #2b2c2d, #e39da5. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/usa-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/usa.png'],
     card: 'summary_large_image',
     title: "USA Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "USA flag colors and color codes: #ffffff, #bf2033, #213065, #2b2c2d, #e39da5. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The USA flag in exact numbers: #ffffff, #bf2033, #213065, #2b2c2d, #e39da5. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "USA Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "USA flag colors and color codes: #ffffff, #bf2033, #213065, #2b2c2d, #e39da5. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The USA flag in exact numbers: #ffffff, #bf2033, #213065, #2b2c2d, #e39da5. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

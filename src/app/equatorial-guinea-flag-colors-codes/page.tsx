@@ -8,19 +8,23 @@ const country = getFlagCountry('equatorial_guinea')!
 
 export const metadata: Metadata = {
   title: "Equatorial Guinea Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Equatorial Guinea flag colors and color codes: #3e9a00, #e32118, #ffffff, #0073ce, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Equatorial Guinea flag in exact numbers: #3e9a00, #e32118, #ffffff, #0073ce, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/equatorial-guinea-flag-colors-codes/' },
   keywords: ["equatorial guinea flag colors","equatorial guinea flag color codes","equatorial guinea flag hex","equatorial guinea flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/equatorial_guinea.png', width: 1200, height: 630, alt: 'Flag of Equatorial Guinea' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Equatorial Guinea Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Equatorial Guinea flag colors and color codes: #3e9a00, #e32118, #ffffff, #0073ce, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Equatorial Guinea flag in exact numbers: #3e9a00, #e32118, #ffffff, #0073ce, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/equatorial-guinea-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/equatorial_guinea.png'],
     card: 'summary_large_image',
     title: "Equatorial Guinea Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Equatorial Guinea flag colors and color codes: #3e9a00, #e32118, #ffffff, #0073ce, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Equatorial Guinea flag in exact numbers: #3e9a00, #e32118, #ffffff, #0073ce, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Equatorial Guinea Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Equatorial Guinea flag colors and color codes: #3e9a00, #e32118, #ffffff, #0073ce, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Equatorial Guinea flag in exact numbers: #3e9a00, #e32118, #ffffff, #0073ce, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

@@ -8,19 +8,23 @@ const country = getFlagCountry('comoros')!
 
 export const metadata: Metadata = {
   title: "Comoros Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Comoros flag colors and color codes: #3d8e33, #ffc61e, #3a75c4, #ffffff, #ce1126. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Comoros flag in exact numbers: #3d8e33, #ffc61e, #3a75c4, #ffffff, #ce1126. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/comoros-flag-colors-codes/' },
   keywords: ["comoros flag colors","comoros flag color codes","comoros flag hex","comoros flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/comoros.png', width: 1200, height: 630, alt: 'Flag of Comoros' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Comoros Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Comoros flag colors and color codes: #3d8e33, #ffc61e, #3a75c4, #ffffff, #ce1126. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Comoros flag in exact numbers: #3d8e33, #ffc61e, #3a75c4, #ffffff, #ce1126. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/comoros-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/comoros.png'],
     card: 'summary_large_image',
     title: "Comoros Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Comoros flag colors and color codes: #3d8e33, #ffc61e, #3a75c4, #ffffff, #ce1126. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Comoros flag in exact numbers: #3d8e33, #ffc61e, #3a75c4, #ffffff, #ce1126. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Comoros Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Comoros flag colors and color codes: #3d8e33, #ffc61e, #3a75c4, #ffffff, #ce1126. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Comoros flag in exact numbers: #3d8e33, #ffc61e, #3a75c4, #ffffff, #ce1126. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

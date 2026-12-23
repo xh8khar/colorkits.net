@@ -63,22 +63,27 @@ export function buildTeamFaq(team: TeamWithColors, codes: TeamColorCodes[], medi
   const colorList = team.colors.map(c => `${c.name} (${c.hex})`).join(', ')
   const hexList = team.colors.map(c => c.hex).join(', ')
   const rgbList = codes.map(c => `${c.hex} = ${c.rgb}`).join('; ')
+  const count = team.colors.length
   return [
     {
-      q: `What are the main colors of ${name}?`,
-      a: `The ${name} ${media} uses ${team.colors.length} primary colors: ${colorList}.`,
+      q: `What colors does the ${name} ${media} use?`,
+      a: `The short version: ${colorList}. Those are the ${count} main color${count === 1 ? '' : 's'} we pulled from the ${media} artwork.`,
     },
     {
       q: `What are the ${name} color codes?`,
-      a: `${name} color HEX codes are ${hexList}. In RGB: ${rgbList}.`,
+      a: `In HEX: ${hexList}. If you need RGB: ${rgbList}. HSL, HSV and CMYK are listed on this page too.`,
     },
     {
-      q: `Can I pick exact colors from the ${name} logo image?`,
-      a: `Yes. Click or drag anywhere on the ${name} ${media} at the top of this page to sample any pixel. The picked color appears instantly as HEX, RGB and HSL so you can copy it.`,
+      q: `Can I pick a color that isn't in the ${name} palette?`,
+      a: `Absolutely. Click or drag anywhere on the ${media} at the top of this page to sample any pixel — outlines and gradients included. The color shows up right away as HEX, RGB and HSL.`,
     },
     {
-      q: `How do I use ${name} colors in CSS?`,
-      a: `Copy the CSS custom properties snippet on this page and use var(${teamCssPrefix(team)}-…) in your stylesheets, or paste the HEX, RGB and HSL values directly into your CSS.`,
+      q: `How do I use the ${name} colors in CSS?`,
+      a: `Grab the :root custom property block above and use var(${teamCssPrefix(team)}-…) in your stylesheet. If you only need one shade, the HEX, RGB and HSL values are all click-to-copy.`,
+    },
+    {
+      q: `Are these the official ${name} brand colors?`,
+      a: `They're sampled from the ${media} image on this page, not from an official brand manual. Teams and companies do update their palettes, so use them as a solid working reference and double-check anything mission-critical.`,
     },
   ]
 }

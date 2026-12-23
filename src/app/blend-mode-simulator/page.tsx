@@ -7,11 +7,17 @@ export const metadata: Metadata = {
   alternates: { canonical: '/blend-mode-simulator/' },
   keywords: ['blend mode simulator', 'blend mode simulator online', 'color blindness simulator', 'accessibility testing tool', 'color vision deficiency simulator'],
   openGraph: {
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'ColorKits — Free Online Color Tools' }],
+    type: 'website',
+    siteName: 'ColorKits',
+    locale: 'en_US',
     url: 'https://www.colorkits.net/blend-mode-simulator/',
     title: 'Blend Mode Simulator - Free Online Color Tool | ColorKits',
     description: 'Simulate color vision deficiencies to design for accessibility.',
   },
   twitter: {
+    card: 'summary_large_image',
+    images: ['/og-image.png'],
     title: 'Blend Mode Simulator - Free Online Color Tool | ColorKits',
     description: 'Simulate color vision deficiencies to design for accessibility.',
   },

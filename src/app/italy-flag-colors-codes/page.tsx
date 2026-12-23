@@ -8,19 +8,23 @@ const country = getFlagCountry('italy')!
 
 export const metadata: Metadata = {
   title: "Italy Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Italy flag colors and color codes: #ffffff, #ed1c2e, #24923c, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Italy flag in exact numbers: #ffffff, #ed1c2e, #24923c, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/italy-flag-colors-codes/' },
   keywords: ["italy flag colors","italy flag color codes","italy flag hex","italy flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/italy.png', width: 1200, height: 630, alt: 'Flag of Italy' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Italy Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Italy flag colors and color codes: #ffffff, #ed1c2e, #24923c, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Italy flag in exact numbers: #ffffff, #ed1c2e, #24923c, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/italy-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/italy.png'],
     card: 'summary_large_image',
     title: "Italy Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Italy flag colors and color codes: #ffffff, #ed1c2e, #24923c, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Italy flag in exact numbers: #ffffff, #ed1c2e, #24923c, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Italy Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Italy flag colors and color codes: #ffffff, #ed1c2e, #24923c, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Italy flag in exact numbers: #ffffff, #ed1c2e, #24923c, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

@@ -7,11 +7,17 @@ export const metadata: Metadata = {
   alternates: { canonical: '/premier-league-colors/' },
   keywords: ['premier league colors', 'premier league colors tool', 'premier league colors online', 'premier league colors color tool'],
   openGraph: {
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'ColorKits — Free Online Color Tools' }],
+    type: 'website',
+    siteName: 'ColorKits',
+    locale: 'en_US',
     url: 'https://www.colorkits.net/premier-league-colors/',
     title: 'Premier League Team Colors - Free Online Color Tool | ColorKits',
     description: 'Browse and explore premier league team colors for your design projects.',
   },
   twitter: {
+    card: 'summary_large_image',
+    images: ['/og-image.png'],
     title: 'Premier League Team Colors - Free Online Color Tool | ColorKits',
     description: 'Browse and explore premier league team colors for your design projects.',
   },

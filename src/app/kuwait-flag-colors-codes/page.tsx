@@ -8,19 +8,23 @@ const country = getFlagCountry('kuwait')!
 
 export const metadata: Metadata = {
   title: "Kuwait Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Kuwait flag colors and color codes: #00aa00, #f20000, #ffffff, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Kuwait flag in exact numbers: #00aa00, #f20000, #ffffff, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/kuwait-flag-colors-codes/' },
   keywords: ["kuwait flag colors","kuwait flag color codes","kuwait flag hex","kuwait flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/kuwait.png', width: 1200, height: 630, alt: 'Flag of Kuwait' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Kuwait Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Kuwait flag colors and color codes: #00aa00, #f20000, #ffffff, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Kuwait flag in exact numbers: #00aa00, #f20000, #ffffff, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/kuwait-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/kuwait.png'],
     card: 'summary_large_image',
     title: "Kuwait Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Kuwait flag colors and color codes: #00aa00, #f20000, #ffffff, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Kuwait flag in exact numbers: #00aa00, #f20000, #ffffff, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Kuwait Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Kuwait flag colors and color codes: #00aa00, #f20000, #ffffff, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Kuwait flag in exact numbers: #00aa00, #f20000, #ffffff, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

@@ -8,19 +8,23 @@ const country = getFlagCountry('austria')!
 
 export const metadata: Metadata = {
   title: "Austria Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Austria flag colors and color codes: #d72b2c, #ffffff, #2b2c2d, #8b2c2d, #f4c7c7. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Austria flag in exact numbers: #d72b2c, #ffffff, #2b2c2d, #8b2c2d, #f4c7c7. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/austria-flag-colors-codes/' },
   keywords: ["austria flag colors","austria flag color codes","austria flag hex","austria flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/austria.png', width: 1200, height: 630, alt: 'Flag of Austria' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Austria Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Austria flag colors and color codes: #d72b2c, #ffffff, #2b2c2d, #8b2c2d, #f4c7c7. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Austria flag in exact numbers: #d72b2c, #ffffff, #2b2c2d, #8b2c2d, #f4c7c7. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/austria-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/austria.png'],
     card: 'summary_large_image',
     title: "Austria Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Austria flag colors and color codes: #d72b2c, #ffffff, #2b2c2d, #8b2c2d, #f4c7c7. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Austria flag in exact numbers: #d72b2c, #ffffff, #2b2c2d, #8b2c2d, #f4c7c7. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Austria Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Austria flag colors and color codes: #d72b2c, #ffffff, #2b2c2d, #8b2c2d, #f4c7c7. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Austria flag in exact numbers: #d72b2c, #ffffff, #2b2c2d, #8b2c2d, #f4c7c7. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

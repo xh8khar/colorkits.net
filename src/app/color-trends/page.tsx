@@ -7,11 +7,17 @@ export const metadata: Metadata = {
   alternates: { canonical: '/color-trends/' },
   keywords: ['color trends', 'trending colors', 'color trends tool', 'popular colors', 'color trends 2026'],
   openGraph: {
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'ColorKits — Free Online Color Tools' }],
+    type: 'website',
+    siteName: 'ColorKits',
+    locale: 'en_US',
     url: 'https://www.colorkits.net/color-trends/',
     title: 'Color Trends - Free Online Color Tool | ColorKits',
     description: 'Explore current color trends for your design projects.',
   },
   twitter: {
+    card: 'summary_large_image',
+    images: ['/og-image.png'],
     title: 'Color Trends - Free Online Color Tool | ColorKits',
     description: 'Explore current color trends for your design projects.',
   },

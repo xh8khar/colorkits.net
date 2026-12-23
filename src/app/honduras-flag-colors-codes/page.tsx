@@ -8,19 +8,23 @@ const country = getFlagCountry('honduras')!
 
 export const metadata: Metadata = {
   title: "Honduras Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Honduras flag colors and color codes: #0705a6, #ffffff, #000000, #d5d6ec. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Honduras flag in exact numbers: #0705a6, #ffffff, #000000, #d5d6ec. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/honduras-flag-colors-codes/' },
   keywords: ["honduras flag colors","honduras flag color codes","honduras flag hex","honduras flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/honduras.png', width: 1200, height: 630, alt: 'Flag of Honduras' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Honduras Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Honduras flag colors and color codes: #0705a6, #ffffff, #000000, #d5d6ec. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Honduras flag in exact numbers: #0705a6, #ffffff, #000000, #d5d6ec. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/honduras-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/honduras.png'],
     card: 'summary_large_image',
     title: "Honduras Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Honduras flag colors and color codes: #0705a6, #ffffff, #000000, #d5d6ec. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Honduras flag in exact numbers: #0705a6, #ffffff, #000000, #d5d6ec. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Honduras Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Honduras flag colors and color codes: #0705a6, #ffffff, #000000, #d5d6ec. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Honduras flag in exact numbers: #0705a6, #ffffff, #000000, #d5d6ec. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

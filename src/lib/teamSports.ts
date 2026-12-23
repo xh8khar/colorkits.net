@@ -67,30 +67,30 @@ function pickFeatured<T extends { name: string }>(teams: T[], names: string[]): 
 
 function makeHowToUse(teamNoun: string, media: string): string[] {
   return [
-    `Search for your ${teamNoun} by name, filter by first letter, or click any ${media} to load it in the picker.`,
-    `Click or drag anywhere on the ${media} image to sample an exact pixel color — HEX, RGB and HSL update instantly.`,
-    'Copy any value from the sampled color panel, copy the CSS variable, or click any palette card to copy its HEX code.',
-    'Open its dedicated color codes page for RGB, HSL, HSV, CMYK values, CSS variables and ready-to-copy snippets.',
+    `Find your ${teamNoun} with the search box or letter filter — or just tap the ${media} you spot in the grid.`,
+    `Once it's loaded in the picker, click or drag across the ${media} to grab the exact color under your cursor. HEX, RGB and HSL update as you move.`,
+    `Found the shade you want? Tap any value in the palette to copy it, or grab the CSS variable snippet if you're pasting it straight into a stylesheet.`,
+    `Want the full breakdown? Open the dedicated page for that ${teamNoun} — it has HSV, CMYK, copy-ready CSS and answers to the questions people ask most.`,
   ]
 }
 
 function makeFaq(sportLabel: string, collectionLabel: string, media: string, count: number): TeamSportFaq[] {
   return [
     {
-      q: `How many ${sportLabel} teams are in this color database?`,
-      a: `This page includes ${media === 'logo' ? 'logos' : 'crests'} and extracted color palettes for ${count.toLocaleString('en-US')} ${collectionLabel}, with a dedicated color codes page for each one.`,
+      q: `How many ${sportLabel} teams are covered here?`,
+      a: `We've collected ${media === 'logo' ? 'logos' : 'crests'} and color palettes for ${count.toLocaleString('en-US')} ${collectionLabel}. Every one has its own page with the full set of color codes.`,
     },
     {
-      q: `How are the ${sportLabel} team colors extracted?`,
-      a: `Each palette is sampled directly from the team ${media} image. The most dominant opaque colors are grouped and listed with their HEX and RGB values, so the colors match the artwork.`,
+      q: `Where do the ${sportLabel} colors come from?`,
+      a: `They're sampled straight from the ${media} image you see on this page. We group the main opaque colors and list their HEX and RGB values, so what you copy matches the artwork rather than a guess.`,
     },
     {
-      q: `Can I pick a color from a team ${media} that is not listed in the palette?`,
-      a: `Yes. Click or drag on the ${media} image in the picker above. Any pixel color can be sampled and copied as HEX, RGB or HSL, including badge details and outlines.`,
+      q: `Can I pick a color that isn't in the ${sportLabel} palette?`,
+      a: `Of course. Click or drag anywhere on the ${media} in the picker above. You can sample any pixel — outlines, badge details, gradients — and copy it as HEX, RGB or HSL.`,
     },
     {
-      q: `Are these official ${sportLabel} team brand colors?`,
-      a: `The colors are extracted from the team ${media}s shown on this page. Teams and leagues sometimes use slightly different official brand guidelines, so use these as a practical reference for fan projects, design and CSS.`,
+      q: `Are these the official ${sportLabel} colors?`,
+      a: `They're taken from the ${media}s shown here, not from an official brand handbook. Teams and leagues often tweak their colors over time, so treat these as a handy reference for fan work, mockups and CSS.`,
     },
   ]
 }
@@ -256,7 +256,7 @@ export const TEAM_SPORTS: Record<TeamSport, TeamSportConfig> = {
     id: 'college-football',
     hubPath: '/college-football-team-colors/',
     hubLabel: 'College Football Team Colors',
-    pageName: name => `${name} Color Codes`,
+    pageName: name => `${name} College Football Color Codes`,
     eyebrow: 'College Football Teams',
     media: 'logo',
     MediaLabel: 'Logo',
@@ -272,7 +272,7 @@ export const TEAM_SPORTS: Record<TeamSport, TeamSportConfig> = {
     id: 'college-basketball',
     hubPath: '/college-basketball-team-colors/',
     hubLabel: 'College Basketball Team Colors',
-    pageName: name => `${name} Color Codes`,
+    pageName: name => `${name} College Basketball Color Codes`,
     eyebrow: 'College Basketball Teams',
     media: 'logo',
     MediaLabel: 'Logo',
@@ -297,7 +297,7 @@ export const TEAM_SPORTS: Record<TeamSport, TeamSportConfig> = {
     teamNoun: 'company',
     relatedTitle: 'Company',
     teams: COMPANY_TEAM_RECORDS,
-    teamPath: team => `/company-logos/${team.slug}/`,
+    teamPath: team => `/${team.slug}-company-color-codes/`,
     itemSingular: 'company',
     itemPlural: 'companies',
     searchLabel: 'company logos',
@@ -307,27 +307,27 @@ export const TEAM_SPORTS: Record<TeamSport, TeamSportConfig> = {
     featuredNames: ['Apple', 'Alphabet (Google)', 'Microsoft', 'NVIDIA', 'Amazon', 'SpaceX', 'Anthropic', 'Broadcom'],
     collectionLabel: 'public companies',
     howToUse: [
-      'Search 300 major public companies by name, filter by first letter, or click any logo to load it in the picker.',
-      'Click or drag anywhere on the company logo image to sample an exact pixel color — HEX, RGB and HSL update instantly.',
-      'Copy any value from the sampled color panel, copy the CSS variable, or click any palette card to copy its HEX code.',
-      'Open the company’s dedicated logo color page for RGB, HSL, HSV, CMYK values, CSS variables and ready-to-copy snippets.',
+      'Look up a company by name, narrow things down with the letter filter, or just click a logo in the grid to load it in the picker.',
+      'With the logo loaded, click or drag anywhere on it to sample the exact pixel color. HEX, RGB and HSL change as you move.',
+      'Copy a value from the sample panel, snag the CSS variable, or tap any swatch card to copy its HEX code.',
+      'Each company also has its own page with RGB, HSL, HSV, CMYK, CSS snippets and a short FAQ.',
     ],
     faq: [
       {
         q: 'How many companies are in this logo color database?',
-        a: `This page includes logos and extracted color palettes for ${COMPANY_LOGOS.length} major public companies, with a dedicated logo color page for each one.`,
+        a: `There are ${COMPANY_LOGOS.length} major public companies here, each with its own logo, extracted palette and dedicated color page.`,
       },
       {
         q: 'How are the company logo colors extracted?',
-        a: 'Each palette is sampled directly from the company logo image. The most dominant opaque colors are grouped and listed with their HEX and RGB values, so the colors match the artwork.',
+        a: 'We sample each palette directly from the logo image. The dominant opaque colors are grouped together with their HEX and RGB values, so the swatches line up with the artwork you see.',
       },
       {
         q: 'Can I pick a color from a company logo that is not listed in the palette?',
-        a: 'Yes. Click or drag on the company logo in the picker above. Any pixel color can be sampled and copied as HEX, RGB or HSL, including brand marks, outlines and gradients.',
+        a: 'Yep. Click or drag on the logo in the picker above. Any pixel works — brand marks, outlines, gradients — and you can copy it as HEX, RGB or HSL right away.',
       },
       {
         q: 'Are these official company brand colors?',
-        a: 'The colors are extracted from the company logos shown on this page. Companies sometimes update their brand guidelines or use different colors across products, so use these as a practical reference for design and CSS.',
+        a: 'They come from the logo images shown here rather than a formal brand guide. Companies change their identities from time to time, so use these as a practical reference for design and CSS.',
       },
     ],
   }),

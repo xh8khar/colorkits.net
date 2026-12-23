@@ -8,19 +8,23 @@ const country = getFlagCountry('luxembourg')!
 
 export const metadata: Metadata = {
   title: "Luxembourg Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Luxembourg flag colors and color codes: #ffffff, #fb1e04, #0099ff, #000000, #b2dfff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Luxembourg flag in exact numbers: #ffffff, #fb1e04, #0099ff, #000000, #b2dfff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/luxembourg-flag-colors-codes/' },
   keywords: ["luxembourg flag colors","luxembourg flag color codes","luxembourg flag hex","luxembourg flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/luxembourg.png', width: 1200, height: 630, alt: 'Flag of Luxembourg' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Luxembourg Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Luxembourg flag colors and color codes: #ffffff, #fb1e04, #0099ff, #000000, #b2dfff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Luxembourg flag in exact numbers: #ffffff, #fb1e04, #0099ff, #000000, #b2dfff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/luxembourg-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/luxembourg.png'],
     card: 'summary_large_image',
     title: "Luxembourg Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Luxembourg flag colors and color codes: #ffffff, #fb1e04, #0099ff, #000000, #b2dfff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Luxembourg flag in exact numbers: #ffffff, #fb1e04, #0099ff, #000000, #b2dfff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Luxembourg Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Luxembourg flag colors and color codes: #ffffff, #fb1e04, #0099ff, #000000, #b2dfff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Luxembourg flag in exact numbers: #ffffff, #fb1e04, #0099ff, #000000, #b2dfff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

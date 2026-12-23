@@ -8,19 +8,23 @@ const country = getFlagCountry('palau')!
 
 export const metadata: Metadata = {
   title: "Palau Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Palau flag colors and color codes: #4aadd6, #ffde00, #80bc96. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Palau flag in exact numbers: #4aadd6, #ffde00, #80bc96. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/palau-flag-colors-codes/' },
   keywords: ["palau flag colors","palau flag color codes","palau flag hex","palau flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/palau.png', width: 1200, height: 630, alt: 'Flag of Palau' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Palau Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Palau flag colors and color codes: #4aadd6, #ffde00, #80bc96. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Palau flag in exact numbers: #4aadd6, #ffde00, #80bc96. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/palau-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/palau.png'],
     card: 'summary_large_image',
     title: "Palau Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Palau flag colors and color codes: #4aadd6, #ffde00, #80bc96. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Palau flag in exact numbers: #4aadd6, #ffde00, #80bc96. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Palau Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Palau flag colors and color codes: #4aadd6, #ffde00, #80bc96. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Palau flag in exact numbers: #4aadd6, #ffde00, #80bc96. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

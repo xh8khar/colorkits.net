@@ -8,19 +8,23 @@ const country = getFlagCountry('cayman_islands')!
 
 export const metadata: Metadata = {
   title: "Cayman Islands Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Cayman Islands flag colors and color codes: #040464, #ffffff, #cc0404, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Cayman Islands flag in exact numbers: #040464, #ffffff, #cc0404, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/cayman-islands-flag-colors-codes/' },
   keywords: ["cayman islands flag colors","cayman islands flag color codes","cayman islands flag hex","cayman islands flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/cayman_islands.png', width: 1200, height: 630, alt: 'Flag of Cayman Islands' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Cayman Islands Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Cayman Islands flag colors and color codes: #040464, #ffffff, #cc0404, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Cayman Islands flag in exact numbers: #040464, #ffffff, #cc0404, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/cayman-islands-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/cayman_islands.png'],
     card: 'summary_large_image',
     title: "Cayman Islands Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Cayman Islands flag colors and color codes: #040464, #ffffff, #cc0404, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Cayman Islands flag in exact numbers: #040464, #ffffff, #cc0404, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Cayman Islands Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Cayman Islands flag colors and color codes: #040464, #ffffff, #cc0404, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Cayman Islands flag in exact numbers: #040464, #ffffff, #cc0404, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

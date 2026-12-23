@@ -8,19 +8,23 @@ const country = getFlagCountry('thailand')!
 
 export const metadata: Metadata = {
   title: "Thailand Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Thailand flag colors and color codes: #ffffff, #273476, #dd2c33, #2b2c2d, #8f2c30. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Thailand flag in exact numbers: #ffffff, #273476, #dd2c33, #2b2c2d, #8f2c30. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/thailand-flag-colors-codes/' },
   keywords: ["thailand flag colors","thailand flag color codes","thailand flag hex","thailand flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/thailand.png', width: 1200, height: 630, alt: 'Flag of Thailand' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Thailand Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Thailand flag colors and color codes: #ffffff, #273476, #dd2c33, #2b2c2d, #8f2c30. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Thailand flag in exact numbers: #ffffff, #273476, #dd2c33, #2b2c2d, #8f2c30. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/thailand-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/thailand.png'],
     card: 'summary_large_image',
     title: "Thailand Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Thailand flag colors and color codes: #ffffff, #273476, #dd2c33, #2b2c2d, #8f2c30. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Thailand flag in exact numbers: #ffffff, #273476, #dd2c33, #2b2c2d, #8f2c30. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Thailand Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Thailand flag colors and color codes: #ffffff, #273476, #dd2c33, #2b2c2d, #8f2c30. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Thailand flag in exact numbers: #ffffff, #273476, #dd2c33, #2b2c2d, #8f2c30. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

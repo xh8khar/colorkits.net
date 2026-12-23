@@ -8,19 +8,23 @@ const country = getFlagCountry('slovenia')!
 
 export const metadata: Metadata = {
   title: "Slovenia Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Slovenia flag colors and color codes: #0200ae, #cb0100, #ffffff, #000000, #61226b. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Slovenia flag in exact numbers: #0200ae, #cb0100, #ffffff, #000000, #61226b. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/slovenia-flag-colors-codes/' },
   keywords: ["slovenia flag colors","slovenia flag color codes","slovenia flag hex","slovenia flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/slovenia.png', width: 1200, height: 630, alt: 'Flag of Slovenia' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Slovenia Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Slovenia flag colors and color codes: #0200ae, #cb0100, #ffffff, #000000, #61226b. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Slovenia flag in exact numbers: #0200ae, #cb0100, #ffffff, #000000, #61226b. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/slovenia-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/slovenia.png'],
     card: 'summary_large_image',
     title: "Slovenia Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Slovenia flag colors and color codes: #0200ae, #cb0100, #ffffff, #000000, #61226b. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Slovenia flag in exact numbers: #0200ae, #cb0100, #ffffff, #000000, #61226b. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Slovenia Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Slovenia flag colors and color codes: #0200ae, #cb0100, #ffffff, #000000, #61226b. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Slovenia flag in exact numbers: #0200ae, #cb0100, #ffffff, #000000, #61226b. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

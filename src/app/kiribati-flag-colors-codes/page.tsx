@@ -8,19 +8,23 @@ const country = getFlagCountry('kiribati')!
 
 export const metadata: Metadata = {
   title: "Kiribati Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Kiribati flag colors and color codes: #ce1126, #003f87, #ffffff, #fcd116. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Kiribati flag in exact numbers: #ce1126, #003f87, #ffffff, #fcd116. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/kiribati-flag-colors-codes/' },
   keywords: ["kiribati flag colors","kiribati flag color codes","kiribati flag hex","kiribati flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/kiribati.png', width: 1200, height: 630, alt: 'Flag of Kiribati' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Kiribati Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Kiribati flag colors and color codes: #ce1126, #003f87, #ffffff, #fcd116. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Kiribati flag in exact numbers: #ce1126, #003f87, #ffffff, #fcd116. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/kiribati-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/kiribati.png'],
     card: 'summary_large_image',
     title: "Kiribati Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Kiribati flag colors and color codes: #ce1126, #003f87, #ffffff, #fcd116. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Kiribati flag in exact numbers: #ce1126, #003f87, #ffffff, #fcd116. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Kiribati Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Kiribati flag colors and color codes: #ce1126, #003f87, #ffffff, #fcd116. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Kiribati flag in exact numbers: #ce1126, #003f87, #ffffff, #fcd116. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

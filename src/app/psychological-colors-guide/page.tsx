@@ -7,11 +7,17 @@ export const metadata: Metadata = {
   alternates: { canonical: '/psychological-colors-guide/' },
   keywords: ['psychological colors guide', 'psychological colors guide reference', 'psychological colors guide library', 'psychological colors guide online', 'color reference'],
   openGraph: {
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'ColorKits — Free Online Color Tools' }],
+    type: 'website',
+    siteName: 'ColorKits',
+    locale: 'en_US',
     url: 'https://www.colorkits.net/psychological-colors-guide/',
     title: 'Psychological Colors Guide - Free Online Color Tool | ColorKits',
     description: 'Browse and explore psychological colors guide for your design projects.',
   },
   twitter: {
+    card: 'summary_large_image',
+    images: ['/og-image.png'],
     title: 'Psychological Colors Guide - Free Online Color Tool | ColorKits',
     description: 'Browse and explore psychological colors guide for your design projects.',
   },

@@ -8,19 +8,23 @@ const country = getFlagCountry('serbia')!
 
 export const metadata: Metadata = {
   title: "Serbia Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Serbia flag colors and color codes: #ffffff, #c6363c, #0d4077, #2b2c2d, #823235. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Serbia flag in exact numbers: #ffffff, #c6363c, #0d4077, #2b2c2d, #823235. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/serbia-flag-colors-codes/' },
   keywords: ["serbia flag colors","serbia flag color codes","serbia flag hex","serbia flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/serbia.png', width: 1200, height: 630, alt: 'Flag of Serbia' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Serbia Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Serbia flag colors and color codes: #ffffff, #c6363c, #0d4077, #2b2c2d, #823235. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Serbia flag in exact numbers: #ffffff, #c6363c, #0d4077, #2b2c2d, #823235. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/serbia-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/serbia.png'],
     card: 'summary_large_image',
     title: "Serbia Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Serbia flag colors and color codes: #ffffff, #c6363c, #0d4077, #2b2c2d, #823235. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Serbia flag in exact numbers: #ffffff, #c6363c, #0d4077, #2b2c2d, #823235. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Serbia Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Serbia flag colors and color codes: #ffffff, #c6363c, #0d4077, #2b2c2d, #823235. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Serbia flag in exact numbers: #ffffff, #c6363c, #0d4077, #2b2c2d, #823235. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

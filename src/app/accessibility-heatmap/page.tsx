@@ -7,11 +7,17 @@ export const metadata: Metadata = {
   alternates: { canonical: '/accessibility-heatmap/' },
   keywords: ['accessibility heatmap', 'accessibility heatmap tool', 'web accessibility contrast', 'wcag 2.2 compliance', 'accessibility checker'],
   openGraph: {
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'ColorKits — Free Online Color Tools' }],
+    type: 'website',
+    siteName: 'ColorKits',
+    locale: 'en_US',
     url: 'https://www.colorkits.net/accessibility-heatmap/',
     title: 'Accessibility Heatmap - Free Online Color Tool | ColorKits',
     description: 'Check color contrast against WCAG accessibility standards.',
   },
   twitter: {
+    card: 'summary_large_image',
+    images: ['/og-image.png'],
     title: 'Accessibility Heatmap - Free Online Color Tool | ColorKits',
     description: 'Check color contrast against WCAG accessibility standards.',
   },

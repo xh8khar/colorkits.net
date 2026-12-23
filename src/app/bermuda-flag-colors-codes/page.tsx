@@ -8,19 +8,23 @@ const country = getFlagCountry('bermuda')!
 
 export const metadata: Metadata = {
   title: "Bermuda Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Bermuda flag colors and color codes: #cc0404, #ffffff, #000000, #040464, #047c14. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Bermuda flag in exact numbers: #cc0404, #ffffff, #000000, #040464, #047c14. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/bermuda-flag-colors-codes/' },
   keywords: ["bermuda flag colors","bermuda flag color codes","bermuda flag hex","bermuda flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/bermuda.png', width: 1200, height: 630, alt: 'Flag of Bermuda' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Bermuda Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Bermuda flag colors and color codes: #cc0404, #ffffff, #000000, #040464, #047c14. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Bermuda flag in exact numbers: #cc0404, #ffffff, #000000, #040464, #047c14. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/bermuda-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/bermuda.png'],
     card: 'summary_large_image',
     title: "Bermuda Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Bermuda flag colors and color codes: #cc0404, #ffffff, #000000, #040464, #047c14. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Bermuda flag in exact numbers: #cc0404, #ffffff, #000000, #040464, #047c14. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Bermuda Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Bermuda flag colors and color codes: #cc0404, #ffffff, #000000, #040464, #047c14. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Bermuda flag in exact numbers: #cc0404, #ffffff, #000000, #040464, #047c14. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

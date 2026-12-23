@@ -123,14 +123,14 @@ export default function TeamColorExplorer({ title, description, sport = 'footbal
                 View {selected.name} color codes →
               </Link>
             }
-            hint={`Sampled directly from the ${selected.name} ${media}. Open the dedicated page for HSV, CMYK, CSS variables and shareable snippets.`}
+            hint={`Straight from the ${selected.name} ${media}. Its own page has HSV, CMYK, CSS variables and copy-ready snippets.`}
           />
         </div>
 
         <div className="flex flex-wrap items-end justify-between gap-3 mb-4">
           <div>
             <h2 className="text-xl sm:text-2xl font-bold tracking-tight text-slate-900 dark:text-white">Browse all {browseLabel}</h2>
-            <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">Select any {media} to load it in the picker above, or open its dedicated color codes page.</p>
+            <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">Tap any {media} to load it in the picker above, or jump straight to its color codes page.</p>
           </div>
           {hasFilters && (
             <button
@@ -146,7 +146,7 @@ export default function TeamColorExplorer({ title, description, sport = 'footbal
           <div className="rounded-2xl border border-dashed border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 py-16 px-6 text-center">
             <p className="text-sm font-semibold text-slate-700 dark:text-slate-200">No {itemPlural} match your filters</p>
             <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
-              {search.trim() ? `Nothing found for “${search.trim()}”. ` : ''}Try another {config.itemSingular} name or clear the letter filter.
+              {search.trim() ? `Nothing found for “${search.trim()}”. ` : ''}Check the spelling, try another {config.itemSingular}, or clear the letter filter.
             </p>
             <button
               onClick={clearFilters}

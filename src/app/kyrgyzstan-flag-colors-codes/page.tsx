@@ -8,19 +8,23 @@ const country = getFlagCountry('kyrgyzstan')!
 
 export const metadata: Metadata = {
   title: "Kyrgyzstan Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Kyrgyzstan flag colors and color codes: #dc0000, #fff008, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Kyrgyzstan flag in exact numbers: #dc0000, #fff008, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/kyrgyzstan-flag-colors-codes/' },
   keywords: ["kyrgyzstan flag colors","kyrgyzstan flag color codes","kyrgyzstan flag hex","kyrgyzstan flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/kyrgyzstan.png', width: 1200, height: 630, alt: 'Flag of Kyrgyzstan' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Kyrgyzstan Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Kyrgyzstan flag colors and color codes: #dc0000, #fff008, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Kyrgyzstan flag in exact numbers: #dc0000, #fff008, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/kyrgyzstan-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/kyrgyzstan.png'],
     card: 'summary_large_image',
     title: "Kyrgyzstan Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Kyrgyzstan flag colors and color codes: #dc0000, #fff008, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Kyrgyzstan flag in exact numbers: #dc0000, #fff008, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Kyrgyzstan Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Kyrgyzstan flag colors and color codes: #dc0000, #fff008, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Kyrgyzstan flag in exact numbers: #dc0000, #fff008, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

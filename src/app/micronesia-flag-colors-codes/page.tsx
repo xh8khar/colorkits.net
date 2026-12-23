@@ -8,19 +8,23 @@ const country = getFlagCountry('micronesia')!
 
 export const metadata: Metadata = {
   title: "Micronesia Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Micronesia flag colors and color codes: #75b2dd, #ffffff, #b7d7ed. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Micronesia flag in exact numbers: #75b2dd, #ffffff, #b7d7ed. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/micronesia-flag-colors-codes/' },
   keywords: ["micronesia flag colors","micronesia flag color codes","micronesia flag hex","micronesia flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/micronesia.png', width: 1200, height: 630, alt: 'Flag of Micronesia' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Micronesia Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Micronesia flag colors and color codes: #75b2dd, #ffffff, #b7d7ed. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Micronesia flag in exact numbers: #75b2dd, #ffffff, #b7d7ed. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/micronesia-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/micronesia.png'],
     card: 'summary_large_image',
     title: "Micronesia Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Micronesia flag colors and color codes: #75b2dd, #ffffff, #b7d7ed. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Micronesia flag in exact numbers: #75b2dd, #ffffff, #b7d7ed. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Micronesia Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Micronesia flag colors and color codes: #75b2dd, #ffffff, #b7d7ed. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Micronesia flag in exact numbers: #75b2dd, #ffffff, #b7d7ed. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

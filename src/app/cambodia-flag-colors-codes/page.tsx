@@ -8,19 +8,23 @@ const country = getFlagCountry('cambodia')!
 
 export const metadata: Metadata = {
   title: "Cambodia Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Cambodia flag colors and color codes: #000099, #cc0000, #ffffff, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Cambodia flag in exact numbers: #000099, #cc0000, #ffffff, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/cambodia-flag-colors-codes/' },
   keywords: ["cambodia flag colors","cambodia flag color codes","cambodia flag hex","cambodia flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/cambodia.png', width: 1200, height: 630, alt: 'Flag of Cambodia' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Cambodia Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Cambodia flag colors and color codes: #000099, #cc0000, #ffffff, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Cambodia flag in exact numbers: #000099, #cc0000, #ffffff, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/cambodia-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/cambodia.png'],
     card: 'summary_large_image',
     title: "Cambodia Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Cambodia flag colors and color codes: #000099, #cc0000, #ffffff, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Cambodia flag in exact numbers: #000099, #cc0000, #ffffff, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Cambodia Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Cambodia flag colors and color codes: #000099, #cc0000, #ffffff, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Cambodia flag in exact numbers: #000099, #cc0000, #ffffff, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

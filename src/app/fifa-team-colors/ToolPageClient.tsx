@@ -8,7 +8,7 @@ export default function ToolPageClient() {
   return (
     <NationalTeamExplorer
       title="FIFA Team Colors"
-      description={`Browse logos and color codes for ${total} national football teams from around the world — senior, women’s and youth sides. Pick colors from any country’s crest, copy HEX, RGB and HSL values, and open a dedicated color codes page for every team.`}
+      description={`${total} national football teams — senior, women’s and youth sides — with logos and colors gathered in one place. Pick pixels from any country’s crest, copy HEX, RGB or HSL, or open a team page for CMYK, CSS and more.`}
     />
   )
 }

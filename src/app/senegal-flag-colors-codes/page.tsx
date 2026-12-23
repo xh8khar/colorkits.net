@@ -8,19 +8,23 @@ const country = getFlagCountry('senegal')!
 
 export const metadata: Metadata = {
   title: "Senegal Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Senegal flag colors and color codes: #00853f, #e31b23, #fdef42, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Senegal flag in exact numbers: #00853f, #e31b23, #fdef42, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/senegal-flag-colors-codes/' },
   keywords: ["senegal flag colors","senegal flag color codes","senegal flag hex","senegal flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/senegal.png', width: 1200, height: 630, alt: 'Flag of Senegal' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Senegal Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Senegal flag colors and color codes: #00853f, #e31b23, #fdef42, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Senegal flag in exact numbers: #00853f, #e31b23, #fdef42, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/senegal-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/senegal.png'],
     card: 'summary_large_image',
     title: "Senegal Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Senegal flag colors and color codes: #00853f, #e31b23, #fdef42, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Senegal flag in exact numbers: #00853f, #e31b23, #fdef42, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Senegal Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Senegal flag colors and color codes: #00853f, #e31b23, #fdef42, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Senegal flag in exact numbers: #00853f, #e31b23, #fdef42, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

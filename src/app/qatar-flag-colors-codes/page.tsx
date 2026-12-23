@@ -8,19 +8,23 @@ const country = getFlagCountry('qatar')!
 
 export const metadata: Metadata = {
   title: "Qatar Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Qatar flag colors and color codes: #72123d, #ffffff, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Qatar flag in exact numbers: #72123d, #ffffff, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/qatar-flag-colors-codes/' },
   keywords: ["qatar flag colors","qatar flag color codes","qatar flag hex","qatar flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/qatar.png', width: 1200, height: 630, alt: 'Flag of Qatar' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Qatar Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Qatar flag colors and color codes: #72123d, #ffffff, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Qatar flag in exact numbers: #72123d, #ffffff, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/qatar-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/qatar.png'],
     card: 'summary_large_image',
     title: "Qatar Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Qatar flag colors and color codes: #72123d, #ffffff, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Qatar flag in exact numbers: #72123d, #ffffff, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Qatar Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Qatar flag colors and color codes: #72123d, #ffffff, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Qatar flag in exact numbers: #72123d, #ffffff, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

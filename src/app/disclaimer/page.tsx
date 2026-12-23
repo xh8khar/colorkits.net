@@ -4,7 +4,22 @@ export const metadata: Metadata = {
   alternates: { canonical: '/disclaimer/' },
   title: 'Disclaimer',
   description: 'ColorKits disclaimer.',
-}
+
+  openGraph: {
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'ColorKits — Free Online Color Tools' }],
+    type: 'website',
+    siteName: 'ColorKits',
+    locale: 'en_US',
+    url: 'https://www.colorkits.net/disclaimer/',
+    title: 'Disclaimer | ColorKits',
+    description: 'ColorKits disclaimer.',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    images: ['/og-image.png'],
+    title: 'Disclaimer | ColorKits',
+    description: 'ColorKits disclaimer.',
+  },}
 
 export default function DisclaimerPage() {
   return (

@@ -7,11 +7,17 @@ export const metadata: Metadata = {
   alternates: { canonical: '/dominant-color-extractor/' },
   keywords: ['dominant color extractor', 'dominant color extractor tool', 'dominant color extractor online', 'color extractor', 'color analyzer'],
   openGraph: {
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'ColorKits — Free Online Color Tools' }],
+    type: 'website',
+    siteName: 'ColorKits',
+    locale: 'en_US',
     url: 'https://www.colorkits.net/dominant-color-extractor/',
     title: 'Dominant Color Extractor - Free Online Color Tool | ColorKits',
     description: 'Extract dominant colors from any image with AI-powered analysis.',
   },
   twitter: {
+    card: 'summary_large_image',
+    images: ['/og-image.png'],
     title: 'Dominant Color Extractor - Free Online Color Tool | ColorKits',
     description: 'Extract dominant colors from any image with AI-powered analysis.',
   },

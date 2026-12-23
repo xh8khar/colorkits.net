@@ -7,11 +7,17 @@ export const metadata: Metadata = {
   alternates: { canonical: '/image-to-css-gradient/' },
   keywords: ['image to css gradient', 'image to css gradient tool', 'image to css gradient online', 'image to css gradient color tool'],
   openGraph: {
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'ColorKits — Free Online Color Tools' }],
+    type: 'website',
+    siteName: 'ColorKits',
+    locale: 'en_US',
     url: 'https://www.colorkits.net/image-to-css-gradient/',
     title: 'Image to CSS Gradient - Free Online Color Tool | ColorKits',
     description: 'Convert image colors into CSS gradient code automatically.',
   },
   twitter: {
+    card: 'summary_large_image',
+    images: ['/og-image.png'],
     title: 'Image to CSS Gradient - Free Online Color Tool | ColorKits',
     description: 'Convert image colors into CSS gradient code automatically.',
   },

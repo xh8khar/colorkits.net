@@ -7,11 +7,17 @@ export const metadata: Metadata = {
   alternates: { canonical: '/gradient-library/' },
   keywords: ['gradient library', 'css gradient examples', 'gradient collection', 'premade gradients', 'gradient inspiration'],
   openGraph: {
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'ColorKits — Free Online Color Tools' }],
+    type: 'website',
+    siteName: 'ColorKits',
+    locale: 'en_US',
     url: 'https://www.colorkits.net/gradient-library/',
     title: 'Gradient Library - Free Online Color Tool | ColorKits',
     description: 'Create beautiful gradient library with customizable options.',
   },
   twitter: {
+    card: 'summary_large_image',
+    images: ['/og-image.png'],
     title: 'Gradient Library - Free Online Color Tool | ColorKits',
     description: 'Create beautiful gradient library with customizable options.',
   },

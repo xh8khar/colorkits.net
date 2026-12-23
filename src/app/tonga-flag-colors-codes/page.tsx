@@ -8,19 +8,23 @@ const country = getFlagCountry('tonga')!
 
 export const metadata: Metadata = {
   title: "Tonga Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Tonga flag colors and color codes: #dc0000, #ffffff, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Tonga flag in exact numbers: #dc0000, #ffffff, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/tonga-flag-colors-codes/' },
   keywords: ["tonga flag colors","tonga flag color codes","tonga flag hex","tonga flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/tonga.png', width: 1200, height: 630, alt: 'Flag of Tonga' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Tonga Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Tonga flag colors and color codes: #dc0000, #ffffff, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Tonga flag in exact numbers: #dc0000, #ffffff, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/tonga-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/tonga.png'],
     card: 'summary_large_image',
     title: "Tonga Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Tonga flag colors and color codes: #dc0000, #ffffff, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Tonga flag in exact numbers: #dc0000, #ffffff, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Tonga Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Tonga flag colors and color codes: #dc0000, #ffffff, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Tonga flag in exact numbers: #dc0000, #ffffff, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

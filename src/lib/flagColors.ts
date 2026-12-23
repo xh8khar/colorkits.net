@@ -54,22 +54,23 @@ export function buildFlagFaq(country: FlagCountry, codes: FlagColorCodes[]) {
   const colorList = country.colors.map(c => `${c.name} (${c.hex})`).join(', ')
   const hexList = country.colors.map(c => c.hex).join(', ')
   const rgbList = codes.map(c => `${c.hex} = ${c.rgb}`).join('; ')
+  const count = country.colors.length
   return [
     {
-      q: `What are the colors of the ${name} flag?`,
-      a: `The ${name} flag uses ${country.colors.length} primary colors: ${colorList}.`,
+      q: `What colors are on the ${name} flag?`,
+      a: `The ${name} flag uses ${count} main color${count === 1 ? '' : 's'}: ${colorList}. We sampled those from the flag image on this page.`,
     },
     {
       q: `What are the ${name} flag color codes?`,
-      a: `${name} flag HEX codes are ${hexList}. In RGB: ${rgbList}.`,
+      a: `HEX: ${hexList}. RGB: ${rgbList}. You'll find HSL, HSV and CMYK values listed further up too.`,
     },
     {
-      q: `Where can I pick exact colors from the ${name} flag image?`,
-      a: `Click or drag anywhere on the ${name} flag image at the top of this page to sample any pixel. The picked color is shown instantly as HEX, RGB and HSL so you can copy it.`,
+      q: `Can I sample a color straight from the ${name} flag image?`,
+      a: `Yes — click or drag anywhere on the flag at the top of the page. Any pixel is fair game, and the picked color appears right away as HEX, RGB and HSL so you can copy it.`,
     },
     {
-      q: `How do I use ${name} flag colors in CSS?`,
-      a: `Copy the CSS custom properties snippet on this page and reference them as var(--flag-${country.id.replace(/_/g, '-')}-color) in your stylesheets, or use the HEX, RGB and HSL values directly.`,
+      q: `How do I use the ${name} flag colors in CSS?`,
+      a: `Copy the :root custom properties block above and reference them like var(--flag-${country.id.replace(/_/g, '-')}-…) in your stylesheets. For a one-off, the HEX, RGB and HSL values are click-to-copy as well.`,
     },
   ]
 }

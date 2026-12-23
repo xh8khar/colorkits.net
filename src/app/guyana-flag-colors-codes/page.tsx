@@ -8,19 +8,23 @@ const country = getFlagCountry('guyana')!
 
 export const metadata: Metadata = {
   title: "Guyana Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Guyana flag colors and color codes: #399408, #de2110, #ffde08, #000000, #ffffff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Guyana flag in exact numbers: #399408, #de2110, #ffde08, #000000, #ffffff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/guyana-flag-colors-codes/' },
   keywords: ["guyana flag colors","guyana flag color codes","guyana flag hex","guyana flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/guyana.png', width: 1200, height: 630, alt: 'Flag of Guyana' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Guyana Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Guyana flag colors and color codes: #399408, #de2110, #ffde08, #000000, #ffffff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Guyana flag in exact numbers: #399408, #de2110, #ffde08, #000000, #ffffff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/guyana-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/guyana.png'],
     card: 'summary_large_image',
     title: "Guyana Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Guyana flag colors and color codes: #399408, #de2110, #ffde08, #000000, #ffffff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Guyana flag in exact numbers: #399408, #de2110, #ffde08, #000000, #ffffff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Guyana Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Guyana flag colors and color codes: #399408, #de2110, #ffde08, #000000, #ffffff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Guyana flag in exact numbers: #399408, #de2110, #ffde08, #000000, #ffffff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

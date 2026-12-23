@@ -8,19 +8,23 @@ const country = getFlagCountry('barbados')!
 
 export const metadata: Metadata = {
   title: "Barbados Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Barbados flag colors and color codes: #00267f, #ffc726, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Barbados flag in exact numbers: #00267f, #ffc726, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/barbados-flag-colors-codes/' },
   keywords: ["barbados flag colors","barbados flag color codes","barbados flag hex","barbados flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/barbados.png', width: 1200, height: 630, alt: 'Flag of Barbados' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Barbados Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Barbados flag colors and color codes: #00267f, #ffc726, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Barbados flag in exact numbers: #00267f, #ffc726, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/barbados-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/barbados.png'],
     card: 'summary_large_image',
     title: "Barbados Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Barbados flag colors and color codes: #00267f, #ffc726, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Barbados flag in exact numbers: #00267f, #ffc726, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Barbados Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Barbados flag colors and color codes: #00267f, #ffc726, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Barbados flag in exact numbers: #00267f, #ffc726, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

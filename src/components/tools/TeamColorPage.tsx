@@ -8,13 +8,14 @@ interface TeamColorPageProps {
   team: TeamRecord
   related: TeamRecord[]
   sport?: TeamSport
+  pageName?: string
 }
 
-export default function TeamColorPage({ team, related, sport = 'football' }: TeamColorPageProps) {
+export default function TeamColorPage({ team, related, sport = 'football', pageName: pageNameProp }: TeamColorPageProps) {
   const config = getTeamSportConfig(sport)
   const { media, mediaLabel, hubPath: hubHref, hubLabel } = config
   const cssNamespace = sport === 'company' ? 'company' : 'team'
-  const pageName = config.pageName(team.name)
+  const pageName = pageNameProp ?? config.pageName(team.name)
   const relatedHubLabel = config.viewAllLabel
   const imageUrl = config.imageUrl(team)
   const relatedImageUrl = (relatedTeam: TeamRecord) => config.imageUrl(relatedTeam)
@@ -49,10 +50,9 @@ export default function TeamColorPage({ team, related, sport = 'football' }: Tea
         cssVars={cssVars}
         description={
           <>
-            The {team.name} {media} uses {colorCount} primary color{colorCount === 1 ? '' : 's'}:{' '}
-            <strong className="font-semibold text-white">{hexList}</strong>. Find exact HEX, RGB, HSL, HSV and
-            CMYK values below, sample any pixel straight from the {media}, or copy ready-made CSS variables for
-            your project.
+            Here's the quick version: the {team.name} {media} uses {colorCount} main color{colorCount === 1 ? '' : 's'} —{' '}
+            <strong className="font-semibold text-white">{hexList}</strong>. Scroll down for the full HEX, RGB,
+            HSL, HSV and CMYK numbers, or click around the {media} above to pick any pixel yourself.
           </>
         }
       />
@@ -63,7 +63,7 @@ export default function TeamColorPage({ team, related, sport = 'football' }: Tea
           imageUrl={imageUrl}
           imageAlt={`${team.name} ${media}`}
           title={`Sample Any Color from the ${team.name} ${config.MediaLabel}`}
-          description={`Click or drag anywhere on the ${config.mediaLabel.toLowerCase()} to sample the exact pixel color — including badge details, outlines and gradients.`}
+          description={`Click or drag anywhere on the ${config.mediaLabel.toLowerCase()} to sample the exact pixel color — badge details, outlines and gradients all work.`}
           colors={team.colors}
           media="crest"
           cssPrefix={teamCssPrefix(team, cssNamespace).replace(/^--/, '')}
@@ -76,7 +76,7 @@ export default function TeamColorPage({ team, related, sport = 'football' }: Tea
               ← {config.viewAllLabel}
             </Link>
           }
-          hint={`Sampled directly from the ${team.name} ${media}. Need a shade that is not in the palette? Pick any pixel above and copy its HEX, RGB or HSL value.`}
+          hint={`These swatches come straight from the ${team.name} ${media}. After a shade that isn't listed? Pick any pixel above and copy its HEX, RGB or HSL value.`}
         />
       </section>
 
@@ -84,7 +84,7 @@ export default function TeamColorPage({ team, related, sport = 'football' }: Tea
         <div className="mb-4">
           <span className="text-[11px] font-semibold uppercase tracking-wider text-rose-500">Color Values</span>
           <h2 className="mt-1 text-xl sm:text-2xl font-bold tracking-tight text-slate-900 dark:text-white">{pageName}</h2>
-          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">Exact color values extracted from the {team.name} {media} — click any value to copy it.</p>
+          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">The numbers behind the palette, all taken from the {team.name} {media}. Click any value to copy it.</p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {codes.map(code => (
@@ -118,36 +118,36 @@ export default function TeamColorPage({ team, related, sport = 'football' }: Tea
           <h2 className="mt-1 text-xl font-bold tracking-tight text-slate-900 dark:text-white">About {team.name} Colors</h2>
           <div className="mt-4 space-y-3 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
             <p>
-              The {team.name} {media} features {colorCount} primary color{colorCount === 1 ? '' : 's'}:{' '}
+              The {team.name} {media} boils down to {colorCount} main color{colorCount === 1 ? '' : 's'}:{' '}
               {team.colors.map((color, i) => (
                 <span key={color.hex}>
                   {i > 0 && (i === colorCount - 1 ? ' and ' : ', ')}
                   <strong className="font-semibold text-slate-700 dark:text-slate-200">{color.name}</strong> ({color.hex})
                 </span>
               ))}
-              . The palette above is extracted directly from the {team.name} {media} artwork, so the HEX, RGB, HSL,
-              HSV and CMYK values match the source image shown on this page.
+              . We sampled everything from the artwork above, so the HEX, RGB, HSL, HSV and CMYK values match what
+              you see on screen.
             </p>
             <p>
-              Use these {team.name} color codes for {sport === 'company' ? 'branding, web design, UI themes, presentations or print work' : 'fan projects, web design, UI themes, matchday graphics, presentations or print work'}. For CSS, copy the custom properties block above and reference each
-              color with{' '}
+              Use them for {sport === 'company' ? 'branding, web design, UI themes, slide decks or print work' : 'fan projects, web design, UI themes, matchday graphics, slides or print work'}. For CSS, paste the custom
+              properties block above and reference each color with{' '}
               <code className="px-1 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-[0.85em] font-mono text-rose-600 dark:text-rose-400">var({teamCssPrefix(team, cssNamespace)}-…)</code>.
-              Need a shade that is not in the palette? Sample any pixel from the {media} above, then copy the
-              picked HEX, RGB or HSL value.
+              If you're after a shade that isn't in the list, just pick it from the {media} above and copy the
+              HEX, RGB or HSL value.
             </p>
             <p>
-              Looking for another {config.itemSingular}?{' '}
+              Fancy a different {config.itemSingular}?{' '}
               <Link href={hubHref} className="text-rose-500 hover:underline font-medium">
                 Browse all {config.browseLabel}
               </Link>{' '}
-              on one page with the interactive {media} color picker.
+              on one page — the {media} picker is right there too.
             </p>
           </div>
         </div>
 
         <div className="lg:col-span-7">
           <span className="text-[11px] font-semibold uppercase tracking-wider text-rose-500">FAQ</span>
-          <h2 className="mt-1 text-xl font-bold tracking-tight text-slate-900 dark:text-white mb-4">{team.name} Colors — FAQ</h2>
+          <h2 className="mt-1 text-xl font-bold tracking-tight text-slate-900 dark:text-white mb-4">{team.name} colors: quick answers</h2>
           <FaqAccordion items={faq} />
         </div>
       </section>

@@ -8,19 +8,23 @@ const country = getFlagCountry('tahiti')!
 
 export const metadata: Metadata = {
   title: "Tahiti Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Tahiti flag colors and color codes: #ce1126, #ffffff, #000000, #ff9c10, #083d9c. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Tahiti flag in exact numbers: #ce1126, #ffffff, #000000, #ff9c10, #083d9c. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/tahiti-flag-colors-codes/' },
   keywords: ["tahiti flag colors","tahiti flag color codes","tahiti flag hex","tahiti flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/tahiti.png', width: 1200, height: 630, alt: 'Flag of Tahiti' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Tahiti Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Tahiti flag colors and color codes: #ce1126, #ffffff, #000000, #ff9c10, #083d9c. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Tahiti flag in exact numbers: #ce1126, #ffffff, #000000, #ff9c10, #083d9c. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/tahiti-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/tahiti.png'],
     card: 'summary_large_image',
     title: "Tahiti Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Tahiti flag colors and color codes: #ce1126, #ffffff, #000000, #ff9c10, #083d9c. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Tahiti flag in exact numbers: #ce1126, #ffffff, #000000, #ff9c10, #083d9c. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Tahiti Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Tahiti flag colors and color codes: #ce1126, #ffffff, #000000, #ff9c10, #083d9c. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Tahiti flag in exact numbers: #ce1126, #ffffff, #000000, #ff9c10, #083d9c. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

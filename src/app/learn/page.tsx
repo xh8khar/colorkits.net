@@ -8,7 +8,18 @@ export const metadata: Metadata = {
   description: 'Master color theory with our comprehensive collection of tutorials and guides. Learn color models, accessibility, harmony, and best practices for design and development.',
   keywords: 'learn color theory, color tutorial, color guide, color for beginners, color design, color theory basics, color tips and tricks, color best practices',
   openGraph: {
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'ColorKits — Free Online Color Tools' }],
+    type: 'website',
+    siteName: 'ColorKits',
+    locale: 'en_US',
+    url: 'https://www.colorkits.net/learn/',
     title: 'Learn Color Theory — Free Online Color Tutorials and Guides',
+    description: 'Master color theory from beginner to advanced with our free tutorials, guides, and articles.',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    images: ['/og-image.png'],
+    title: 'Learn Color Theory — Free Online Color Tutorials and Guides | ColorKits',
     description: 'Master color theory from beginner to advanced with our free tutorials, guides, and articles.',
   },
 }

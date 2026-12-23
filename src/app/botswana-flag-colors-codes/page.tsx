@@ -8,19 +8,23 @@ const country = getFlagCountry('botswana')!
 
 export const metadata: Metadata = {
   title: "Botswana Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Botswana flag colors and color codes: #75aadb, #000000, #ffffff, #aecdea. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Botswana flag in exact numbers: #75aadb, #000000, #ffffff, #aecdea. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/botswana-flag-colors-codes/' },
   keywords: ["botswana flag colors","botswana flag color codes","botswana flag hex","botswana flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/botswana.png', width: 1200, height: 630, alt: 'Flag of Botswana' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Botswana Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Botswana flag colors and color codes: #75aadb, #000000, #ffffff, #aecdea. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Botswana flag in exact numbers: #75aadb, #000000, #ffffff, #aecdea. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/botswana-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/botswana.png'],
     card: 'summary_large_image',
     title: "Botswana Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Botswana flag colors and color codes: #75aadb, #000000, #ffffff, #aecdea. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Botswana flag in exact numbers: #75aadb, #000000, #ffffff, #aecdea. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Botswana Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Botswana flag colors and color codes: #75aadb, #000000, #ffffff, #aecdea. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Botswana flag in exact numbers: #75aadb, #000000, #ffffff, #aecdea. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

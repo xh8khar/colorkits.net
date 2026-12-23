@@ -8,19 +8,23 @@ const country = getFlagCountry('chad')!
 
 export const metadata: Metadata = {
   title: "Chad Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Chad flag colors and color codes: #f9f400, #0801e2, #f10507, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Chad flag in exact numbers: #f9f400, #0801e2, #f10507, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/chad-flag-colors-codes/' },
   keywords: ["chad flag colors","chad flag color codes","chad flag hex","chad flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/chad.png', width: 1200, height: 630, alt: 'Flag of Chad' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Chad Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Chad flag colors and color codes: #f9f400, #0801e2, #f10507, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Chad flag in exact numbers: #f9f400, #0801e2, #f10507, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/chad-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/chad.png'],
     card: 'summary_large_image',
     title: "Chad Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Chad flag colors and color codes: #f9f400, #0801e2, #f10507, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Chad flag in exact numbers: #f9f400, #0801e2, #f10507, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Chad Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Chad flag colors and color codes: #f9f400, #0801e2, #f10507, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Chad flag in exact numbers: #f9f400, #0801e2, #f10507, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

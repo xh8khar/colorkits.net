@@ -8,19 +8,23 @@ const country = getFlagCountry('china')!
 
 export const metadata: Metadata = {
   title: "China Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "China flag colors and color codes: #dd342c, #ffe533, #f2a230. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The China flag in exact numbers: #dd342c, #ffe533, #f2a230. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/china-flag-colors-codes/' },
   keywords: ["china flag colors","china flag color codes","china flag hex","china flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/china.png', width: 1200, height: 630, alt: 'Flag of China' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "China Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "China flag colors and color codes: #dd342c, #ffe533, #f2a230. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The China flag in exact numbers: #dd342c, #ffe533, #f2a230. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/china-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/china.png'],
     card: 'summary_large_image',
     title: "China Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "China flag colors and color codes: #dd342c, #ffe533, #f2a230. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The China flag in exact numbers: #dd342c, #ffe533, #f2a230. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "China Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "China flag colors and color codes: #dd342c, #ffe533, #f2a230. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The China flag in exact numbers: #dd342c, #ffe533, #f2a230. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

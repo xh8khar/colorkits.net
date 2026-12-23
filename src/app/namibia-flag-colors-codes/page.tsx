@@ -8,19 +8,23 @@ const country = getFlagCountry('namibia')!
 
 export const metadata: Metadata = {
   title: "Namibia Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Namibia flag colors and color codes: #009e5e, #003f8a, #d10525, #fefffc, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Namibia flag in exact numbers: #009e5e, #003f8a, #d10525, #fefffc, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/namibia-flag-colors-codes/' },
   keywords: ["namibia flag colors","namibia flag color codes","namibia flag hex","namibia flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/namibia.png', width: 1200, height: 630, alt: 'Flag of Namibia' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Namibia Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Namibia flag colors and color codes: #009e5e, #003f8a, #d10525, #fefffc, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Namibia flag in exact numbers: #009e5e, #003f8a, #d10525, #fefffc, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/namibia-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/namibia.png'],
     card: 'summary_large_image',
     title: "Namibia Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Namibia flag colors and color codes: #009e5e, #003f8a, #d10525, #fefffc, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Namibia flag in exact numbers: #009e5e, #003f8a, #d10525, #fefffc, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Namibia Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Namibia flag colors and color codes: #009e5e, #003f8a, #d10525, #fefffc, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Namibia flag in exact numbers: #009e5e, #003f8a, #d10525, #fefffc, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

@@ -8,19 +8,23 @@ const country = getFlagCountry('lesotho')!
 
 export const metadata: Metadata = {
   title: "Lesotho Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Lesotho flag colors and color codes: #ffffff, #00259b, #20944b, #000000, #8fc9a5. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Lesotho flag in exact numbers: #ffffff, #00259b, #20944b, #000000, #8fc9a5. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/lesotho-flag-colors-codes/' },
   keywords: ["lesotho flag colors","lesotho flag color codes","lesotho flag hex","lesotho flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/lesotho.png', width: 1200, height: 630, alt: 'Flag of Lesotho' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Lesotho Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Lesotho flag colors and color codes: #ffffff, #00259b, #20944b, #000000, #8fc9a5. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Lesotho flag in exact numbers: #ffffff, #00259b, #20944b, #000000, #8fc9a5. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/lesotho-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/lesotho.png'],
     card: 'summary_large_image',
     title: "Lesotho Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Lesotho flag colors and color codes: #ffffff, #00259b, #20944b, #000000, #8fc9a5. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Lesotho flag in exact numbers: #ffffff, #00259b, #20944b, #000000, #8fc9a5. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Lesotho Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Lesotho flag colors and color codes: #ffffff, #00259b, #20944b, #000000, #8fc9a5. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Lesotho flag in exact numbers: #ffffff, #00259b, #20944b, #000000, #8fc9a5. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

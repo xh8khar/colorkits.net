@@ -8,19 +8,23 @@ const country = getFlagCountry('malta')!
 
 export const metadata: Metadata = {
   title: "Malta Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Malta flag colors and color codes: #cf142b, #ffffff, #000000, #cccccc. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Malta flag in exact numbers: #cf142b, #ffffff, #000000, #cccccc. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/malta-flag-colors-codes/' },
   keywords: ["malta flag colors","malta flag color codes","malta flag hex","malta flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/malta.png', width: 1200, height: 630, alt: 'Flag of Malta' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Malta Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Malta flag colors and color codes: #cf142b, #ffffff, #000000, #cccccc. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Malta flag in exact numbers: #cf142b, #ffffff, #000000, #cccccc. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/malta-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/malta.png'],
     card: 'summary_large_image',
     title: "Malta Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Malta flag colors and color codes: #cf142b, #ffffff, #000000, #cccccc. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Malta flag in exact numbers: #cf142b, #ffffff, #000000, #cccccc. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Malta Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Malta flag colors and color codes: #cf142b, #ffffff, #000000, #cccccc. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Malta flag in exact numbers: #cf142b, #ffffff, #000000, #cccccc. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

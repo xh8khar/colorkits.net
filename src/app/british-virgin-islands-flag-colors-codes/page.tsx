@@ -8,19 +8,23 @@ const country = getFlagCountry('british_virgin_islands')!
 
 export const metadata: Metadata = {
   title: "British Virgin Islands Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "British Virgin Islands flag colors and color codes: #040464, #ffffff, #cc0404, #000000, #04642c. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The British Virgin Islands flag in exact numbers: #040464, #ffffff, #cc0404, #000000, #04642c. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/british-virgin-islands-flag-colors-codes/' },
   keywords: ["british virgin islands flag colors","british virgin islands flag color codes","british virgin islands flag hex","british virgin islands flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/british_virgin_islands.png', width: 1200, height: 630, alt: 'Flag of British Virgin Islands' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "British Virgin Islands Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "British Virgin Islands flag colors and color codes: #040464, #ffffff, #cc0404, #000000, #04642c. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The British Virgin Islands flag in exact numbers: #040464, #ffffff, #cc0404, #000000, #04642c. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/british-virgin-islands-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/british_virgin_islands.png'],
     card: 'summary_large_image',
     title: "British Virgin Islands Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "British Virgin Islands flag colors and color codes: #040464, #ffffff, #cc0404, #000000, #04642c. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The British Virgin Islands flag in exact numbers: #040464, #ffffff, #cc0404, #000000, #04642c. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "British Virgin Islands Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "British Virgin Islands flag colors and color codes: #040464, #ffffff, #cc0404, #000000, #04642c. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The British Virgin Islands flag in exact numbers: #040464, #ffffff, #cc0404, #000000, #04642c. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

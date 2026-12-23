@@ -8,19 +8,23 @@ const country = getFlagCountry('tunisia')!
 
 export const metadata: Metadata = {
   title: "Tunisia Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Tunisia flag colors and color codes: #ef0000, #ffffff, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Tunisia flag in exact numbers: #ef0000, #ffffff, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/tunisia-flag-colors-codes/' },
   keywords: ["tunisia flag colors","tunisia flag color codes","tunisia flag hex","tunisia flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/tunisia.png', width: 1200, height: 630, alt: 'Flag of Tunisia' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Tunisia Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Tunisia flag colors and color codes: #ef0000, #ffffff, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Tunisia flag in exact numbers: #ef0000, #ffffff, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/tunisia-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/tunisia.png'],
     card: 'summary_large_image',
     title: "Tunisia Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Tunisia flag colors and color codes: #ef0000, #ffffff, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Tunisia flag in exact numbers: #ef0000, #ffffff, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Tunisia Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Tunisia flag colors and color codes: #ef0000, #ffffff, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Tunisia flag in exact numbers: #ef0000, #ffffff, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

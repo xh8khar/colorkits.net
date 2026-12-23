@@ -39,20 +39,20 @@ const HOW_TO_USE = [
 
 const FAQ = [
   {
-    q: 'How many national football teams are on this page?',
-    a: `This page includes logos and extracted color palettes for ${NATIONAL_TEAMS.length} national teams across countries worldwide, including senior teams, women’s teams and youth sides. Each one links to its own color codes page.`,
+    q: 'How many national football teams are here?',
+    a: `You'll find logos and palettes for ${NATIONAL_TEAMS.length} national teams, from senior squads to women’s and youth sides. Every team has its own color codes page too.`,
   },
   {
-    q: 'Which countries are included in the FIFA team colors list?',
-    a: 'The list covers senior national teams from over 170 countries and territories, plus women’s and U17/U19/U20/U21 national teams where crest artwork is available. Use the search box or tier filters to find a specific country.',
+    q: 'Which countries are in the FIFA team colors list?',
+    a: 'Senior teams from more than 170 countries and territories, plus women’s and U17/U19/U20/U21 sides where we could find crest artwork. Search by country or use the tier tabs to narrow it down.',
   },
   {
-    q: 'How are the national team colors extracted?',
-    a: 'Each palette is sampled directly from the team logo image. The most dominant opaque colors are grouped and listed with their HEX and RGB values, so the colors match the crest artwork shown here.',
+    q: 'Where do the national team colors come from?',
+    a: 'Straight from the crest images on this page. We take the dominant opaque colors and list their HEX and RGB values, so what you copy matches the artwork you see.',
   },
   {
-    q: 'Can I pick a color from a national team logo that is not in the palette?',
-    a: 'Yes. Click or drag anywhere on the team crest in the picker above to sample any pixel color and copy it as HEX, RGB or HSL, including badge details and outlines.',
+    q: 'Can I sample a color that is not listed in the palette?',
+    a: 'Sure. Click or drag on the crest in the picker above to grab any pixel — badge details, outlines, all of it — and copy it as HEX, RGB or HSL.',
   },
 ]
 
@@ -186,7 +186,7 @@ export default function NationalTeamExplorer({ title, description }: NationalTea
             imageUrl={teamImageUrl(selected.id)}
             imageAlt={`${selected.name} national team logo`}
             title={`Pick Colors from the ${selected.name} Logo`}
-            description="Click or drag anywhere on the national team crest to sample the exact pixel color. Every sample updates HEX, RGB and HSL instantly."
+            description="Click or drag anywhere on the crest to sample the exact pixel color. HEX, RGB and HSL update as you move."
             colors={selected.colors}
             media="crest"
             cssPrefix={`team-${selected.id}`}

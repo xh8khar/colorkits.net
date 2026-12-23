@@ -7,11 +7,17 @@ export const metadata: Metadata = {
   alternates: { canonical: '/discord-colors/' },
   keywords: ['discord colors', 'discord colors tool', 'discord colors online', 'discord colors color tool'],
   openGraph: {
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'ColorKits — Free Online Color Tools' }],
+    type: 'website',
+    siteName: 'ColorKits',
+    locale: 'en_US',
     url: 'https://www.colorkits.net/discord-colors/',
     title: 'Discord Brand Colors - Free Online Color Tool | ColorKits',
     description: 'Browse and explore discord brand colors for your design projects.',
   },
   twitter: {
+    card: 'summary_large_image',
+    images: ['/og-image.png'],
     title: 'Discord Brand Colors - Free Online Color Tool | ColorKits',
     description: 'Browse and explore discord brand colors for your design projects.',
   },

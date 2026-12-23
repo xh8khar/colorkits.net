@@ -8,19 +8,23 @@ const country = getFlagCountry('mauritania')!
 
 export const metadata: Metadata = {
   title: "Mauritania Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Mauritania flag colors and color codes: #ffcc00, #d20000, #003399, #0f9846, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Mauritania flag in exact numbers: #ffcc00, #d20000, #003399, #0f9846, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/mauritania-flag-colors-codes/' },
   keywords: ["mauritania flag colors","mauritania flag color codes","mauritania flag hex","mauritania flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/mauritania.png', width: 1200, height: 630, alt: 'Flag of Mauritania' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Mauritania Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Mauritania flag colors and color codes: #ffcc00, #d20000, #003399, #0f9846, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Mauritania flag in exact numbers: #ffcc00, #d20000, #003399, #0f9846, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/mauritania-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/mauritania.png'],
     card: 'summary_large_image',
     title: "Mauritania Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Mauritania flag colors and color codes: #ffcc00, #d20000, #003399, #0f9846, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Mauritania flag in exact numbers: #ffcc00, #d20000, #003399, #0f9846, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Mauritania Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Mauritania flag colors and color codes: #ffcc00, #d20000, #003399, #0f9846, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Mauritania flag in exact numbers: #ffcc00, #d20000, #003399, #0f9846, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

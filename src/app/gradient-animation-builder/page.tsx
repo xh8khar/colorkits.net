@@ -7,11 +7,17 @@ export const metadata: Metadata = {
   alternates: { canonical: '/gradient-animation-builder/' },
   keywords: ['gradient animation', 'gradient animation builder', 'animated gradient css', 'css gradient animation', 'moving gradient background'],
   openGraph: {
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'ColorKits — Free Online Color Tools' }],
+    type: 'website',
+    siteName: 'ColorKits',
+    locale: 'en_US',
     url: 'https://www.colorkits.net/gradient-animation-builder/',
     title: 'Gradient Animation Builder - Free Online Color Tool | ColorKits',
     description: 'Create beautiful gradient animation builder with customizable options.',
   },
   twitter: {
+    card: 'summary_large_image',
+    images: ['/og-image.png'],
     title: 'Gradient Animation Builder - Free Online Color Tool | ColorKits',
     description: 'Create beautiful gradient animation builder with customizable options.',
   },

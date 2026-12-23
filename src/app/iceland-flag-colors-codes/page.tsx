@@ -8,19 +8,23 @@ const country = getFlagCountry('iceland')!
 
 export const metadata: Metadata = {
   title: "Iceland Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Iceland flag colors and color codes: #003897, #d72828, #ffffff, #000000, #e05b5b. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Iceland flag in exact numbers: #003897, #d72828, #ffffff, #000000, #e05b5b. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/iceland-flag-colors-codes/' },
   keywords: ["iceland flag colors","iceland flag color codes","iceland flag hex","iceland flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/iceland.png', width: 1200, height: 630, alt: 'Flag of Iceland' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Iceland Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Iceland flag colors and color codes: #003897, #d72828, #ffffff, #000000, #e05b5b. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Iceland flag in exact numbers: #003897, #d72828, #ffffff, #000000, #e05b5b. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/iceland-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/iceland.png'],
     card: 'summary_large_image',
     title: "Iceland Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Iceland flag colors and color codes: #003897, #d72828, #ffffff, #000000, #e05b5b. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Iceland flag in exact numbers: #003897, #d72828, #ffffff, #000000, #e05b5b. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Iceland Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Iceland flag colors and color codes: #003897, #d72828, #ffffff, #000000, #e05b5b. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Iceland flag in exact numbers: #003897, #d72828, #ffffff, #000000, #e05b5b. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

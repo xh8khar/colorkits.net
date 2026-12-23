@@ -7,11 +7,17 @@ export const metadata: Metadata = {
   alternates: { canonical: '/desaturate-color/' },
   keywords: ['desaturate color', 'desaturate color tool', 'desaturated converter', 'color to desaturated', 'desaturated effect'],
   openGraph: {
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'ColorKits — Free Online Color Tools' }],
+    type: 'website',
+    siteName: 'ColorKits',
+    locale: 'en_US',
     url: 'https://www.colorkits.net/desaturate-color/',
     title: 'Desaturate Color - Free Online Color Tool | ColorKits',
     description: 'Convert colors to desaturated with adjustable intensity.',
   },
   twitter: {
+    card: 'summary_large_image',
+    images: ['/og-image.png'],
     title: 'Desaturate Color - Free Online Color Tool | ColorKits',
     description: 'Convert colors to desaturated with adjustable intensity.',
   },

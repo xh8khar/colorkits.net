@@ -103,7 +103,7 @@ export default function HomeContent() {
   return (
     <div className="animate-fade-in bg-[#fbfaf8] text-stone-900 dark:bg-slate-950 dark:text-slate-100">
       <section className="border-b border-stone-200 dark:border-slate-800">
-        <div className="mx-auto grid max-w-7xl gap-14 px-4 py-14 sm:px-6 sm:py-20 lg:grid-cols-12 lg:items-center lg:gap-12 lg:px-8 lg:py-24">
+        <div className="mx-auto grid max-w-7xl gap-14 px-4 pt-6 pb-14 sm:px-6 sm:pt-8 sm:pb-20 lg:grid-cols-12 lg:items-center lg:gap-12 lg:px-8 lg:pt-10 lg:pb-24">
           <div className="lg:col-span-7">
             <p className="flex items-center gap-2.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-stone-500 dark:text-slate-400">
               <span className="flex items-center gap-1" aria-hidden="true">

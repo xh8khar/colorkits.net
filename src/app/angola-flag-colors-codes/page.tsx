@@ -8,19 +8,23 @@ const country = getFlagCountry('angola')!
 
 export const metadata: Metadata = {
   title: "Angola Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Angola flag colors and color codes: #000000, #ff0000, #fff500. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Angola flag in exact numbers: #000000, #ff0000, #fff500. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/angola-flag-colors-codes/' },
   keywords: ["angola flag colors","angola flag color codes","angola flag hex","angola flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/angola.png', width: 1200, height: 630, alt: 'Flag of Angola' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Angola Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Angola flag colors and color codes: #000000, #ff0000, #fff500. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Angola flag in exact numbers: #000000, #ff0000, #fff500. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/angola-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/angola.png'],
     card: 'summary_large_image',
     title: "Angola Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Angola flag colors and color codes: #000000, #ff0000, #fff500. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Angola flag in exact numbers: #000000, #ff0000, #fff500. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Angola Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Angola flag colors and color codes: #000000, #ff0000, #fff500. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Angola flag in exact numbers: #000000, #ff0000, #fff500. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

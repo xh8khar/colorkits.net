@@ -8,19 +8,23 @@ const country = getFlagCountry('solomon_islands')!
 
 export const metadata: Metadata = {
   title: "Solomon Islands Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Solomon Islands flag colors and color codes: #339933, #3333ff, #ffff00, #000000, #ffffff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Solomon Islands flag in exact numbers: #339933, #3333ff, #ffff00, #000000, #ffffff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/solomon-islands-flag-colors-codes/' },
   keywords: ["solomon islands flag colors","solomon islands flag color codes","solomon islands flag hex","solomon islands flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/solomon_islands.png', width: 1200, height: 630, alt: 'Flag of Solomon Islands' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Solomon Islands Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Solomon Islands flag colors and color codes: #339933, #3333ff, #ffff00, #000000, #ffffff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Solomon Islands flag in exact numbers: #339933, #3333ff, #ffff00, #000000, #ffffff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/solomon-islands-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/solomon_islands.png'],
     card: 'summary_large_image',
     title: "Solomon Islands Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Solomon Islands flag colors and color codes: #339933, #3333ff, #ffff00, #000000, #ffffff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Solomon Islands flag in exact numbers: #339933, #3333ff, #ffff00, #000000, #ffffff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Solomon Islands Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Solomon Islands flag colors and color codes: #339933, #3333ff, #ffff00, #000000, #ffffff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Solomon Islands flag in exact numbers: #339933, #3333ff, #ffff00, #000000, #ffffff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

@@ -7,11 +7,17 @@ export const metadata: Metadata = {
   alternates: { canonical: '/oklch-color-picker/' },
   keywords: ['oklch color picker', 'oklch color picker tool', 'oklch color picker online', 'oklch color picker color tool'],
   openGraph: {
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'ColorKits — Free Online Color Tools' }],
+    type: 'website',
+    siteName: 'ColorKits',
+    locale: 'en_US',
     url: 'https://www.colorkits.net/oklch-color-picker/',
     title: 'OKLCH Color Picker - Free Online Color Tool | ColorKits',
     description: 'Pick OKLCH color values with an interactive color picker.',
   },
   twitter: {
+    card: 'summary_large_image',
+    images: ['/og-image.png'],
     title: 'OKLCH Color Picker - Free Online Color Tool | ColorKits',
     description: 'Pick OKLCH color values with an interactive color picker.',
   },

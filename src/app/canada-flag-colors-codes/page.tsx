@@ -8,19 +8,23 @@ const country = getFlagCountry('canada')!
 
 export const metadata: Metadata = {
   title: "Canada Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Canada flag colors and color codes: #ed2224, #fafafa, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Canada flag in exact numbers: #ed2224, #fafafa, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/canada-flag-colors-codes/' },
   keywords: ["canada flag colors","canada flag color codes","canada flag hex","canada flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/canada.png', width: 1200, height: 630, alt: 'Flag of Canada' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Canada Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Canada flag colors and color codes: #ed2224, #fafafa, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Canada flag in exact numbers: #ed2224, #fafafa, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/canada-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/canada.png'],
     card: 'summary_large_image',
     title: "Canada Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Canada flag colors and color codes: #ed2224, #fafafa, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Canada flag in exact numbers: #ed2224, #fafafa, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Canada Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Canada flag colors and color codes: #ed2224, #fafafa, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Canada flag in exact numbers: #ed2224, #fafafa, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

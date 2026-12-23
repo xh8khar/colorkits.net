@@ -8,19 +8,23 @@ const country = getFlagCountry('moldova')!
 
 export const metadata: Metadata = {
   title: "Moldova Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Moldova flag colors and color codes: #0046ae, #cc092f, #ffd200, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Moldova flag in exact numbers: #0046ae, #cc092f, #ffd200, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/moldova-flag-colors-codes/' },
   keywords: ["moldova flag colors","moldova flag color codes","moldova flag hex","moldova flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/moldova.png', width: 1200, height: 630, alt: 'Flag of Moldova' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Moldova Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Moldova flag colors and color codes: #0046ae, #cc092f, #ffd200, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Moldova flag in exact numbers: #0046ae, #cc092f, #ffd200, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/moldova-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/moldova.png'],
     card: 'summary_large_image',
     title: "Moldova Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Moldova flag colors and color codes: #0046ae, #cc092f, #ffd200, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Moldova flag in exact numbers: #0046ae, #cc092f, #ffd200, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Moldova Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Moldova flag colors and color codes: #0046ae, #cc092f, #ffd200, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Moldova flag in exact numbers: #0046ae, #cc092f, #ffd200, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

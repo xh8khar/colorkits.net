@@ -7,11 +7,17 @@ export const metadata: Metadata = {
   alternates: { canonical: '/ui-color-library/' },
   keywords: ['ui color library', 'ui color library tool', 'ui color library online', 'ui color library color tool'],
   openGraph: {
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'ColorKits — Free Online Color Tools' }],
+    type: 'website',
+    siteName: 'ColorKits',
+    locale: 'en_US',
     url: 'https://www.colorkits.net/ui-color-library/',
     title: 'UI Color Library - Free Online Color Tool | ColorKits',
     description: 'Browse and explore ui color library for your design projects.',
   },
   twitter: {
+    card: 'summary_large_image',
+    images: ['/og-image.png'],
     title: 'UI Color Library - Free Online Color Tool | ColorKits',
     description: 'Browse and explore ui color library for your design projects.',
   },

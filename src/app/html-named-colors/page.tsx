@@ -7,11 +7,17 @@ export const metadata: Metadata = {
   alternates: { canonical: '/html-named-colors/' },
   keywords: ['html named colors', 'html named colors tool', 'html named colors online', 'html named colors color tool'],
   openGraph: {
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'ColorKits — Free Online Color Tools' }],
+    type: 'website',
+    siteName: 'ColorKits',
+    locale: 'en_US',
     url: 'https://www.colorkits.net/html-named-colors/',
     title: 'HTML Named Colors Reference - Free Online Color Tool | ColorKits',
     description: 'Browse and explore html named colors reference for your design projects.',
   },
   twitter: {
+    card: 'summary_large_image',
+    images: ['/og-image.png'],
     title: 'HTML Named Colors Reference - Free Online Color Tool | ColorKits',
     description: 'Browse and explore html named colors reference for your design projects.',
   },

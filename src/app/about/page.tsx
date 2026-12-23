@@ -4,7 +4,22 @@ export const metadata: Metadata = {
   alternates: { canonical: '/about/' },
   title: 'About',
   description: 'ColorKits is a free collection of browser-based color tools for developers.',
-}
+
+  openGraph: {
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'ColorKits — Free Online Color Tools' }],
+    type: 'website',
+    siteName: 'ColorKits',
+    locale: 'en_US',
+    url: 'https://www.colorkits.net/about/',
+    title: 'About | ColorKits',
+    description: 'ColorKits is a free collection of browser-based color tools for developers.',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    images: ['/og-image.png'],
+    title: 'About | ColorKits',
+    description: 'ColorKits is a free collection of browser-based color tools for developers.',
+  },}
 
 export default function AboutPage() {
   return (

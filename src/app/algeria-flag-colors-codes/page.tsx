@@ -8,19 +8,23 @@ const country = getFlagCountry('algeria')!
 
 export const metadata: Metadata = {
   title: "Algeria Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Algeria flag colors and color codes: #ffffff, #038a3e, #e90a02, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Algeria flag in exact numbers: #ffffff, #038a3e, #e90a02, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/algeria-flag-colors-codes/' },
   keywords: ["algeria flag colors","algeria flag color codes","algeria flag hex","algeria flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/algeria.png', width: 1200, height: 630, alt: 'Flag of Algeria' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Algeria Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Algeria flag colors and color codes: #ffffff, #038a3e, #e90a02, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Algeria flag in exact numbers: #ffffff, #038a3e, #e90a02, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/algeria-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/algeria.png'],
     card: 'summary_large_image',
     title: "Algeria Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Algeria flag colors and color codes: #ffffff, #038a3e, #e90a02, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Algeria flag in exact numbers: #ffffff, #038a3e, #e90a02, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Algeria Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Algeria flag colors and color codes: #ffffff, #038a3e, #e90a02, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Algeria flag in exact numbers: #ffffff, #038a3e, #e90a02, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

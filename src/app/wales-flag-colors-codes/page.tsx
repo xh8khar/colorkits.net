@@ -8,19 +8,23 @@ const country = getFlagCountry('wales')!
 
 export const metadata: Metadata = {
   title: "Wales Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Wales flag colors and color codes: #00ab39, #ffffff, #d21034, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Wales flag in exact numbers: #00ab39, #ffffff, #d21034, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/wales-flag-colors-codes/' },
   keywords: ["wales flag colors","wales flag color codes","wales flag hex","wales flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/wales.png', width: 1200, height: 630, alt: 'Flag of Wales' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Wales Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Wales flag colors and color codes: #00ab39, #ffffff, #d21034, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Wales flag in exact numbers: #00ab39, #ffffff, #d21034, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/wales-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/wales.png'],
     card: 'summary_large_image',
     title: "Wales Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Wales flag colors and color codes: #00ab39, #ffffff, #d21034, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Wales flag in exact numbers: #00ab39, #ffffff, #d21034, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Wales Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Wales flag colors and color codes: #00ab39, #ffffff, #d21034, #000000. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Wales flag in exact numbers: #00ab39, #ffffff, #d21034, #000000. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

@@ -8,19 +8,23 @@ const country = getFlagCountry('chile')!
 
 export const metadata: Metadata = {
   title: "Chile Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Chile flag colors and color codes: #d3362a, #fafafa, #23449c, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Chile flag in exact numbers: #d3362a, #fafafa, #23449c, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/chile-flag-colors-codes/' },
   keywords: ["chile flag colors","chile flag color codes","chile flag hex","chile flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/chile.png', width: 1200, height: 630, alt: 'Flag of Chile' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Chile Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Chile flag colors and color codes: #d3362a, #fafafa, #23449c, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Chile flag in exact numbers: #d3362a, #fafafa, #23449c, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/chile-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/chile.png'],
     card: 'summary_large_image',
     title: "Chile Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Chile flag colors and color codes: #d3362a, #fafafa, #23449c, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Chile flag in exact numbers: #d3362a, #fafafa, #23449c, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Chile Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Chile flag colors and color codes: #d3362a, #fafafa, #23449c, #2b2c2d. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Chile flag in exact numbers: #d3362a, #fafafa, #23449c, #2b2c2d. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

@@ -8,19 +8,23 @@ const country = getFlagCountry('jordan')!
 
 export const metadata: Metadata = {
   title: "Jordan Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Jordan flag colors and color codes: #000000, #00994a, #df2027, #ffffff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Jordan flag in exact numbers: #000000, #00994a, #df2027, #ffffff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/jordan-flag-colors-codes/' },
   keywords: ["jordan flag colors","jordan flag color codes","jordan flag hex","jordan flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/jordan.png', width: 1200, height: 630, alt: 'Flag of Jordan' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Jordan Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Jordan flag colors and color codes: #000000, #00994a, #df2027, #ffffff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Jordan flag in exact numbers: #000000, #00994a, #df2027, #ffffff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/jordan-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/jordan.png'],
     card: 'summary_large_image',
     title: "Jordan Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Jordan flag colors and color codes: #000000, #00994a, #df2027, #ffffff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Jordan flag in exact numbers: #000000, #00994a, #df2027, #ffffff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Jordan Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Jordan flag colors and color codes: #000000, #00994a, #df2027, #ffffff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Jordan flag in exact numbers: #000000, #00994a, #df2027, #ffffff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

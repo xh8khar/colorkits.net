@@ -8,19 +8,23 @@ const country = getFlagCountry('eritrea')!
 
 export const metadata: Metadata = {
   title: "Eritrea Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Eritrea flag colors and color codes: #ff0000, #00af4e, #1bbff2, #000000, #ffd229. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Eritrea flag in exact numbers: #ff0000, #00af4e, #1bbff2, #000000, #ffd229. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/eritrea-flag-colors-codes/' },
   keywords: ["eritrea flag colors","eritrea flag color codes","eritrea flag hex","eritrea flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/eritrea.png', width: 1200, height: 630, alt: 'Flag of Eritrea' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Eritrea Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Eritrea flag colors and color codes: #ff0000, #00af4e, #1bbff2, #000000, #ffd229. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Eritrea flag in exact numbers: #ff0000, #00af4e, #1bbff2, #000000, #ffd229. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/eritrea-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/eritrea.png'],
     card: 'summary_large_image',
     title: "Eritrea Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Eritrea flag colors and color codes: #ff0000, #00af4e, #1bbff2, #000000, #ffd229. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Eritrea flag in exact numbers: #ff0000, #00af4e, #1bbff2, #000000, #ffd229. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Eritrea Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Eritrea flag colors and color codes: #ff0000, #00af4e, #1bbff2, #000000, #ffd229. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Eritrea flag in exact numbers: #ff0000, #00af4e, #1bbff2, #000000, #ffd229. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',

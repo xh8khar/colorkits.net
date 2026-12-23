@@ -8,19 +8,23 @@ const country = getFlagCountry('belize')!
 
 export const metadata: Metadata = {
   title: "Belize Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-  description: "Belize flag colors and color codes: #0c004c, #be1101, #000000, #ffffff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  description: "The Belize flag in exact numbers: #0c004c, #be1101, #000000, #ffffff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   alternates: { canonical: '/belize-flag-colors-codes/' },
   keywords: ["belize flag colors","belize flag color codes","belize flag hex","belize flag rgb","flag colors","flag color codes"],
   openGraph: {
+    images: [{ url: 'https://img.singhs.com.np/country/belize.png', width: 1200, height: 630, alt: 'Flag of Belize' }],
+    siteName: 'ColorKits',
+    locale: 'en_US',
     title: "Belize Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Belize flag colors and color codes: #0c004c, #be1101, #000000, #ffffff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Belize flag in exact numbers: #0c004c, #be1101, #000000, #ffffff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
     url: `${SITE_URL}/belize-flag-colors-codes/`,
     type: 'article',
   },
   twitter: {
+    images: ['https://img.singhs.com.np/country/belize.png'],
     card: 'summary_large_image',
     title: "Belize Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
-    description: "Belize flag colors and color codes: #0c004c, #be1101, #000000, #ffffff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    description: "The Belize flag in exact numbers: #0c004c, #be1101, #000000, #ffffff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
   },
 }
 
@@ -35,7 +39,7 @@ export default function Page() {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: "Belize Flag Colors & Codes — HEX, RGB, HSL, CMYK",
-      description: "Belize flag colors and color codes: #0c004c, #be1101, #000000, #ffffff. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      description: "The Belize flag in exact numbers: #0c004c, #be1101, #000000, #ffffff. Sample any pixel from the flag image, copy HEX, RGB, HSL, HSV or CMYK, and grab ready-to-use CSS variables.",
       url: pageUrl,
       about: {
         '@type': 'Thing',
