@@ -1,0 +1,2702 @@
+[
+  {
+    "rank": 1,
+    "ticker": "AAPL",
+    "name": "Apple",
+    "slug": "apple",
+    "file": "apple.png",
+    "logo": "/company-logos/apple.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/AAPL.png"
+  },
+  {
+    "rank": 2,
+    "ticker": "GOOG",
+    "name": "Alphabet (Google)",
+    "slug": "alphabet-google",
+    "file": "alphabet-google.png",
+    "logo": "/company-logos/alphabet-google.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/GOOG.png"
+  },
+  {
+    "rank": 3,
+    "ticker": "MSFT",
+    "name": "Microsoft",
+    "slug": "microsoft",
+    "file": "microsoft.png",
+    "logo": "/company-logos/microsoft.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/MSFT.png"
+  },
+  {
+    "rank": 4,
+    "ticker": "NVDA",
+    "name": "NVIDIA",
+    "slug": "nvidia",
+    "file": "nvidia.png",
+    "logo": "/company-logos/nvidia.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/NVDA.png"
+  },
+  {
+    "rank": 5,
+    "ticker": "AMZN",
+    "name": "Amazon",
+    "slug": "amazon",
+    "file": "amazon.png",
+    "logo": "/company-logos/amazon.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/AMZN.png"
+  },
+  {
+    "rank": 6,
+    "ticker": "SPCX",
+    "name": "SpaceX",
+    "slug": "spacex",
+    "file": "spacex.png",
+    "logo": "/company-logos/spacex.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/SPCX.png"
+  },
+  {
+    "rank": 7,
+    "ticker": "ANT",
+    "name": "Anthropic",
+    "slug": "anthropic",
+    "file": "anthropic.png",
+    "logo": "/company-logos/anthropic.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/ANT.png"
+  },
+  {
+    "rank": 8,
+    "ticker": "AVGO",
+    "name": "Broadcom",
+    "slug": "broadcom",
+    "file": "broadcom.png",
+    "logo": "/company-logos/broadcom.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/AVGO.png"
+  },
+  {
+    "rank": 9,
+    "ticker": "META",
+    "name": "Meta Platforms (Facebook)",
+    "slug": "meta-platforms-facebook",
+    "file": "meta-platforms-facebook.png",
+    "logo": "/company-logos/meta-platforms-facebook.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/META.png"
+  },
+  {
+    "rank": 10,
+    "ticker": "TSM",
+    "name": "TSMC",
+    "slug": "tsmc",
+    "file": "tsmc.png",
+    "logo": "/company-logos/tsmc.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/TSM.png"
+  },
+  {
+    "rank": 11,
+    "ticker": "2222.SR",
+    "name": "Saudi Aramco",
+    "slug": "saudi-aramco",
+    "file": "saudi-aramco.png",
+    "logo": "/company-logos/saudi-aramco.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/2222.SR.png"
+  },
+  {
+    "rank": 12,
+    "ticker": "TSLA",
+    "name": "Tesla",
+    "slug": "tesla",
+    "file": "tesla.png",
+    "logo": "/company-logos/tesla.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/TSLA.png"
+  },
+  {
+    "rank": 13,
+    "ticker": "BRK-B",
+    "name": "Berkshire Hathaway",
+    "slug": "berkshire-hathaway",
+    "file": "berkshire-hathaway.png",
+    "logo": "/company-logos/berkshire-hathaway.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/BRK-B.png"
+  },
+  {
+    "rank": 14,
+    "ticker": "LLY",
+    "name": "Eli Lilly",
+    "slug": "eli-lilly",
+    "file": "eli-lilly.png",
+    "logo": "/company-logos/eli-lilly.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/LLY.png"
+  },
+  {
+    "rank": 15,
+    "ticker": "WMT",
+    "name": "Walmart",
+    "slug": "walmart",
+    "file": "walmart.png",
+    "logo": "/company-logos/walmart.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/WMT.png"
+  },
+  {
+    "rank": 16,
+    "ticker": "005930.KS",
+    "name": "Samsung",
+    "slug": "samsung",
+    "file": "samsung.png",
+    "logo": "/company-logos/samsung.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/005930.KS.png"
+  },
+  {
+    "rank": 17,
+    "ticker": "MU",
+    "name": "Micron Technology",
+    "slug": "micron-technology",
+    "file": "micron-technology.png",
+    "logo": "/company-logos/micron-technology.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/MU.png"
+  },
+  {
+    "rank": 18,
+    "ticker": "V",
+    "name": "Visa",
+    "slug": "visa",
+    "file": "visa.png",
+    "logo": "/company-logos/visa.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/V.png"
+  },
+  {
+    "rank": 19,
+    "ticker": "JPM",
+    "name": "JPMorgan Chase",
+    "slug": "jpmorgan-chase",
+    "file": "jpmorgan-chase.png",
+    "logo": "/company-logos/jpmorgan-chase.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/JPM.png"
+  },
+  {
+    "rank": 20,
+    "ticker": "AMD",
+    "name": "AMD",
+    "slug": "amd",
+    "file": "amd.png",
+    "logo": "/company-logos/amd.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/AMD.png"
+  },
+  {
+    "rank": 21,
+    "ticker": "XOM",
+    "name": "Exxon Mobil",
+    "slug": "exxon-mobil",
+    "file": "exxon-mobil.png",
+    "logo": "/company-logos/exxon-mobil.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/XOM.png"
+  },
+  {
+    "rank": 22,
+    "ticker": "000660.KS",
+    "name": "SK Hynix",
+    "slug": "sk-hynix",
+    "file": "sk-hynix.png",
+    "logo": "/company-logos/sk-hynix.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/000660.KS.png"
+  },
+  {
+    "rank": 23,
+    "ticker": "JNJ",
+    "name": "Johnson & Johnson",
+    "slug": "johnson-and-johnson",
+    "file": "johnson-and-johnson.png",
+    "logo": "/company-logos/johnson-and-johnson.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/JNJ.png"
+  },
+  {
+    "rank": 24,
+    "ticker": "MA",
+    "name": "Mastercard",
+    "slug": "mastercard",
+    "file": "mastercard.png",
+    "logo": "/company-logos/mastercard.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/MA.png"
+  },
+  {
+    "rank": 25,
+    "ticker": "CSCO",
+    "name": "Cisco",
+    "slug": "cisco",
+    "file": "cisco.png",
+    "logo": "/company-logos/cisco.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/CSCO.png"
+  },
+  {
+    "rank": 26,
+    "ticker": "ASML",
+    "name": "ASML",
+    "slug": "asml",
+    "file": "asml.png",
+    "logo": "/company-logos/asml.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/ASML.png"
+  },
+  {
+    "rank": 27,
+    "ticker": "ABBV",
+    "name": "AbbVie",
+    "slug": "abbvie",
+    "file": "abbvie.png",
+    "logo": "/company-logos/abbvie.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/ABBV.png"
+  },
+  {
+    "rank": 28,
+    "ticker": "PLTR",
+    "name": "Palantir",
+    "slug": "palantir",
+    "file": "palantir.png",
+    "logo": "/company-logos/palantir.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/PLTR.png"
+  },
+  {
+    "rank": 29,
+    "ticker": "COST",
+    "name": "Costco",
+    "slug": "costco",
+    "file": "costco.png",
+    "logo": "/company-logos/costco.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/COST.png"
+  },
+  {
+    "rank": 30,
+    "ticker": "601939.SS",
+    "name": "China Construction Bank",
+    "slug": "china-construction-bank",
+    "file": "china-construction-bank.png",
+    "logo": "/company-logos/china-construction-bank.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/601939.SS.png"
+  },
+  {
+    "rank": 31,
+    "ticker": "PANW",
+    "name": "Palo Alto Networks",
+    "slug": "palo-alto-networks",
+    "file": "palo-alto-networks.png",
+    "logo": "/company-logos/palo-alto-networks.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/PANW.png"
+  },
+  {
+    "rank": 32,
+    "ticker": "TCEHY",
+    "name": "Tencent",
+    "slug": "tencent",
+    "file": "tencent.png",
+    "logo": "/company-logos/tencent.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/TCEHY.png"
+  },
+  {
+    "rank": 33,
+    "ticker": "CVX",
+    "name": "Chevron",
+    "slug": "chevron",
+    "file": "chevron.png",
+    "logo": "/company-logos/chevron.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/CVX.png"
+  },
+  {
+    "rank": 34,
+    "ticker": "PG",
+    "name": "Procter & Gamble",
+    "slug": "procter-and-gamble",
+    "file": "procter-and-gamble.png",
+    "logo": "/company-logos/procter-and-gamble.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/PG.png"
+  },
+  {
+    "rank": 35,
+    "ticker": "KO",
+    "name": "Coca-Cola",
+    "slug": "coca-cola",
+    "file": "coca-cola.png",
+    "logo": "/company-logos/coca-cola.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/KO.png"
+  },
+  {
+    "rank": 36,
+    "ticker": "688825.SS",
+    "name": "CXMT",
+    "slug": "cxmt",
+    "file": "cxmt.png",
+    "logo": "/company-logos/cxmt.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/688825.SS.png"
+  },
+  {
+    "rank": 37,
+    "ticker": "601288.SS",
+    "name": "Agricultural Bank of China",
+    "slug": "agricultural-bank-of-china",
+    "file": "agricultural-bank-of-china.png",
+    "logo": "/company-logos/agricultural-bank-of-china.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/601288.SS.png"
+  },
+  {
+    "rank": 38,
+    "ticker": "RO.SW",
+    "name": "Roche",
+    "slug": "roche",
+    "file": "roche.png",
+    "logo": "/company-logos/roche.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/RO.SW.png"
+  },
+  {
+    "rank": 39,
+    "ticker": "ORCL",
+    "name": "Oracle",
+    "slug": "oracle",
+    "file": "oracle.png",
+    "logo": "/company-logos/oracle.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/ORCL.png"
+  },
+  {
+    "rank": 40,
+    "ticker": "GE",
+    "name": "General Electric",
+    "slug": "general-electric",
+    "file": "general-electric.png",
+    "logo": "/company-logos/general-electric.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/GE.png"
+  },
+  {
+    "rank": 41,
+    "ticker": "1398.HK",
+    "name": "ICBC",
+    "slug": "icbc",
+    "file": "icbc.png",
+    "logo": "/company-logos/icbc.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/1398.HK.png"
+  },
+  {
+    "rank": 42,
+    "ticker": "MRK",
+    "name": "Merck",
+    "slug": "merck",
+    "file": "merck.png",
+    "logo": "/company-logos/merck.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/MRK.png"
+  },
+  {
+    "rank": 43,
+    "ticker": "601988.SS",
+    "name": "Bank of China",
+    "slug": "bank-of-china",
+    "file": "bank-of-china.png",
+    "logo": "/company-logos/bank-of-china.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/601988.SS.png"
+  },
+  {
+    "rank": 44,
+    "ticker": "HD",
+    "name": "Home Depot",
+    "slug": "home-depot",
+    "file": "home-depot.png",
+    "logo": "/company-logos/home-depot.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/HD.png"
+  },
+  {
+    "rank": 45,
+    "ticker": "BAC",
+    "name": "Bank of America",
+    "slug": "bank-of-america",
+    "file": "bank-of-america.png",
+    "logo": "/company-logos/bank-of-america.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/BAC.png"
+  },
+  {
+    "rank": 46,
+    "ticker": "UNH",
+    "name": "UnitedHealth",
+    "slug": "unitedhealth",
+    "file": "unitedhealth.png",
+    "logo": "/company-logos/unitedhealth.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/UNH.png"
+  },
+  {
+    "rank": 47,
+    "ticker": "INTC",
+    "name": "Intel",
+    "slug": "intel",
+    "file": "intel.png",
+    "logo": "/company-logos/intel.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/INTC.png"
+  },
+  {
+    "rank": 48,
+    "ticker": "ANET",
+    "name": "Arista Networks",
+    "slug": "arista-networks",
+    "file": "arista-networks.png",
+    "logo": "/company-logos/arista-networks.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/ANET.png"
+  },
+  {
+    "rank": 49,
+    "ticker": "PM",
+    "name": "Philip Morris International",
+    "slug": "philip-morris-international",
+    "file": "philip-morris-international.png",
+    "logo": "/company-logos/philip-morris-international.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/PM.png"
+  },
+  {
+    "rank": 50,
+    "ticker": "600519.SS",
+    "name": "Kweichow Moutai",
+    "slug": "kweichow-moutai",
+    "file": "kweichow-moutai.png",
+    "logo": "/company-logos/kweichow-moutai.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/600519.SS.png"
+  },
+  {
+    "rank": 51,
+    "ticker": "NVS",
+    "name": "Novartis",
+    "slug": "novartis",
+    "file": "novartis.png",
+    "logo": "/company-logos/novartis.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/NVS.png"
+  },
+  {
+    "rank": 52,
+    "ticker": "RTX",
+    "name": "RTX",
+    "slug": "rtx",
+    "file": "rtx.png",
+    "logo": "/company-logos/rtx.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/RTX.png"
+  },
+  {
+    "rank": 53,
+    "ticker": "AZN",
+    "name": "AstraZeneca",
+    "slug": "astrazeneca",
+    "file": "astrazeneca.png",
+    "logo": "/company-logos/astrazeneca.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/AZN.png"
+  },
+  {
+    "rank": 54,
+    "ticker": "SHEL",
+    "name": "Shell",
+    "slug": "shell",
+    "file": "shell.png",
+    "logo": "/company-logos/shell.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/SHEL.png"
+  },
+  {
+    "rank": 55,
+    "ticker": "TMO",
+    "name": "Thermo Fisher Scientific",
+    "slug": "thermo-fisher-scientific",
+    "file": "thermo-fisher-scientific.png",
+    "logo": "/company-logos/thermo-fisher-scientific.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/TMO.png"
+  },
+  {
+    "rank": 56,
+    "ticker": "TXN",
+    "name": "Texas Instruments",
+    "slug": "texas-instruments",
+    "file": "texas-instruments.png",
+    "logo": "/company-logos/texas-instruments.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/TXN.png"
+  },
+  {
+    "rank": 57,
+    "ticker": "HSBC",
+    "name": "HSBC",
+    "slug": "hsbc",
+    "file": "hsbc.png",
+    "logo": "/company-logos/hsbc.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/HSBC.png"
+  },
+  {
+    "rank": 58,
+    "ticker": "CRWD",
+    "name": "CrowdStrike",
+    "slug": "crowdstrike",
+    "file": "crowdstrike.png",
+    "logo": "/company-logos/crowdstrike.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/CRWD.png"
+  },
+  {
+    "rank": 59,
+    "ticker": "NFLX",
+    "name": "Netflix",
+    "slug": "netflix",
+    "file": "netflix.png",
+    "logo": "/company-logos/netflix.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/NFLX.png"
+  },
+  {
+    "rank": 60,
+    "ticker": "IBM",
+    "name": "IBM",
+    "slug": "ibm",
+    "file": "ibm.png",
+    "logo": "/company-logos/ibm.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/IBM.png"
+  },
+  {
+    "rank": 61,
+    "ticker": "CAT",
+    "name": "Caterpillar",
+    "slug": "caterpillar",
+    "file": "caterpillar.png",
+    "logo": "/company-logos/caterpillar.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/CAT.png"
+  },
+  {
+    "rank": 62,
+    "ticker": "TM",
+    "name": "Toyota",
+    "slug": "toyota",
+    "file": "toyota.png",
+    "logo": "/company-logos/toyota.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/TM.png"
+  },
+  {
+    "rank": 63,
+    "ticker": "MS",
+    "name": "Morgan Stanley",
+    "slug": "morgan-stanley",
+    "file": "morgan-stanley.png",
+    "logo": "/company-logos/morgan-stanley.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/MS.png"
+  },
+  {
+    "rank": 64,
+    "ticker": "OR.PA",
+    "name": "L'Oréal",
+    "slug": "loreal",
+    "file": "loreal.png",
+    "logo": "/company-logos/loreal.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/OR.PA.png"
+  },
+  {
+    "rank": 65,
+    "ticker": "NESN.SW",
+    "name": "Nestlé",
+    "slug": "nestle",
+    "file": "nestle.png",
+    "logo": "/company-logos/nestle.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/NESN.SW.png"
+  },
+  {
+    "rank": 66,
+    "ticker": "AMGN",
+    "name": "Amgen",
+    "slug": "amgen",
+    "file": "amgen.png",
+    "logo": "/company-logos/amgen.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/AMGN.png"
+  },
+  {
+    "rank": 67,
+    "ticker": "RY",
+    "name": "Royal Bank Of Canada",
+    "slug": "royal-bank-of-canada",
+    "file": "royal-bank-of-canada.png",
+    "logo": "/company-logos/royal-bank-of-canada.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/RY.png"
+  },
+  {
+    "rank": 68,
+    "ticker": "WFC",
+    "name": "Wells Fargo",
+    "slug": "wells-fargo",
+    "file": "wells-fargo.png",
+    "logo": "/company-logos/wells-fargo.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/WFC.png"
+  },
+  {
+    "rank": 69,
+    "ticker": "SAP",
+    "name": "SAP",
+    "slug": "sap",
+    "file": "sap.png",
+    "logo": "/company-logos/sap.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/SAP.png"
+  },
+  {
+    "rank": 70,
+    "ticker": "GS",
+    "name": "Goldman Sachs",
+    "slug": "goldman-sachs",
+    "file": "goldman-sachs.png",
+    "logo": "/company-logos/goldman-sachs.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/GS.png"
+  },
+  {
+    "rank": 71,
+    "ticker": "AMAT",
+    "name": "Applied Materials",
+    "slug": "applied-materials",
+    "file": "applied-materials.png",
+    "logo": "/company-logos/applied-materials.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/AMAT.png"
+  },
+  {
+    "rank": 72,
+    "ticker": "LIN",
+    "name": "Linde",
+    "slug": "linde",
+    "file": "linde.png",
+    "logo": "/company-logos/linde.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/LIN.png"
+  },
+  {
+    "rank": 73,
+    "ticker": "DIS",
+    "name": "Walt Disney",
+    "slug": "walt-disney",
+    "file": "walt-disney.png",
+    "logo": "/company-logos/walt-disney.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/DIS.png"
+  },
+  {
+    "rank": 74,
+    "ticker": "SHOP",
+    "name": "Shopify",
+    "slug": "shopify",
+    "file": "shopify.png",
+    "logo": "/company-logos/shopify.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/SHOP.png"
+  },
+  {
+    "rank": 75,
+    "ticker": "0857.HK",
+    "name": "PetroChina",
+    "slug": "petrochina",
+    "file": "petrochina.png",
+    "logo": "/company-logos/petrochina.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/0857.HK.png"
+  },
+  {
+    "rank": 76,
+    "ticker": "LRCX",
+    "name": "Lam Research",
+    "slug": "lam-research",
+    "file": "lam-research.png",
+    "logo": "/company-logos/lam-research.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/LRCX.png"
+  },
+  {
+    "rank": 77,
+    "ticker": "0941.HK",
+    "name": "China Mobile",
+    "slug": "china-mobile",
+    "file": "china-mobile.png",
+    "logo": "/company-logos/china-mobile.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/0941.HK.png"
+  },
+  {
+    "rank": 78,
+    "ticker": "DELL",
+    "name": "Dell",
+    "slug": "dell",
+    "file": "dell.png",
+    "logo": "/company-logos/dell.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/DELL.png"
+  },
+  {
+    "rank": 79,
+    "ticker": "SIE.DE",
+    "name": "Siemens",
+    "slug": "siemens",
+    "file": "siemens.png",
+    "logo": "/company-logos/siemens.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/SIE.DE.png"
+  },
+  {
+    "rank": 80,
+    "ticker": "GEV",
+    "name": "GE Vernova",
+    "slug": "ge-vernova",
+    "file": "ge-vernova.png",
+    "logo": "/company-logos/ge-vernova.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/GEV.png"
+  },
+  {
+    "rank": 81,
+    "ticker": "MUFG",
+    "name": "Mitsubishi UFJ Financial",
+    "slug": "mitsubishi-ufj-financial",
+    "file": "mitsubishi-ufj-financial.png",
+    "logo": "/company-logos/mitsubishi-ufj-financial.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/MUFG.png"
+  },
+  {
+    "rank": 82,
+    "ticker": "VZ",
+    "name": "Verizon",
+    "slug": "verizon",
+    "file": "verizon.png",
+    "logo": "/company-logos/verizon.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/VZ.png"
+  },
+  {
+    "rank": 83,
+    "ticker": "BABA",
+    "name": "Alibaba",
+    "slug": "alibaba",
+    "file": "alibaba.png",
+    "logo": "/company-logos/alibaba.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/BABA.png"
+  },
+  {
+    "rank": 84,
+    "ticker": "AXP",
+    "name": "American Express",
+    "slug": "american-express",
+    "file": "american-express.png",
+    "logo": "/company-logos/american-express.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/AXP.png"
+  },
+  {
+    "rank": 85,
+    "ticker": "MCD",
+    "name": "McDonald",
+    "slug": "mcdonald",
+    "file": "mcdonald.png",
+    "logo": "/company-logos/mcdonald.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/MCD.png"
+  },
+  {
+    "rank": 86,
+    "ticker": "GILD",
+    "name": "Gilead Sciences",
+    "slug": "gilead-sciences",
+    "file": "gilead-sciences.png",
+    "logo": "/company-logos/gilead-sciences.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/GILD.png"
+  },
+  {
+    "rank": 87,
+    "ticker": "ITX.MC",
+    "name": "Inditex",
+    "slug": "inditex",
+    "file": "inditex.png",
+    "logo": "/company-logos/inditex.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/ITX.MC.png"
+  },
+  {
+    "rank": 88,
+    "ticker": "ARM",
+    "name": "Arm Holdings",
+    "slug": "arm-holdings",
+    "file": "arm-holdings.png",
+    "logo": "/company-logos/arm-holdings.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/ARM.png"
+  },
+  {
+    "rank": 89,
+    "ticker": "MC.PA",
+    "name": "LVMH",
+    "slug": "lvmh",
+    "file": "lvmh.png",
+    "logo": "/company-logos/lvmh.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/MC.PA.png"
+  },
+  {
+    "rank": 90,
+    "ticker": "ALV.DE",
+    "name": "Allianz SE",
+    "slug": "allianz-se",
+    "file": "allianz-se.png",
+    "logo": "/company-logos/allianz-se.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/ALV.DE.png"
+  },
+  {
+    "rank": 91,
+    "ticker": "BHP",
+    "name": "BHP Group",
+    "slug": "bhp-group",
+    "file": "bhp-group.png",
+    "logo": "/company-logos/bhp-group.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/BHP.png"
+  },
+  {
+    "rank": 92,
+    "ticker": "WELL",
+    "name": "Welltower",
+    "slug": "welltower",
+    "file": "welltower.png",
+    "logo": "/company-logos/welltower.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/WELL.png"
+  },
+  {
+    "rank": 93,
+    "ticker": "APH",
+    "name": "Amphenol",
+    "slug": "amphenol",
+    "file": "amphenol.png",
+    "logo": "/company-logos/amphenol.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/APH.png"
+  },
+  {
+    "rank": 94,
+    "ticker": "PEP",
+    "name": "Pepsico",
+    "slug": "pepsico",
+    "file": "pepsico.png",
+    "logo": "/company-logos/pepsico.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/PEP.png"
+  },
+  {
+    "rank": 95,
+    "ticker": "ABT",
+    "name": "Abbott Laboratories",
+    "slug": "abbott-laboratories",
+    "file": "abbott-laboratories.png",
+    "logo": "/company-logos/abbott-laboratories.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/ABT.png"
+  },
+  {
+    "rank": 96,
+    "ticker": "IHC.AE",
+    "name": "International Holding Company",
+    "slug": "international-holding-company",
+    "file": "international-holding-company.png",
+    "logo": "/company-logos/international-holding-company.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/IHC.AE.png"
+  },
+  {
+    "rank": 97,
+    "ticker": "TTE",
+    "name": "TotalEnergies",
+    "slug": "totalenergies",
+    "file": "totalenergies.png",
+    "logo": "/company-logos/totalenergies.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/TTE.png"
+  },
+  {
+    "rank": 98,
+    "ticker": "C",
+    "name": "Citigroup",
+    "slug": "citigroup",
+    "file": "citigroup.png",
+    "logo": "/company-logos/citigroup.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/C.png"
+  },
+  {
+    "rank": 99,
+    "ticker": "RELIANCE.NS",
+    "name": "Reliance Industries",
+    "slug": "reliance-industries",
+    "file": "reliance-industries.png",
+    "logo": "/company-logos/reliance-industries.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/RELIANCE.NS.png"
+  },
+  {
+    "rank": 100,
+    "ticker": "TMUS",
+    "name": "T-Mobile US",
+    "slug": "t-mobile-us",
+    "file": "t-mobile-us.png",
+    "logo": "/company-logos/t-mobile-us.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/TMUS.png"
+  },
+  {
+    "rank": 101,
+    "ticker": "KLAC",
+    "name": "KLA",
+    "slug": "kla",
+    "file": "kla.png",
+    "logo": "/company-logos/kla.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/KLAC.png"
+  },
+  {
+    "rank": 102,
+    "ticker": "AIR.PA",
+    "name": "Airbus",
+    "slug": "airbus",
+    "file": "airbus.png",
+    "logo": "/company-logos/airbus.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/AIR.PA.png"
+  },
+  {
+    "rank": 103,
+    "ticker": "TD",
+    "name": "Toronto Dominion Bank",
+    "slug": "toronto-dominion-bank",
+    "file": "toronto-dominion-bank.png",
+    "logo": "/company-logos/toronto-dominion-bank.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/TD.png"
+  },
+  {
+    "rank": 104,
+    "ticker": "NEE",
+    "name": "Nextera Energy",
+    "slug": "nextera-energy",
+    "file": "nextera-energy.png",
+    "logo": "/company-logos/nextera-energy.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/NEE.png"
+  },
+  {
+    "rank": 105,
+    "ticker": "CBA.AX",
+    "name": "Commonwealth Bank",
+    "slug": "commonwealth-bank",
+    "file": "commonwealth-bank.png",
+    "logo": "/company-logos/commonwealth-bank.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/CBA.AX.png"
+  },
+  {
+    "rank": 106,
+    "ticker": "QCOM",
+    "name": "QUALCOMM",
+    "slug": "qualcomm",
+    "file": "qualcomm.png",
+    "logo": "/company-logos/qualcomm.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/QCOM.png"
+  },
+  {
+    "rank": 107,
+    "ticker": "BLK",
+    "name": "BlackRock",
+    "slug": "blackrock",
+    "file": "blackrock.png",
+    "logo": "/company-logos/blackrock.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/BLK.png"
+  },
+  {
+    "rank": 108,
+    "ticker": "ADI",
+    "name": "Analog Devices",
+    "slug": "analog-devices",
+    "file": "analog-devices.png",
+    "logo": "/company-logos/analog-devices.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/ADI.png"
+  },
+  {
+    "rank": 109,
+    "ticker": "NVO",
+    "name": "Novo Nordisk",
+    "slug": "novo-nordisk",
+    "file": "novo-nordisk.png",
+    "logo": "/company-logos/novo-nordisk.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/NVO.png"
+  },
+  {
+    "rank": 110,
+    "ticker": "3968.HK",
+    "name": "CM Bank",
+    "slug": "cm-bank",
+    "file": "cm-bank.png",
+    "logo": "/company-logos/cm-bank.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/3968.HK.png"
+  },
+  {
+    "rank": 111,
+    "ticker": "UNP",
+    "name": "Union Pacific Corporation",
+    "slug": "union-pacific-corporation",
+    "file": "union-pacific-corporation.png",
+    "logo": "/company-logos/union-pacific-corporation.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/UNP.png"
+  },
+  {
+    "rank": 112,
+    "ticker": "DE",
+    "name": "Deere &amp; Company (John Deere)",
+    "slug": "deere-and-amp-company-john-deere",
+    "file": "deere-and-amp-company-john-deere.png",
+    "logo": "/company-logos/deere-and-amp-company-john-deere.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/DE.png"
+  },
+  {
+    "rank": 113,
+    "ticker": "601088.SS",
+    "name": "China Shenhua Energy",
+    "slug": "china-shenhua-energy",
+    "file": "china-shenhua-energy.png",
+    "logo": "/company-logos/china-shenhua-energy.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/601088.SS.png"
+  },
+  {
+    "rank": 114,
+    "ticker": "2454.TW",
+    "name": "MediaTek",
+    "slug": "mediatek",
+    "file": "mediatek.png",
+    "logo": "/company-logos/mediatek.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/2454.TW.png"
+  },
+  {
+    "rank": 115,
+    "ticker": "IBE.MC",
+    "name": "Iberdrola",
+    "slug": "iberdrola",
+    "file": "iberdrola.png",
+    "logo": "/company-logos/iberdrola.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/IBE.MC.png"
+  },
+  {
+    "rank": 116,
+    "ticker": "DHR",
+    "name": "Danaher",
+    "slug": "danaher",
+    "file": "danaher.png",
+    "logo": "/company-logos/danaher.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/DHR.png"
+  },
+  {
+    "rank": 117,
+    "ticker": "APP",
+    "name": "AppLovin",
+    "slug": "applovin",
+    "file": "applovin.png",
+    "logo": "/company-logos/applovin.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/APP.png"
+  },
+  {
+    "rank": 118,
+    "ticker": "SCHW",
+    "name": "Charles Schwab",
+    "slug": "charles-schwab",
+    "file": "charles-schwab.png",
+    "logo": "/company-logos/charles-schwab.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/SCHW.png"
+  },
+  {
+    "rank": 119,
+    "ticker": "SAN",
+    "name": "Santander",
+    "slug": "santander",
+    "file": "santander.png",
+    "logo": "/company-logos/santander.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/SAN.png"
+  },
+  {
+    "rank": 120,
+    "ticker": "T",
+    "name": "AT&T",
+    "slug": "at-and-t",
+    "file": "at-and-t.png",
+    "logo": "/company-logos/at-and-t.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/T.png"
+  },
+  {
+    "rank": 121,
+    "ticker": "PRX.AS",
+    "name": "Prosus",
+    "slug": "prosus",
+    "file": "prosus.png",
+    "logo": "/company-logos/prosus.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/PRX.AS.png"
+  },
+  {
+    "rank": 122,
+    "ticker": "COP",
+    "name": "ConocoPhillips",
+    "slug": "conocophillips",
+    "file": "conocophillips.png",
+    "logo": "/company-logos/conocophillips.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/COP.png"
+  },
+  {
+    "rank": 123,
+    "ticker": "6501.T",
+    "name": "Hitachi",
+    "slug": "hitachi",
+    "file": "hitachi.png",
+    "logo": "/company-logos/hitachi.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/6501.T.png"
+  },
+  {
+    "rank": 124,
+    "ticker": "9984.T",
+    "name": "SoftBank Group Corp.",
+    "slug": "softbank-group-corp",
+    "file": "softbank-group-corp.png",
+    "logo": "/company-logos/softbank-group-corp.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/9984.T.png"
+  },
+  {
+    "rank": 125,
+    "ticker": "RR.L",
+    "name": "Rolls-Royce Holdings",
+    "slug": "rolls-royce-holdings",
+    "file": "rolls-royce-holdings.png",
+    "logo": "/company-logos/rolls-royce-holdings.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/RR.L.png"
+  },
+  {
+    "rank": 126,
+    "ticker": "SONY",
+    "name": "Sony",
+    "slug": "sony",
+    "file": "sony.png",
+    "logo": "/company-logos/sony.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/SONY.png"
+  },
+  {
+    "rank": 127,
+    "ticker": "TJX",
+    "name": "TJX Companies",
+    "slug": "tjx-companies",
+    "file": "tjx-companies.png",
+    "logo": "/company-logos/tjx-companies.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/TJX.png"
+  },
+  {
+    "rank": 128,
+    "ticker": "PFE",
+    "name": "Pfizer",
+    "slug": "pfizer",
+    "file": "pfizer.png",
+    "logo": "/company-logos/pfizer.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/PFE.png"
+  },
+  {
+    "rank": 129,
+    "ticker": "ISRG",
+    "name": "Intuitive Surgical",
+    "slug": "intuitive-surgical",
+    "file": "intuitive-surgical.png",
+    "logo": "/company-logos/intuitive-surgical.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/ISRG.png"
+  },
+  {
+    "rank": 130,
+    "ticker": "DTE.DE",
+    "name": "Deutsche Telekom",
+    "slug": "deutsche-telekom",
+    "file": "deutsche-telekom.png",
+    "logo": "/company-logos/deutsche-telekom.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/DTE.DE.png"
+  },
+  {
+    "rank": 131,
+    "ticker": "BUD",
+    "name": "Anheuser-Busch Inbev",
+    "slug": "anheuser-busch-inbev",
+    "file": "anheuser-busch-inbev.png",
+    "logo": "/company-logos/anheuser-busch-inbev.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/BUD.png"
+  },
+  {
+    "rank": 132,
+    "ticker": "601318.SS",
+    "name": "Ping An Insurance",
+    "slug": "ping-an-insurance",
+    "file": "ping-an-insurance.png",
+    "logo": "/company-logos/ping-an-insurance.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/601318.SS.png"
+  },
+  {
+    "rank": 133,
+    "ticker": "SU.PA",
+    "name": "Schneider Electric",
+    "slug": "schneider-electric",
+    "file": "schneider-electric.png",
+    "logo": "/company-logos/schneider-electric.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/SU.PA.png"
+  },
+  {
+    "rank": 134,
+    "ticker": "FTNT",
+    "name": "Fortinet",
+    "slug": "fortinet",
+    "file": "fortinet.png",
+    "logo": "/company-logos/fortinet.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/FTNT.png"
+  },
+  {
+    "rank": 135,
+    "ticker": "601628.SS",
+    "name": "China Life Insurance",
+    "slug": "china-life-insurance",
+    "file": "china-life-insurance.png",
+    "logo": "/company-logos/china-life-insurance.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/601628.SS.png"
+  },
+  {
+    "rank": 136,
+    "ticker": "ABBN.SW",
+    "name": "ABB",
+    "slug": "abb",
+    "file": "abb.png",
+    "logo": "/company-logos/abb.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/ABBN.SW.png"
+  },
+  {
+    "rank": 137,
+    "ticker": "SAF.PA",
+    "name": "Safran",
+    "slug": "safran",
+    "file": "safran.png",
+    "logo": "/company-logos/safran.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/SAF.PA.png"
+  },
+  {
+    "rank": 138,
+    "ticker": "HDB",
+    "name": "HDFC Bank",
+    "slug": "hdfc-bank",
+    "file": "hdfc-bank.png",
+    "logo": "/company-logos/hdfc-bank.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/HDB.png"
+  },
+  {
+    "rank": 139,
+    "ticker": "300750.SZ",
+    "name": "CATL",
+    "slug": "catl",
+    "file": "catl.png",
+    "logo": "/company-logos/catl.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/300750.SZ.png"
+  },
+  {
+    "rank": 140,
+    "ticker": "9983.T",
+    "name": "Fast Retailing",
+    "slug": "fast-retailing",
+    "file": "fast-retailing.png",
+    "logo": "/company-logos/fast-retailing.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/9983.T.png"
+  },
+  {
+    "rank": 141,
+    "ticker": "MRVL",
+    "name": "Marvell Technology",
+    "slug": "marvell-technology",
+    "file": "marvell-technology.png",
+    "logo": "/company-logos/marvell-technology.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/MRVL.png"
+  },
+  {
+    "rank": 142,
+    "ticker": "LMT",
+    "name": "Lockheed Martin",
+    "slug": "lockheed-martin",
+    "file": "lockheed-martin.png",
+    "logo": "/company-logos/lockheed-martin.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/LMT.png"
+  },
+  {
+    "rank": 143,
+    "ticker": "UL",
+    "name": "Unilever",
+    "slug": "unilever",
+    "file": "unilever.png",
+    "logo": "/company-logos/unilever.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/UL.png"
+  },
+  {
+    "rank": 144,
+    "ticker": "NET",
+    "name": "Cloudflare",
+    "slug": "cloudflare",
+    "file": "cloudflare.png",
+    "logo": "/company-logos/cloudflare.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/NET.png"
+  },
+  {
+    "rank": 145,
+    "ticker": "6098.T",
+    "name": "Recruit",
+    "slug": "recruit",
+    "file": "recruit.png",
+    "logo": "/company-logos/recruit.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/6098.T.png"
+  },
+  {
+    "rank": 146,
+    "ticker": "IBKR",
+    "name": "Interactive Brokers",
+    "slug": "interactive-brokers",
+    "file": "interactive-brokers.png",
+    "logo": "/company-logos/interactive-brokers.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/IBKR.png"
+  },
+  {
+    "rank": 147,
+    "ticker": "BX",
+    "name": "Blackstone Group",
+    "slug": "blackstone-group",
+    "file": "blackstone-group.png",
+    "logo": "/company-logos/blackstone-group.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/BX.png"
+  },
+  {
+    "rank": 148,
+    "ticker": "SMFG",
+    "name": "Sumitomo Mitsui Financial Group",
+    "slug": "sumitomo-mitsui-financial-group",
+    "file": "sumitomo-mitsui-financial-group.png",
+    "logo": "/company-logos/sumitomo-mitsui-financial-group.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/SMFG.png"
+  },
+  {
+    "rank": 149,
+    "ticker": "CB",
+    "name": "Chubb",
+    "slug": "chubb",
+    "file": "chubb.png",
+    "logo": "/company-logos/chubb.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/CB.png"
+  },
+  {
+    "rank": 150,
+    "ticker": "STX",
+    "name": "Seagate Technology",
+    "slug": "seagate-technology",
+    "file": "seagate-technology.png",
+    "logo": "/company-logos/seagate-technology.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/STX.png"
+  },
+  {
+    "rank": 151,
+    "ticker": "SPGI",
+    "name": "S&P Global",
+    "slug": "s-and-p-global",
+    "file": "s-and-p-global.png",
+    "logo": "/company-logos/s-and-p-global.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/SPGI.png"
+  },
+  {
+    "rank": 152,
+    "ticker": "JPL.NS",
+    "name": "Jio Platforms Limited",
+    "slug": "jio-platforms-limited",
+    "file": "jio-platforms-limited.png",
+    "logo": "/company-logos/jio-platforms-limited.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/JPL.NS.png"
+  },
+  {
+    "rank": 153,
+    "ticker": "0883.HK",
+    "name": "CNOOC",
+    "slug": "cnooc",
+    "file": "cnooc.png",
+    "logo": "/company-logos/cnooc.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/0883.HK.png"
+  },
+  {
+    "rank": 154,
+    "ticker": "BHARTIARTL.NS",
+    "name": "Bharti Airtel",
+    "slug": "bharti-airtel",
+    "file": "bharti-airtel.png",
+    "logo": "/company-logos/bharti-airtel.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/BHARTIARTL.NS.png"
+  },
+  {
+    "rank": 155,
+    "ticker": "ACN",
+    "name": "Accenture",
+    "slug": "accenture",
+    "file": "accenture.png",
+    "logo": "/company-logos/accenture.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/ACN.png"
+  },
+  {
+    "rank": 156,
+    "ticker": "RMS.PA",
+    "name": "Hermès",
+    "slug": "hermes",
+    "file": "hermes.png",
+    "logo": "/company-logos/hermes.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/RMS.PA.png"
+  },
+  {
+    "rank": 157,
+    "ticker": "WDC",
+    "name": "Western Digital",
+    "slug": "western-digital",
+    "file": "western-digital.png",
+    "logo": "/company-logos/western-digital.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/WDC.png"
+  },
+  {
+    "rank": 158,
+    "ticker": "D05.SI",
+    "name": "DBS Group",
+    "slug": "dbs-group",
+    "file": "dbs-group.png",
+    "logo": "/company-logos/dbs-group.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/D05.SI.png"
+  },
+  {
+    "rank": 159,
+    "ticker": "IBN",
+    "name": "ICICI Bank",
+    "slug": "icici-bank",
+    "file": "icici-bank.png",
+    "logo": "/company-logos/icici-bank.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/IBN.png"
+  },
+  {
+    "rank": 160,
+    "ticker": "PGR",
+    "name": "Progressive",
+    "slug": "progressive",
+    "file": "progressive.png",
+    "logo": "/company-logos/progressive.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/PGR.png"
+  },
+  {
+    "rank": 161,
+    "ticker": "UBS",
+    "name": "UBS",
+    "slug": "ubs",
+    "file": "ubs.png",
+    "logo": "/company-logos/ubs.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/UBS.png"
+  },
+  {
+    "rank": 162,
+    "ticker": "VRTX",
+    "name": "Vertex Pharmaceuticals",
+    "slug": "vertex-pharmaceuticals",
+    "file": "vertex-pharmaceuticals.png",
+    "logo": "/company-logos/vertex-pharmaceuticals.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/VRTX.png"
+  },
+  {
+    "rank": 163,
+    "ticker": "UCG.MI",
+    "name": "UniCredit",
+    "slug": "unicredit",
+    "file": "unicredit.png",
+    "logo": "/company-logos/unicredit.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/UCG.MI.png"
+  },
+  {
+    "rank": 164,
+    "ticker": "SNY",
+    "name": "Sanofi",
+    "slug": "sanofi",
+    "file": "sanofi.png",
+    "logo": "/company-logos/sanofi.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/SNY.png"
+  },
+  {
+    "rank": 165,
+    "ticker": "MO",
+    "name": "Altria Group",
+    "slug": "altria-group",
+    "file": "altria-group.png",
+    "logo": "/company-logos/altria-group.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/MO.png"
+  },
+  {
+    "rank": 166,
+    "ticker": "PDD",
+    "name": "PDD Holdings (Pinduoduo)",
+    "slug": "pdd-holdings-pinduoduo",
+    "file": "pdd-holdings-pinduoduo.png",
+    "logo": "/company-logos/pdd-holdings-pinduoduo.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/PDD.png"
+  },
+  {
+    "rank": 167,
+    "ticker": "ETN",
+    "name": "Eaton",
+    "slug": "eaton",
+    "file": "eaton.png",
+    "logo": "/company-logos/eaton.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/ETN.png"
+  },
+  {
+    "rank": 168,
+    "ticker": "BA",
+    "name": "Boeing",
+    "slug": "boeing",
+    "file": "boeing.png",
+    "logo": "/company-logos/boeing.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/BA.png"
+  },
+  {
+    "rank": 169,
+    "ticker": "PLD",
+    "name": "Prologis",
+    "slug": "prologis",
+    "file": "prologis.png",
+    "logo": "/company-logos/prologis.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/PLD.png"
+  },
+  {
+    "rank": 170,
+    "ticker": "SPOT",
+    "name": "Spotify",
+    "slug": "spotify",
+    "file": "spotify.png",
+    "logo": "/company-logos/spotify.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/SPOT.png"
+  },
+  {
+    "rank": 171,
+    "ticker": "RIO",
+    "name": "Rio Tinto",
+    "slug": "rio-tinto",
+    "file": "rio-tinto.png",
+    "logo": "/company-logos/rio-tinto.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/RIO.png"
+  },
+  {
+    "rank": 172,
+    "ticker": "BBVA",
+    "name": "Banco Bilbao Vizcaya Argentaria",
+    "slug": "banco-bilbao-vizcaya-argentaria",
+    "file": "banco-bilbao-vizcaya-argentaria.png",
+    "logo": "/company-logos/banco-bilbao-vizcaya-argentaria.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/BBVA.png"
+  },
+  {
+    "rank": 173,
+    "ticker": "MCK",
+    "name": "McKesson",
+    "slug": "mckesson",
+    "file": "mckesson.png",
+    "logo": "/company-logos/mckesson.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/MCK.png"
+  },
+  {
+    "rank": 174,
+    "ticker": "AI.PA",
+    "name": "Air Liquide",
+    "slug": "air-liquide",
+    "file": "air-liquide.png",
+    "logo": "/company-logos/air-liquide.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/AI.PA.png"
+  },
+  {
+    "rank": 175,
+    "ticker": "BTI",
+    "name": "British American Tobacco",
+    "slug": "british-american-tobacco",
+    "file": "british-american-tobacco.png",
+    "logo": "/company-logos/british-american-tobacco.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/BTI.png"
+  },
+  {
+    "rank": 176,
+    "ticker": "UBER",
+    "name": "Uber",
+    "slug": "uber",
+    "file": "uber.png",
+    "logo": "/company-logos/uber.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/UBER.png"
+  },
+  {
+    "rank": 177,
+    "ticker": "ADP",
+    "name": "Automatic Data Processing",
+    "slug": "automatic-data-processing",
+    "file": "automatic-data-processing.png",
+    "logo": "/company-logos/automatic-data-processing.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/ADP.png"
+  },
+  {
+    "rank": 178,
+    "ticker": "INVE-B.ST",
+    "name": "Investor AB",
+    "slug": "investor-ab",
+    "file": "investor-ab.png",
+    "logo": "/company-logos/investor-ab.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/INVE-B.ST.png"
+  },
+  {
+    "rank": 179,
+    "ticker": "ENR.F",
+    "name": "Siemens Energy",
+    "slug": "siemens-energy",
+    "file": "siemens-energy.png",
+    "logo": "/company-logos/siemens-energy.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/ENR.F.png"
+  },
+  {
+    "rank": 180,
+    "ticker": "CRM",
+    "name": "Salesforce",
+    "slug": "salesforce",
+    "file": "salesforce.png",
+    "logo": "/company-logos/salesforce.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/CRM.png"
+  },
+  {
+    "rank": 181,
+    "ticker": "SCCO",
+    "name": "Southern Copper",
+    "slug": "southern-copper",
+    "file": "southern-copper.png",
+    "logo": "/company-logos/southern-copper.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/SCCO.png"
+  },
+  {
+    "rank": 182,
+    "ticker": "LOW",
+    "name": "Lowe's Companies",
+    "slug": "lowes-companies",
+    "file": "lowes-companies.png",
+    "logo": "/company-logos/lowes-companies.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/LOW.png"
+  },
+  {
+    "rank": 183,
+    "ticker": "6857.T",
+    "name": "Advantest",
+    "slug": "advantest",
+    "file": "advantest.png",
+    "logo": "/company-logos/advantest.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/6857.T.png"
+  },
+  {
+    "rank": 184,
+    "ticker": "ZURN.SW",
+    "name": "Zurich Insurance Group",
+    "slug": "zurich-insurance-group",
+    "file": "zurich-insurance-group.png",
+    "logo": "/company-logos/zurich-insurance-group.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/ZURN.SW.png"
+  },
+  {
+    "rank": 185,
+    "ticker": "SBUX",
+    "name": "Starbucks",
+    "slug": "starbucks",
+    "file": "starbucks.png",
+    "logo": "/company-logos/starbucks.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/SBUX.png"
+  },
+  {
+    "rank": 186,
+    "ticker": "PH",
+    "name": "Parker-Hannifin",
+    "slug": "parker-hannifin",
+    "file": "parker-hannifin.png",
+    "logo": "/company-logos/parker-hannifin.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/PH.png"
+  },
+  {
+    "rank": 187,
+    "ticker": "601328.SS",
+    "name": "Bank of Communications",
+    "slug": "bank-of-communications",
+    "file": "bank-of-communications.png",
+    "logo": "/company-logos/bank-of-communications.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/601328.SS.png"
+  },
+  {
+    "rank": 188,
+    "ticker": "8058.T",
+    "name": "Mitsubishi Corporation",
+    "slug": "mitsubishi-corporation",
+    "file": "mitsubishi-corporation.png",
+    "logo": "/company-logos/mitsubishi-corporation.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/8058.T.png"
+  },
+  {
+    "rank": 189,
+    "ticker": "6861.T",
+    "name": "Keyence",
+    "slug": "keyence",
+    "file": "keyence.png",
+    "logo": "/company-logos/keyence.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/6861.T.png"
+  },
+  {
+    "rank": 190,
+    "ticker": "CME",
+    "name": "CME Group",
+    "slug": "cme-group",
+    "file": "cme-group.png",
+    "logo": "/company-logos/cme-group.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/CME.png"
+  },
+  {
+    "rank": 191,
+    "ticker": "MDT",
+    "name": "Medtronic",
+    "slug": "medtronic",
+    "file": "medtronic.png",
+    "logo": "/company-logos/medtronic.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/MDT.png"
+  },
+  {
+    "rank": 192,
+    "ticker": "BMY",
+    "name": "Bristol-Myers Squibb",
+    "slug": "bristol-myers-squibb",
+    "file": "bristol-myers-squibb.png",
+    "logo": "/company-logos/bristol-myers-squibb.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/BMY.png"
+  },
+  {
+    "rank": 193,
+    "ticker": "CFR.SW",
+    "name": "Compagnie Financière Richemont",
+    "slug": "compagnie-financiere-richemont",
+    "file": "compagnie-financiere-richemont.png",
+    "logo": "/company-logos/compagnie-financiere-richemont.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/CFR.SW.png"
+  },
+  {
+    "rank": 194,
+    "ticker": "BKNG",
+    "name": "Booking Holdings (Booking.com)",
+    "slug": "booking-holdings-booking-com",
+    "file": "booking-holdings-booking-com.png",
+    "logo": "/company-logos/booking-holdings-booking-com.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/BKNG.png"
+  },
+  {
+    "rank": 195,
+    "ticker": "8035.T",
+    "name": "Tokyo Electron",
+    "slug": "tokyo-electron",
+    "file": "tokyo-electron.png",
+    "logo": "/company-logos/tokyo-electron.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/8035.T.png"
+  },
+  {
+    "rank": 196,
+    "ticker": "SYK",
+    "name": "Stryker Corporation",
+    "slug": "stryker-corporation",
+    "file": "stryker-corporation.png",
+    "logo": "/company-logos/stryker-corporation.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/SYK.png"
+  },
+  {
+    "rank": 197,
+    "ticker": "600900.SS",
+    "name": "China Yangtze Power",
+    "slug": "china-yangtze-power",
+    "file": "china-yangtze-power.png",
+    "logo": "/company-logos/china-yangtze-power.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/600900.SS.png"
+  },
+  {
+    "rank": 198,
+    "ticker": "BNP.PA",
+    "name": "BNP Paribas",
+    "slug": "bnp-paribas",
+    "file": "bnp-paribas.png",
+    "logo": "/company-logos/bnp-paribas.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/BNP.PA.png"
+  },
+  {
+    "rank": 199,
+    "ticker": "MFG",
+    "name": "Mizuho Financial Group",
+    "slug": "mizuho-financial-group",
+    "file": "mizuho-financial-group.png",
+    "logo": "/company-logos/mizuho-financial-group.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/MFG.png"
+  },
+  {
+    "rank": 200,
+    "ticker": "BP",
+    "name": "BP",
+    "slug": "bp",
+    "file": "bp.png",
+    "logo": "/company-logos/bp.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/BP.png"
+  },
+  {
+    "rank": 201,
+    "ticker": "NEM",
+    "name": "Newmont",
+    "slug": "newmont",
+    "file": "newmont.png",
+    "logo": "/company-logos/newmont.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/NEM.png"
+  },
+  {
+    "rank": 202,
+    "ticker": "ABNB",
+    "name": "Airbnb",
+    "slug": "airbnb",
+    "file": "airbnb.png",
+    "logo": "/company-logos/airbnb.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/ABNB.png"
+  },
+  {
+    "rank": 203,
+    "ticker": "ENB",
+    "name": "Enbridge",
+    "slug": "enbridge",
+    "file": "enbridge.png",
+    "logo": "/company-logos/enbridge.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/ENB.png"
+  },
+  {
+    "rank": 204,
+    "ticker": "SBIN.NS",
+    "name": "State Bank of India",
+    "slug": "state-bank-of-india",
+    "file": "state-bank-of-india.png",
+    "logo": "/company-logos/state-bank-of-india.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/SBIN.NS.png"
+  },
+  {
+    "rank": 205,
+    "ticker": "SO",
+    "name": "Southern Company",
+    "slug": "southern-company",
+    "file": "southern-company.png",
+    "logo": "/company-logos/southern-company.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/SO.png"
+  },
+  {
+    "rank": 206,
+    "ticker": "601138.SS",
+    "name": "Foxconn Industrial Internet",
+    "slug": "foxconn-industrial-internet",
+    "file": "foxconn-industrial-internet.png",
+    "logo": "/company-logos/foxconn-industrial-internet.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/601138.SS.png"
+  },
+  {
+    "rank": 207,
+    "ticker": "REGN",
+    "name": "Regeneron Pharmaceuticals",
+    "slug": "regeneron-pharmaceuticals",
+    "file": "regeneron-pharmaceuticals.png",
+    "logo": "/company-logos/regeneron-pharmaceuticals.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/REGN.png"
+  },
+  {
+    "rank": 208,
+    "ticker": "HCA",
+    "name": "HCA Healthcare",
+    "slug": "hca-healthcare",
+    "file": "hca-healthcare.png",
+    "logo": "/company-logos/hca-healthcare.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/HCA.png"
+  },
+  {
+    "rank": 209,
+    "ticker": "ENEL.MI",
+    "name": "Enel",
+    "slug": "enel",
+    "file": "enel.png",
+    "logo": "/company-logos/enel.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/ENEL.MI.png"
+  },
+  {
+    "rank": 210,
+    "ticker": "ISP.MI",
+    "name": "Intesa Sanpaolo",
+    "slug": "intesa-sanpaolo",
+    "file": "intesa-sanpaolo.png",
+    "logo": "/company-logos/intesa-sanpaolo.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/ISP.MI.png"
+  },
+  {
+    "rank": 211,
+    "ticker": "600028.SS",
+    "name": "Sinopec",
+    "slug": "sinopec",
+    "file": "sinopec.png",
+    "logo": "/company-logos/sinopec.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/600028.SS.png"
+  },
+  {
+    "rank": 212,
+    "ticker": "000333.SZ",
+    "name": "Midea",
+    "slug": "midea",
+    "file": "midea.png",
+    "logo": "/company-logos/midea.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/000333.SZ.png"
+  },
+  {
+    "rank": 213,
+    "ticker": "CS.PA",
+    "name": "AXA",
+    "slug": "axa",
+    "file": "axa.png",
+    "logo": "/company-logos/axa.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/CS.PA.png"
+  },
+  {
+    "rank": 214,
+    "ticker": "PBR",
+    "name": "Petrobras",
+    "slug": "petrobras",
+    "file": "petrobras.png",
+    "logo": "/company-logos/petrobras.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/PBR.png"
+  },
+  {
+    "rank": 215,
+    "ticker": "SNOW",
+    "name": "Snowflake",
+    "slug": "snowflake",
+    "file": "snowflake.png",
+    "logo": "/company-logos/snowflake.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/SNOW.png"
+  },
+  {
+    "rank": 216,
+    "ticker": "EQIX",
+    "name": "Equinix",
+    "slug": "equinix",
+    "file": "equinix.png",
+    "logo": "/company-logos/equinix.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/EQIX.png"
+  },
+  {
+    "rank": 217,
+    "ticker": "MAR",
+    "name": "Marriott International",
+    "slug": "marriott-international",
+    "file": "marriott-international.png",
+    "logo": "/company-logos/marriott-international.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/MAR.png"
+  },
+  {
+    "rank": 218,
+    "ticker": "601658.SS",
+    "name": "Postal Savings Bank of China",
+    "slug": "postal-savings-bank-of-china",
+    "file": "postal-savings-bank-of-china.png",
+    "logo": "/company-logos/postal-savings-bank-of-china.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/601658.SS.png"
+  },
+  {
+    "rank": 219,
+    "ticker": "VLO",
+    "name": "Valero Energy",
+    "slug": "valero-energy",
+    "file": "valero-energy.png",
+    "logo": "/company-logos/valero-energy.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/VLO.png"
+  },
+  {
+    "rank": 220,
+    "ticker": "GD",
+    "name": "General Dynamics",
+    "slug": "general-dynamics",
+    "file": "general-dynamics.png",
+    "logo": "/company-logos/general-dynamics.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/GD.png"
+  },
+  {
+    "rank": 221,
+    "ticker": "002594.SZ",
+    "name": "BYD",
+    "slug": "byd",
+    "file": "byd.png",
+    "logo": "/company-logos/byd.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/002594.SZ.png"
+  },
+  {
+    "rank": 222,
+    "ticker": "CVS",
+    "name": "CVS Health",
+    "slug": "cvs-health",
+    "file": "cvs-health.png",
+    "logo": "/company-logos/cvs-health.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/CVS.png"
+  },
+  {
+    "rank": 223,
+    "ticker": "COF",
+    "name": "Capital One",
+    "slug": "capital-one",
+    "file": "capital-one.png",
+    "logo": "/company-logos/capital-one.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/COF.png"
+  },
+  {
+    "rank": 224,
+    "ticker": "BMO",
+    "name": "Bank of Montreal",
+    "slug": "bank-of-montreal",
+    "file": "bank-of-montreal.png",
+    "logo": "/company-logos/bank-of-montreal.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/BMO.png"
+  },
+  {
+    "rank": 225,
+    "ticker": "ICE",
+    "name": "Intercontinental Exchange",
+    "slug": "intercontinental-exchange",
+    "file": "intercontinental-exchange.png",
+    "logo": "/company-logos/intercontinental-exchange.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/ICE.png"
+  },
+  {
+    "rank": 226,
+    "ticker": "MRSH",
+    "name": "Marsh & McLennan Companies",
+    "slug": "marsh-and-mclennan-companies",
+    "file": "marsh-and-mclennan-companies.png",
+    "logo": "/company-logos/marsh-and-mclennan-companies.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/MRSH.png"
+  },
+  {
+    "rank": 227,
+    "ticker": "MPC",
+    "name": "Marathon Petroleum",
+    "slug": "marathon-petroleum",
+    "file": "marathon-petroleum.png",
+    "logo": "/company-logos/marathon-petroleum.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/MPC.png"
+  },
+  {
+    "rank": 228,
+    "ticker": "8766.T",
+    "name": "Tokio Marine",
+    "slug": "tokio-marine",
+    "file": "tokio-marine.png",
+    "logo": "/company-logos/tokio-marine.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/8766.T.png"
+  },
+  {
+    "rank": 229,
+    "ticker": "DUK",
+    "name": "Duke Energy",
+    "slug": "duke-energy",
+    "file": "duke-energy.png",
+    "logo": "/company-logos/duke-energy.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/DUK.png"
+  },
+  {
+    "rank": 230,
+    "ticker": "8001.T",
+    "name": "Itōchū Shōji",
+    "slug": "itochu-shoji",
+    "file": "itochu-shoji.png",
+    "logo": "/company-logos/itochu-shoji.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/8001.T.png"
+  },
+  {
+    "rank": 231,
+    "ticker": "PWR",
+    "name": "Quanta Services",
+    "slug": "quanta-services",
+    "file": "quanta-services.png",
+    "logo": "/company-logos/quanta-services.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/PWR.png"
+  },
+  {
+    "rank": 232,
+    "ticker": "GSK",
+    "name": "GSK plc",
+    "slug": "gsk-plc",
+    "file": "gsk-plc.png",
+    "logo": "/company-logos/gsk-plc.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/GSK.png"
+  },
+  {
+    "rank": 233,
+    "ticker": "601899.SS",
+    "name": "Zijin Mining",
+    "slug": "zijin-mining",
+    "file": "zijin-mining.png",
+    "logo": "/company-logos/zijin-mining.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/601899.SS.png"
+  },
+  {
+    "rank": 234,
+    "ticker": "CEG",
+    "name": "Constellation Energy",
+    "slug": "constellation-energy",
+    "file": "constellation-energy.png",
+    "logo": "/company-logos/constellation-energy.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/CEG.png"
+  },
+  {
+    "rank": 235,
+    "ticker": "PSX",
+    "name": "Phillips 66",
+    "slug": "phillips-66",
+    "file": "phillips-66.png",
+    "logo": "/company-logos/phillips-66.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/PSX.png"
+  },
+  {
+    "rank": 236,
+    "ticker": "HWM",
+    "name": "Howmet Aerospace",
+    "slug": "howmet-aerospace",
+    "file": "howmet-aerospace.png",
+    "logo": "/company-logos/howmet-aerospace.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/HWM.png"
+  },
+  {
+    "rank": 237,
+    "ticker": "MRNA",
+    "name": "Moderna",
+    "slug": "moderna",
+    "file": "moderna.png",
+    "logo": "/company-logos/moderna.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/MRNA.png"
+  },
+  {
+    "rank": 238,
+    "ticker": "TCS.NS",
+    "name": "Tata Consultancy Services",
+    "slug": "tata-consultancy-services",
+    "file": "tata-consultancy-services.png",
+    "logo": "/company-logos/tata-consultancy-services.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/TCS.NS.png"
+  },
+  {
+    "rank": 239,
+    "ticker": "SNDK",
+    "name": "Sandisk",
+    "slug": "sandisk",
+    "file": "sandisk.png",
+    "logo": "/company-logos/sandisk.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/SNDK.png"
+  },
+  {
+    "rank": 240,
+    "ticker": "UPS",
+    "name": "United Parcel Service",
+    "slug": "united-parcel-service",
+    "file": "united-parcel-service.png",
+    "logo": "/company-logos/united-parcel-service.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/UPS.png"
+  },
+  {
+    "rank": 241,
+    "ticker": "CMCSA",
+    "name": "Comcast",
+    "slug": "comcast",
+    "file": "comcast.png",
+    "logo": "/company-logos/comcast.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/CMCSA.png"
+  },
+  {
+    "rank": 242,
+    "ticker": "BNS",
+    "name": "Scotiabank",
+    "slug": "scotiabank",
+    "file": "scotiabank.png",
+    "logo": "/company-logos/scotiabank.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/BNS.png"
+  },
+  {
+    "rank": 243,
+    "ticker": "1299.HK",
+    "name": "AIA",
+    "slug": "aia",
+    "file": "aia.png",
+    "logo": "/company-logos/aia.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/1299.HK.png"
+  },
+  {
+    "rank": 244,
+    "ticker": "MMM",
+    "name": "3M",
+    "slug": "3m",
+    "file": "3m.png",
+    "logo": "/company-logos/3m.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/MMM.png"
+  },
+  {
+    "rank": 245,
+    "ticker": "WM",
+    "name": "Waste Management",
+    "slug": "waste-management",
+    "file": "waste-management.png",
+    "logo": "/company-logos/waste-management.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/WM.png"
+  },
+  {
+    "rank": 246,
+    "ticker": "BNY",
+    "name": "BNY Mellon (Bank of New York Mellon)",
+    "slug": "bny-mellon-bank-of-new-york-mellon",
+    "file": "bny-mellon-bank-of-new-york-mellon.png",
+    "logo": "/company-logos/bny-mellon-bank-of-new-york-mellon.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/BNY.png"
+  },
+  {
+    "rank": 247,
+    "ticker": "1120.SR",
+    "name": "Al Rajhi Bank",
+    "slug": "al-rajhi-bank",
+    "file": "al-rajhi-bank.png",
+    "logo": "/company-logos/al-rajhi-bank.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/1120.SR.png"
+  },
+  {
+    "rank": 248,
+    "ticker": "CM",
+    "name": "CIBC (Canadian Imperial Bank of Commerce)",
+    "slug": "cibc-canadian-imperial-bank-of-commerce",
+    "file": "cibc-canadian-imperial-bank-of-commerce.png",
+    "logo": "/company-logos/cibc-canadian-imperial-bank-of-commerce.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/CM.png"
+  },
+  {
+    "rank": 249,
+    "ticker": "MSI",
+    "name": "Motorola Solutions",
+    "slug": "motorola-solutions",
+    "file": "motorola-solutions.png",
+    "logo": "/company-logos/motorola-solutions.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/MSI.png"
+  },
+  {
+    "rank": 250,
+    "ticker": "AMT",
+    "name": "American Tower",
+    "slug": "american-tower",
+    "file": "american-tower.png",
+    "logo": "/company-logos/american-tower.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/AMT.png"
+  },
+  {
+    "rank": 251,
+    "ticker": "2317.TW",
+    "name": "Foxconn (Hon Hai Precision Industry)",
+    "slug": "foxconn-hon-hai-precision-industry",
+    "file": "foxconn-hon-hai-precision-industry.png",
+    "logo": "/company-logos/foxconn-hon-hai-precision-industry.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/2317.TW.png"
+  },
+  {
+    "rank": 252,
+    "ticker": "CNQ",
+    "name": "Canadian Natural Resources",
+    "slug": "canadian-natural-resources",
+    "file": "canadian-natural-resources.png",
+    "logo": "/company-logos/canadian-natural-resources.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/CNQ.png"
+  },
+  {
+    "rank": 253,
+    "ticker": "BN",
+    "name": "Brookfield Corporation",
+    "slug": "brookfield-corporation",
+    "file": "brookfield-corporation.png",
+    "logo": "/company-logos/brookfield-corporation.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/BN.png"
+  },
+  {
+    "rank": 254,
+    "ticker": "WMB",
+    "name": "Williams Companies",
+    "slug": "williams-companies",
+    "file": "williams-companies.png",
+    "logo": "/company-logos/williams-companies.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/WMB.png"
+  },
+  {
+    "rank": 255,
+    "ticker": "GLW",
+    "name": "Corning",
+    "slug": "corning",
+    "file": "corning.png",
+    "logo": "/company-logos/corning.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/GLW.png"
+  },
+  {
+    "rank": 256,
+    "ticker": "EQNR",
+    "name": "Equinor",
+    "slug": "equinor",
+    "file": "equinor.png",
+    "logo": "/company-logos/equinor.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/EQNR.png"
+  },
+  {
+    "rank": 257,
+    "ticker": "285A.T",
+    "name": "KIOXIA Holdings Corporation",
+    "slug": "kioxia-holdings-corporation",
+    "file": "kioxia-holdings-corporation.png",
+    "logo": "/company-logos/kioxia-holdings-corporation.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/285A.T.png"
+  },
+  {
+    "rank": 258,
+    "ticker": "CSX",
+    "name": "CSX Corporation",
+    "slug": "csx-corporation",
+    "file": "csx-corporation.png",
+    "logo": "/company-logos/csx-corporation.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/CSX.png"
+  },
+  {
+    "rank": 259,
+    "ticker": "CVNA",
+    "name": "Carvana",
+    "slug": "carvana",
+    "file": "carvana.png",
+    "logo": "/company-logos/carvana.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/CVNA.png"
+  },
+  {
+    "rank": 260,
+    "ticker": "CTAS",
+    "name": "Cintas",
+    "slug": "cintas",
+    "file": "cintas.png",
+    "logo": "/company-logos/cintas.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/CTAS.png"
+  },
+  {
+    "rank": 261,
+    "ticker": "9432.T",
+    "name": "NTT (Nippon Telegraph &amp; Telephone)",
+    "slug": "ntt-nippon-telegraph-and-amp-telephone",
+    "file": "ntt-nippon-telegraph-and-amp-telephone.png",
+    "logo": "/company-logos/ntt-nippon-telegraph-and-amp-telephone.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/9432.T.png"
+  },
+  {
+    "rank": 262,
+    "ticker": "EMR",
+    "name": "Emerson",
+    "slug": "emerson",
+    "file": "emerson.png",
+    "logo": "/company-logos/emerson.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/EMR.png"
+  },
+  {
+    "rank": 263,
+    "ticker": "MNST",
+    "name": "Monster Beverage",
+    "slug": "monster-beverage",
+    "file": "monster-beverage.png",
+    "logo": "/company-logos/monster-beverage.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/MNST.png"
+  },
+  {
+    "rank": 264,
+    "ticker": "TT",
+    "name": "Trane Technologies",
+    "slug": "trane-technologies",
+    "file": "trane-technologies.png",
+    "logo": "/company-logos/trane-technologies.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/TT.png"
+  },
+  {
+    "rank": 265,
+    "ticker": "O39.SI",
+    "name": "OCBC Bank",
+    "slug": "ocbc-bank",
+    "file": "ocbc-bank.png",
+    "logo": "/company-logos/ocbc-bank.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/O39.SI.png"
+  },
+  {
+    "rank": 266,
+    "ticker": "ECL",
+    "name": "Ecolab",
+    "slug": "ecolab",
+    "file": "ecolab.png",
+    "logo": "/company-logos/ecolab.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/ECL.png"
+  },
+  {
+    "rank": 267,
+    "ticker": "AEM",
+    "name": "Agnico Eagle Mines",
+    "slug": "agnico-eagle-mines",
+    "file": "agnico-eagle-mines.png",
+    "logo": "/company-logos/agnico-eagle-mines.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/AEM.png"
+  },
+  {
+    "rank": 268,
+    "ticker": "JCI",
+    "name": "Johnson Controls",
+    "slug": "johnson-controls",
+    "file": "johnson-controls.png",
+    "logo": "/company-logos/johnson-controls.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/JCI.png"
+  },
+  {
+    "rank": 269,
+    "ticker": "KKR",
+    "name": "KKR & Co.",
+    "slug": "kkr-and-co",
+    "file": "kkr-and-co.png",
+    "logo": "/company-logos/kkr-and-co.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/KKR.png"
+  },
+  {
+    "rank": 270,
+    "ticker": "SPG",
+    "name": "Simon Property Group",
+    "slug": "simon-property-group",
+    "file": "simon-property-group.png",
+    "logo": "/company-logos/simon-property-group.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/SPG.png"
+  },
+  {
+    "rank": 271,
+    "ticker": "688256.SS",
+    "name": "Cambricon Technologies",
+    "slug": "cambricon-technologies",
+    "file": "cambricon-technologies.png",
+    "logo": "/company-logos/cambricon-technologies.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/688256.SS.png"
+  },
+  {
+    "rank": 272,
+    "ticker": "8031.T",
+    "name": "Mitsui Bussan",
+    "slug": "mitsui-bussan",
+    "file": "mitsui-bussan.png",
+    "logo": "/company-logos/mitsui-bussan.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/8031.T.png"
+  },
+  {
+    "rank": 273,
+    "ticker": "MCO",
+    "name": "Moody's",
+    "slug": "moodys",
+    "file": "moodys.png",
+    "logo": "/company-logos/moodys.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/MCO.png"
+  },
+  {
+    "rank": 274,
+    "ticker": "ELV",
+    "name": "Elevance Health",
+    "slug": "elevance-health",
+    "file": "elevance-health.png",
+    "logo": "/company-logos/elevance-health.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/ELV.png"
+  },
+  {
+    "rank": 275,
+    "ticker": "SHW",
+    "name": "Sherwin-Williams",
+    "slug": "sherwin-williams",
+    "file": "sherwin-williams.png",
+    "logo": "/company-logos/sherwin-williams.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/SHW.png"
+  },
+  {
+    "rank": 276,
+    "ticker": "RCL",
+    "name": "Royal Caribbean Group",
+    "slug": "royal-caribbean-group",
+    "file": "royal-caribbean-group.png",
+    "logo": "/company-logos/royal-caribbean-group.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/RCL.png"
+  },
+  {
+    "rank": 277,
+    "ticker": "NOC",
+    "name": "Northrop Grumman",
+    "slug": "northrop-grumman",
+    "file": "northrop-grumman.png",
+    "logo": "/company-logos/northrop-grumman.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/NOC.png"
+  },
+  {
+    "rank": 278,
+    "ticker": "USB",
+    "name": "U.S. Bancorp",
+    "slug": "u-s-bancorp",
+    "file": "u-s-bancorp.png",
+    "logo": "/company-logos/u-s-bancorp.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/USB.png"
+  },
+  {
+    "rank": 279,
+    "ticker": "ING",
+    "name": "ING",
+    "slug": "ing",
+    "file": "ing.png",
+    "logo": "/company-logos/ing.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/ING.png"
+  },
+  {
+    "rank": 280,
+    "ticker": "BAM",
+    "name": "Brookfield Asset Management",
+    "slug": "brookfield-asset-management",
+    "file": "brookfield-asset-management.png",
+    "logo": "/company-logos/brookfield-asset-management.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/BAM.png"
+  },
+  {
+    "rank": 281,
+    "ticker": "TAQA.AE",
+    "name": "TAQA",
+    "slug": "taqa",
+    "file": "taqa.png",
+    "logo": "/company-logos/taqa.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/TAQA.AE.png"
+  },
+  {
+    "rank": 282,
+    "ticker": "CDI.PA",
+    "name": "Dior",
+    "slug": "dior",
+    "file": "dior.png",
+    "logo": "/company-logos/dior.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/CDI.PA.png"
+  },
+  {
+    "rank": 283,
+    "ticker": "NOW",
+    "name": "ServiceNow",
+    "slug": "servicenow",
+    "file": "servicenow.png",
+    "logo": "/company-logos/servicenow.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/NOW.png"
+  },
+  {
+    "rank": 284,
+    "ticker": "NGG",
+    "name": "National Grid",
+    "slug": "national-grid",
+    "file": "national-grid.png",
+    "logo": "/company-logos/national-grid.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/NGG.png"
+  },
+  {
+    "rank": 285,
+    "ticker": "EPD",
+    "name": "Enterprise Products",
+    "slug": "enterprise-products",
+    "file": "enterprise-products.png",
+    "logo": "/company-logos/enterprise-products.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/EPD.png"
+  },
+  {
+    "rank": 286,
+    "ticker": "XIACF",
+    "name": "Xiaomi",
+    "slug": "xiaomi",
+    "file": "xiaomi.png",
+    "logo": "/company-logos/xiaomi.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/XIACF.png"
+  },
+  {
+    "rank": 287,
+    "ticker": "BA.L",
+    "name": "BAE Systems",
+    "slug": "bae-systems",
+    "file": "bae-systems.png",
+    "logo": "/company-logos/bae-systems.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/BA.L.png"
+  },
+  {
+    "rank": 288,
+    "ticker": "SNPS",
+    "name": "Synopsys",
+    "slug": "synopsys",
+    "file": "synopsys.png",
+    "logo": "/company-logos/synopsys.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/SNPS.png"
+  },
+  {
+    "rank": 289,
+    "ticker": "MUV2.DE",
+    "name": "Munich RE (Münchener Rück)",
+    "slug": "munich-re-munchener-ruck",
+    "file": "munich-re-munchener-ruck.png",
+    "logo": "/company-logos/munich-re-munchener-ruck.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/MUV2.DE.png"
+  },
+  {
+    "rank": 290,
+    "ticker": "MDLZ",
+    "name": "Mondelez International",
+    "slug": "mondelez-international",
+    "file": "mondelez-international.png",
+    "logo": "/company-logos/mondelez-international.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/MDLZ.png"
+  },
+  {
+    "rank": 291,
+    "ticker": "GMBXF",
+    "name": "Grupo México",
+    "slug": "grupo-mexico",
+    "file": "grupo-mexico.png",
+    "logo": "/company-logos/grupo-mexico.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/GMBXF.png"
+  },
+  {
+    "rank": 292,
+    "ticker": "CP",
+    "name": "CPKC (Canadian Pacific Kansas City)",
+    "slug": "cpkc-canadian-pacific-kansas-city",
+    "file": "cpkc-canadian-pacific-kansas-city.png",
+    "logo": "/company-logos/cpkc-canadian-pacific-kansas-city.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/CP.png"
+  },
+  {
+    "rank": 293,
+    "ticker": "CABK.MC",
+    "name": "CaixaBank",
+    "slug": "caixabank",
+    "file": "caixabank.png",
+    "logo": "/company-logos/caixabank.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/CABK.MC.png"
+  },
+  {
+    "rank": 294,
+    "ticker": "PNC",
+    "name": "PNC Financial Services",
+    "slug": "pnc-financial-services",
+    "file": "pnc-financial-services.png",
+    "logo": "/company-logos/pnc-financial-services.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/PNC.png"
+  },
+  {
+    "rank": 295,
+    "ticker": "601998.SS",
+    "name": "CITIC Bank",
+    "slug": "citic-bank",
+    "file": "citic-bank.png",
+    "logo": "/company-logos/citic-bank.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/601998.SS.png"
+  },
+  {
+    "rank": 296,
+    "ticker": "ATCO-B.ST",
+    "name": "Atlas Copco",
+    "slug": "atlas-copco",
+    "file": "atlas-copco.png",
+    "logo": "/company-logos/atlas-copco.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/ATCO-B.ST.png"
+  },
+  {
+    "rank": 297,
+    "ticker": "ADBE",
+    "name": "Adobe",
+    "slug": "adobe",
+    "file": "adobe.png",
+    "logo": "/company-logos/adobe.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/ADBE.png"
+  },
+  {
+    "rank": 298,
+    "ticker": "TRV",
+    "name": "The Travelers Companies",
+    "slug": "the-travelers-companies",
+    "file": "the-travelers-companies.png",
+    "logo": "/company-logos/the-travelers-companies.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/TRV.png"
+  },
+  {
+    "rank": 299,
+    "ticker": "ITW",
+    "name": "Illinois Tool Works",
+    "slug": "illinois-tool-works",
+    "file": "illinois-tool-works.png",
+    "logo": "/company-logos/illinois-tool-works.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/ITW.png"
+  },
+  {
+    "rank": 300,
+    "ticker": "HLT",
+    "name": "Hilton Worldwide",
+    "slug": "hilton-worldwide",
+    "file": "hilton-worldwide.png",
+    "logo": "/company-logos/hilton-worldwide.png",
+    "source": "https://companiesmarketcap.com/img/company-logos/64/HLT.png"
+  }
+]

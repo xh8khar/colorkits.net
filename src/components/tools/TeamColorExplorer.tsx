@@ -1,11 +1,10 @@
 'use client'
 
-import { useCallback, useMemo, useRef, useState } from 'react'
+import { useCallback, useRef, useState } from 'react'
 import Link from 'next/link'
 import ToolContent from './ToolContent'
-import { FOOTBALL_TEAMS, teamImageUrl } from '@/lib/teamData'
-import { CRICKET_TEAMS, cricketImageUrl } from '@/lib/cricketData'
 import ImageColorWorkbench from './ImageColorWorkbench'
+import { getTeamSportConfig, type TeamRecord, type TeamSport } from '@/lib/teamSports'
 import {
   AlphabetFilter,
   CheckIcon,
@@ -18,126 +17,31 @@ import {
 interface TeamColorExplorerProps {
   title: string
   description: string
-  sport?: 'football' | 'cricket'
+  sport?: TeamSport
 }
 
 const PAGE_SIZE = 60
 
-const FOOTBALL_FEATURED_NAMES = ['Arsenal', 'Real Madrid', 'Barcelona', 'Manchester United', 'Bayern München', 'Liverpool', 'Chelsea', 'Juventus']
-const CRICKET_FEATURED_NAMES = ['India', 'Australia', 'England', 'Pakistan', 'Mumbai Indians', 'Chennai Super Kings', 'Royal Challengers Bangalore', 'Australia Women']
-
-function pickFeatured<T extends { name: string }>(teams: T[], names: string[]): T[] {
-  return names
-    .map(name => teams.find(team => team.name === name))
-    .filter((team): team is T => Boolean(team))
-}
-
-const FOOTBALL_FEATURED = pickFeatured(FOOTBALL_TEAMS, FOOTBALL_FEATURED_NAMES)
-const CRICKET_FEATURED = pickFeatured(CRICKET_TEAMS, CRICKET_FEATURED_NAMES)
-const FOOTBALL_TEAM_NAMES = FOOTBALL_TEAMS.map(team => team.name)
-const CRICKET_TEAM_NAMES = CRICKET_TEAMS.map(team => team.name)
-const FOOTBALL_TOTAL_COLORS = FOOTBALL_TEAMS.reduce((sum, team) => sum + team.colors.length, 0)
-const CRICKET_TOTAL_COLORS = CRICKET_TEAMS.reduce((sum, team) => sum + team.colors.length, 0)
-
-const HOW_TO_USE = [
-  'Search for your football club by name, filter by first letter, or click any team crest to load it in the picker.',
-  'Click or drag anywhere on the crest image to sample an exact pixel color — HEX, RGB and HSL update instantly.',
-  'Copy any value from the sampled color panel, copy the CSS variable, or click any palette card to copy its HEX code.',
-  'Open the team’s dedicated color codes page for RGB, HSL, HSV, CMYK values, CSS variables and ready-to-copy snippets.',
-]
-
-const CRICKET_HOW_TO_USE = [
-  'Search for your cricket team by name, filter by first letter, or click any team logo to load it in the picker.',
-  'Click or drag anywhere on the logo image to sample an exact pixel color — HEX, RGB and HSL update instantly.',
-  'Copy any value from the sampled color panel, copy the CSS variable, or click any palette card to copy its HEX code.',
-  'Open the team’s dedicated color codes page for RGB, HSL, HSV, CMYK values, CSS variables and ready-to-copy snippets.',
-]
-
-const FAQ = [
-  {
-    q: 'How many football teams are in this color database?',
-    a: `This page includes crests and extracted color palettes for ${FOOTBALL_TEAMS.length.toLocaleString('en-US')} football clubs, national teams and youth sides, with a dedicated color codes page for each one.`,
-  },
-  {
-    q: 'How are the football team colors extracted?',
-    a: 'Each palette is sampled directly from the team crest image. The most dominant opaque colors are grouped and listed with their HEX and RGB values, so the colors match the artwork.',
-  },
-  {
-    q: 'Can I pick a color from a team logo that is not listed in the palette?',
-    a: 'Yes. Click or drag on the crest image in the picker above. Any pixel color can be sampled and copied as HEX, RGB or HSL, including badge details and outlines.',
-  },
-  {
-    q: 'Are these official club brand colors?',
-    a: 'The colors are extracted from the crest images shown on this page. Clubs sometimes use slightly different official brand guidelines, so use these as a practical reference for fan projects, design and CSS.',
-  },
-]
-
-const CRICKET_FAQ = [
-  {
-    q: 'How many cricket teams are in this color database?',
-    a: `This page includes logos and extracted color palettes for ${CRICKET_TEAMS.length.toLocaleString('en-US')} international and domestic cricket teams, with a dedicated color codes page for each one.`,
-  },
-  {
-    q: 'How are the cricket team colors extracted?',
-    a: 'Each palette is sampled directly from the team logo image. The most dominant opaque colors are grouped and listed with their HEX and RGB values, so the colors match the artwork.',
-  },
-  {
-    q: 'Can I pick a color from a team logo that is not listed in the palette?',
-    a: 'Yes. Click or drag on the team logo in the picker above. Any pixel color can be sampled and copied as HEX, RGB or HSL, including badge details and outlines.',
-  },
-  {
-    q: 'Are these official cricket team brand colors?',
-    a: 'The colors are extracted from the team logos shown on this page. Teams and boards sometimes use slightly different official brand guidelines, so use these as a practical reference for fan projects, design and CSS.',
-  },
-]
-
-const RELATED = [
-  { name: 'Country Flag Colors', href: '/country-flag-colors/', description: 'Pick colors from flags of 200+ countries and territories' },
-  { name: 'FIFA Team Colors', href: '/fifa-team-colors/', description: 'National football team colors from around the world' },
-  { name: 'Premier League Colors', href: '/premier-league-colors/', description: 'English Premier League club color schemes' },
-  { name: 'NBA Team Colors', href: '/nba-team-colors/', description: 'Official NBA team color palettes' },
-  { name: 'Image Color Picker', href: '/image-color-picker/', description: 'Upload any image and pick colors from its pixels' },
-  { name: 'Color Picker', href: '/color-picker/', description: 'Pick and fine-tune colors with a visual picker' },
-]
-
-const CRICKET_RELATED = [
-  { name: 'All Football Team Colors', href: '/football-team-colors/', description: 'Browse colors and crests for 4,200+ football clubs and national teams' },
-  { name: 'Country Flag Colors', href: '/country-flag-colors/', description: 'Pick colors from flags of 200+ countries and territories' },
-  { name: 'FIFA Team Colors', href: '/fifa-team-colors/', description: 'National football team colors from around the world' },
-  { name: 'Image Color Picker', href: '/image-color-picker/', description: 'Upload any image and pick colors from its pixels' },
-  { name: 'Color Picker', href: '/color-picker/', description: 'Pick and fine-tune colors with a visual picker' },
-]
-
 export default function TeamColorExplorer({ title, description, sport = 'football' }: TeamColorExplorerProps) {
-  const isCricket = sport === 'cricket'
-  const teams = isCricket ? CRICKET_TEAMS : FOOTBALL_TEAMS
-  const featured = isCricket ? CRICKET_FEATURED : FOOTBALL_FEATURED
-  const teamNames = isCricket ? CRICKET_TEAM_NAMES : FOOTBALL_TEAM_NAMES
-  const totalColors = isCricket ? CRICKET_TOTAL_COLORS : FOOTBALL_TOTAL_COLORS
-  const sportLabel = isCricket ? 'cricket' : 'football'
-  const media = isCricket ? 'logo' : 'crest'
-  const MediaLabel = isCricket ? 'Logo' : 'Crest'
-  const imageUrl = (id: string) => (isCricket ? cricketImageUrl(id) : teamImageUrl(id))
-  const [selectedId, setSelectedId] = useState(isCricket ? 'india' : '8633')
+  const config = getTeamSportConfig(sport)
+  const { teams, media, MediaLabel, itemPlural, searchLabel, browseLabel } = config
+  const teamNames = teams.map(team => team.name)
+  const itemPluralTitle = itemPlural.charAt(0).toUpperCase() + itemPlural.slice(1)
+  const totalColors = teams.reduce((sum, team) => sum + team.colors.length, 0)
+  const [selectedId, setSelectedId] = useState(config.featured[0]?.id ?? teams[0]?.id ?? '')
   const [search, setSearch] = useState('')
   const [letter, setLetter] = useState('ALL')
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE)
   const pickerRef = useRef<HTMLDivElement>(null)
   const { copy, copiedKey } = useCopyValue()
 
-  const selected = useMemo(
-    () => teams.find(team => team.id === selectedId) ?? teams[0],
-    [selectedId, teams]
-  )
-
-  const filtered = useMemo(() => {
-    const q = search.trim().toLowerCase()
-    return teams.filter(team => {
-      if (letter !== 'ALL' && letterOf(team.name) !== letter) return false
-      if (!q) return true
-      return team.name.toLowerCase().includes(q) || team.id === q
-    })
-  }, [search, letter, teams])
+  const selected = teams.find(team => team.id === selectedId) ?? teams[0]
+  const normalizedSearch = search.trim().toLowerCase()
+  const filtered = teams.filter(team => {
+    if (letter !== 'ALL' && letterOf(team.name) !== letter) return false
+    if (!normalizedSearch) return true
+    return team.name.toLowerCase().includes(normalizedSearch) || team.id === normalizedSearch
+  })
 
   const visible = filtered.slice(0, visibleCount)
   const hasFilters = search.trim() !== '' || letter !== 'ALL'
@@ -153,26 +57,28 @@ export default function TeamColorExplorer({ title, description, sport = 'footbal
     setVisibleCount(PAGE_SIZE)
   }, [])
 
+  const imageUrl = (team: TeamRecord) => config.imageUrl(team)
+
   return (
     <ToolContent
       title={title}
       description={description}
-      howToUse={isCricket ? CRICKET_HOW_TO_USE : HOW_TO_USE}
-      faq={isCricket ? CRICKET_FAQ : FAQ}
-      relatedTools={isCricket ? CRICKET_RELATED : RELATED}
+      howToUse={config.howToUse}
+      faq={config.faq}
+      relatedTools={config.relatedTools}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 animate-fade-in">
         <ReferenceHubHero
-          eyebrow={`Reference · ${isCricket ? 'Cricket Teams' : 'Football Teams'}`}
+          eyebrow={`Reference · ${config.eyebrow}`}
           title={title}
           description={description}
           accent="rose"
           stats={[
-            { value: teams.length.toLocaleString('en-US'), label: 'Teams indexed' },
+            { value: teams.length.toLocaleString('en-US'), label: `${itemPluralTitle} indexed` },
             { value: totalColors.toLocaleString('en-US'), label: 'Colors extracted' },
             { value: '100%', label: 'Free & in-browser' },
           ]}
-          images={featured.slice(0, 6).map(team => ({ src: imageUrl(team.id), alt: `${team.name} ${media}` }))}
+          images={config.featured.slice(0, 6).map(team => ({ src: imageUrl(team), alt: `${team.name} ${media}` }))}
           media="crest"
         />
 
@@ -182,11 +88,11 @@ export default function TeamColorExplorer({ title, description, sport = 'footbal
               className="flex-1"
               value={search}
               onChange={value => { setSearch(value); setVisibleCount(PAGE_SIZE) }}
-              placeholder={`Search ${teams.length.toLocaleString('en-US')} ${sportLabel} teams by name…`}
-              ariaLabel={`Search ${sportLabel} teams`}
+              placeholder={`Search ${teams.length.toLocaleString('en-US')} ${searchLabel} by name…`}
+              ariaLabel={`Search ${searchLabel}`}
             />
             <span className="text-xs font-medium text-slate-500 dark:text-slate-400 whitespace-nowrap px-1">
-              Showing <span className="font-semibold text-slate-700 dark:text-slate-200">{filtered.length.toLocaleString('en-US')}</span> of {teams.length.toLocaleString('en-US')} teams
+              Showing <span className="font-semibold text-slate-700 dark:text-slate-200">{filtered.length.toLocaleString('en-US')}</span> of {teams.length.toLocaleString('en-US')} {itemPlural}
             </span>
           </div>
           <div className="mt-3 pt-3 border-t border-slate-100 dark:border-slate-800">
@@ -201,16 +107,16 @@ export default function TeamColorExplorer({ title, description, sport = 'footbal
         <div ref={pickerRef} className="scroll-mt-24 mb-10">
           <ImageColorWorkbench
             key={selected.id}
-            imageUrl={imageUrl(selected.id)}
+            imageUrl={imageUrl(selected)}
             imageAlt={`${selected.name} ${media}`}
             title={`Pick Colors from the ${selected.name} ${MediaLabel}`}
-            description={`Click or drag anywhere on the team ${media} to sample the exact pixel color. Every sample updates HEX, RGB and HSL instantly.`}
+            description={`Click or drag anywhere on the ${config.mediaLabel.toLowerCase()} to sample the exact pixel color. Every sample updates HEX, RGB and HSL instantly.`}
             colors={selected.colors}
             media="crest"
             cssPrefix={`team-${selected.id}`}
             action={
               <Link
-                href={`/${selected.slug}/`}
+                href={config.teamPath(selected)}
                 prefetch={false}
                 className="inline-flex items-center gap-1.5 rounded-xl bg-slate-900 dark:bg-white px-3.5 py-2 text-xs font-semibold text-white dark:text-slate-900 hover:bg-rose-500 dark:hover:bg-rose-500 dark:hover:text-white transition-colors whitespace-nowrap"
               >
@@ -223,7 +129,7 @@ export default function TeamColorExplorer({ title, description, sport = 'footbal
 
         <div className="flex flex-wrap items-end justify-between gap-3 mb-4">
           <div>
-            <h2 className="text-xl sm:text-2xl font-bold tracking-tight text-slate-900 dark:text-white">Browse all {sportLabel} team colors</h2>
+            <h2 className="text-xl sm:text-2xl font-bold tracking-tight text-slate-900 dark:text-white">Browse all {browseLabel}</h2>
             <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">Select any {media} to load it in the picker above, or open its dedicated color codes page.</p>
           </div>
           {hasFilters && (
@@ -238,15 +144,15 @@ export default function TeamColorExplorer({ title, description, sport = 'footbal
 
         {filtered.length === 0 ? (
           <div className="rounded-2xl border border-dashed border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 py-16 px-6 text-center">
-            <p className="text-sm font-semibold text-slate-700 dark:text-slate-200">No teams match your filters</p>
+            <p className="text-sm font-semibold text-slate-700 dark:text-slate-200">No {itemPlural} match your filters</p>
             <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
-              {search.trim() ? `Nothing found for “${search.trim()}”. ` : ''}Try another club name or clear the letter filter.
+              {search.trim() ? `Nothing found for “${search.trim()}”. ` : ''}Try another {config.itemSingular} name or clear the letter filter.
             </p>
             <button
               onClick={clearFilters}
               className="mt-4 rounded-xl bg-rose-500 hover:bg-rose-600 px-4 py-2 text-sm font-semibold text-white transition-colors cursor-pointer"
             >
-              Show all teams
+              Show all {itemPlural}
             </button>
           </div>
         ) : (
@@ -271,7 +177,7 @@ export default function TeamColorExplorer({ title, description, sport = 'footbal
                       >
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img
-                          src={imageUrl(team.id)}
+                          src={imageUrl(team)}
                           alt={`${team.name} ${media}`}
                           loading="lazy"
                           decoding="async"
@@ -315,7 +221,7 @@ export default function TeamColorExplorer({ title, description, sport = 'footbal
                       </div>
                     </div>
                     <Link
-                      href={`/${team.slug}/`}
+                      href={config.teamPath(team)}
                       prefetch={false}
                       className="mt-auto flex items-center justify-between border-t border-slate-100 dark:border-slate-800 px-3 py-2 text-[11px] font-semibold text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-500/10 transition-colors"
                     >
@@ -332,7 +238,7 @@ export default function TeamColorExplorer({ title, description, sport = 'footbal
                   onClick={() => setVisibleCount(count => count + PAGE_SIZE)}
                   className="inline-flex items-center gap-2 rounded-xl bg-slate-900 dark:bg-white px-5 py-2.5 text-sm font-semibold text-white dark:text-slate-900 hover:bg-rose-500 dark:hover:bg-rose-500 dark:hover:text-white transition-colors cursor-pointer"
                 >
-                  Load more teams
+                  Load more {itemPlural}
                   <span className="rounded-full bg-white/15 dark:bg-slate-900/10 px-2 py-0.5 text-[11px] font-bold tabular-nums">
                     {(filtered.length - visibleCount).toLocaleString('en-US')} left
                   </span>

@@ -1,4 +1,4 @@
-import type { FootballTeam } from './teamData'
+import type { TeamColor } from './teamData'
 import { hexToRgbValues, rgbToHslValues, rgbToCmykValues, rgbToHsvValues } from './converters'
 
 export interface TeamColorCodes {
@@ -11,9 +11,16 @@ export interface TeamColorCodes {
   rgbTuple: [number, number, number]
 }
 
+interface TeamWithColors {
+  id: string
+  name: string
+  slug: string
+  colors: TeamColor[]
+}
+
 const fmt = (n: number) => (Number.isInteger(n) ? String(n) : n.toFixed(1))
 
-export function buildTeamColorCodes(team: FootballTeam): TeamColorCodes[] {
+export function buildTeamColorCodes(team: TeamWithColors): TeamColorCodes[] {
   return team.colors.map(color => {
     const [r, g, b] = hexToRgbValues(color.hex)
     const [h, s, l] = rgbToHslValues(r, g, b)
@@ -31,12 +38,12 @@ export function buildTeamColorCodes(team: FootballTeam): TeamColorCodes[] {
   })
 }
 
-export function teamCssPrefix(team: FootballTeam): string {
-  return `--team-${team.slug.replace(/-color-codes$/, '')}`
+export function teamCssPrefix(team: TeamWithColors, namespace = 'team'): string {
+  return `--${namespace}-${team.slug.replace(/-color-codes$/, '')}`
 }
 
-export function buildTeamCssVariables(team: FootballTeam): string {
-  const prefix = teamCssPrefix(team)
+export function buildTeamCssVariables(team: TeamWithColors, namespace = 'team'): string {
+  const prefix = teamCssPrefix(team, namespace)
   const used = new Map<string, number>()
   const lines = team.colors.map(color => {
     const base = `${prefix}-${color.name
@@ -51,7 +58,7 @@ export function buildTeamCssVariables(team: FootballTeam): string {
   return `:root {\n${lines.join('\n')}\n}`
 }
 
-export function buildTeamFaq(team: FootballTeam, codes: TeamColorCodes[], media = 'crest') {
+export function buildTeamFaq(team: TeamWithColors, codes: TeamColorCodes[], media = 'crest') {
   const name = team.name
   const colorList = team.colors.map(c => `${c.name} (${c.hex})`).join(', ')
   const hexList = team.colors.map(c => c.hex).join(', ')

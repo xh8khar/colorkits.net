@@ -1,22 +1,32 @@
 import type { Metadata } from 'next'
-import ToolPageClient from './ToolPageClient'
+import TeamColorExplorer from '@/components/tools/TeamColorExplorer'
+import { NBA_TEAMS } from '@/lib/leagueTeamData'
+import { SITE_URL } from '@/lib/site'
+
+const total = NBA_TEAMS.length.toLocaleString('en-US')
 
 export const metadata: Metadata = {
-  title: 'NBA Team Colors Reference - Free Online Color Tool',
-  description: 'Browse and explore nba team colors reference for your design projects. Free online reference tool for designers and developers. Find and copy exact brand color values with HEX, RGB, and HSL codes.',
+  title: 'NBA Team Colors — Pick Colors from Team Logos & Jerseys',
+  description: `Explore colors for all ${total} NBA teams. Click any team logo to pick exact pixel colors, copy HEX, RGB, HSL and CMYK values, and browse NBA team palettes.`,
   alternates: { canonical: '/nba-team-colors/' },
-  keywords: ['nba team colors', 'nba team colors tool', 'nba team colors online', 'nba team colors color tool'],
+  keywords: ['NBA team colors', 'NBA team color codes', 'NBA logo colors', 'basketball team colors', 'NBA palette', 'Los Angeles Lakers colors', 'Boston Celtics colors'],
   openGraph: {
-    url: 'https://www.colorkits.net/nba-team-colors/',
-    title: 'NBA Team Colors Reference - Free Online Color Tool | ColorKits',
-    description: 'Browse and explore nba team colors reference for your design projects.',
+    title: 'NBA Team Colors — Pick Colors from Team Logos | ColorKits',
+    description: `Browse colors for all ${total} NBA teams and pick exact colors from team logos.`,
+    url: `${SITE_URL}/nba-team-colors/`,
   },
   twitter: {
-    title: 'NBA Team Colors Reference - Free Online Color Tool | ColorKits',
-    description: 'Browse and explore nba team colors reference for your design projects.',
+    title: 'NBA Team Colors — Pick Colors from Team Logos | ColorKits',
+    description: `Browse colors for all ${total} NBA teams and pick exact colors from team logos.`,
   },
 }
 
 export default function Page() {
-  return <ToolPageClient />
+  return (
+    <TeamColorExplorer
+      sport="nba"
+      title="NBA Team Colors"
+      description={`Explore colors for all ${total} NBA teams. Click any team logo to pick exact pixel colors, copy HEX, RGB and HSL values, and open a dedicated color codes page for every team.`}
+    />
+  )
 }

@@ -1,31 +1,25 @@
 import Link from 'next/link'
-import type { FootballTeam } from '@/lib/teamData'
-import { teamImageUrl } from '@/lib/teamData'
-import type { CricketTeam } from '@/lib/cricketData'
-import { cricketImageUrl } from '@/lib/cricketData'
-import { cricketColorPageName } from '@/lib/cricketSlugs'
+import { getTeamSportConfig, type TeamRecord, type TeamSport } from '@/lib/teamSports'
 import { buildTeamColorCodes, buildTeamCssVariables, buildTeamFaq, teamCssPrefix } from '@/lib/teamColors'
 import ImageColorWorkbench from './ImageColorWorkbench'
 import { CodeBlock, ColorCodeCard, DetailHero, FaqAccordion } from './ReferenceUi'
 
 interface TeamColorPageProps {
-  team: FootballTeam | CricketTeam
-  related: (FootballTeam | CricketTeam)[]
-  sport?: 'football' | 'cricket'
+  team: TeamRecord
+  related: TeamRecord[]
+  sport?: TeamSport
 }
 
 export default function TeamColorPage({ team, related, sport = 'football' }: TeamColorPageProps) {
-  const isCricket = sport === 'cricket'
-  const media = isCricket ? 'logo' : 'crest'
-  const mediaLabel = isCricket ? 'Cricket Team' : 'Football Club'
-  const pageName = isCricket ? cricketColorPageName(team.name) : `${team.name} Color Codes`
-  const hubHref = isCricket ? '/cricket-team-colors/' : '/football-team-colors/'
-  const hubLabel = isCricket ? 'Cricket Team Colors' : 'Football Team Colors'
-  const relatedHubLabel = isCricket ? 'View all cricket teams' : 'View all football teams'
-  const imageUrl = isCricket ? cricketImageUrl(team.id) : teamImageUrl(team.id)
-  const relatedImageUrl = (id: string) => (isCricket ? cricketImageUrl(id) : teamImageUrl(id))
+  const config = getTeamSportConfig(sport)
+  const { media, mediaLabel, hubPath: hubHref, hubLabel } = config
+  const cssNamespace = sport === 'company' ? 'company' : 'team'
+  const pageName = config.pageName(team.name)
+  const relatedHubLabel = config.viewAllLabel
+  const imageUrl = config.imageUrl(team)
+  const relatedImageUrl = (relatedTeam: TeamRecord) => config.imageUrl(relatedTeam)
   const codes = buildTeamColorCodes(team)
-  const cssVars = buildTeamCssVariables(team)
+  const cssVars = buildTeamCssVariables(team, cssNamespace)
   const faq = buildTeamFaq(team, codes, media)
   const hexList = team.colors.map(color => color.hex).join(', ')
   const colorCount = team.colors.length
@@ -68,18 +62,18 @@ export default function TeamColorPage({ team, related, sport = 'football' }: Tea
           key={team.id}
           imageUrl={imageUrl}
           imageAlt={`${team.name} ${media}`}
-          title={`Sample Any Color from the ${team.name} ${isCricket ? 'Logo' : 'Crest'}`}
-          description={`Click or drag anywhere on the team ${media} to sample the exact pixel color — including badge details, outlines and gradients.`}
+          title={`Sample Any Color from the ${team.name} ${config.MediaLabel}`}
+          description={`Click or drag anywhere on the ${config.mediaLabel.toLowerCase()} to sample the exact pixel color — including badge details, outlines and gradients.`}
           colors={team.colors}
           media="crest"
-          cssPrefix={teamCssPrefix(team).replace(/^--/, '')}
+          cssPrefix={teamCssPrefix(team, cssNamespace).replace(/^--/, '')}
           action={
             <Link
               href={hubHref}
               prefetch={false}
               className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-3.5 py-2 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-rose-300 dark:hover:border-rose-700 hover:text-rose-600 dark:hover:text-rose-400 transition-colors whitespace-nowrap"
             >
-              ← {isCricket ? 'All cricket teams' : 'All football teams'}
+              ← {config.viewAllLabel}
             </Link>
           }
           hint={`Sampled directly from the ${team.name} ${media}. Need a shade that is not in the palette? Pick any pixel above and copy its HEX, RGB or HSL value.`}
@@ -131,21 +125,20 @@ export default function TeamColorPage({ team, related, sport = 'football' }: Tea
                   <strong className="font-semibold text-slate-700 dark:text-slate-200">{color.name}</strong> ({color.hex})
                 </span>
               ))}
-              . The palette above is extracted directly from the {team.name} {isCricket ? 'logo' : 'crest'} artwork, so the HEX, RGB, HSL,
+              . The palette above is extracted directly from the {team.name} {media} artwork, so the HEX, RGB, HSL,
               HSV and CMYK values match the source image shown on this page.
             </p>
             <p>
-              Use these {team.name} color codes for fan projects, web design, UI themes, matchday graphics,
-              presentations or print work. For CSS, copy the custom properties block above and reference each
+              Use these {team.name} color codes for {sport === 'company' ? 'branding, web design, UI themes, presentations or print work' : 'fan projects, web design, UI themes, matchday graphics, presentations or print work'}. For CSS, copy the custom properties block above and reference each
               color with{' '}
-              <code className="px-1 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-[0.85em] font-mono text-rose-600 dark:text-rose-400">var({teamCssPrefix(team)}-…)</code>.
+              <code className="px-1 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-[0.85em] font-mono text-rose-600 dark:text-rose-400">var({teamCssPrefix(team, cssNamespace)}-…)</code>.
               Need a shade that is not in the palette? Sample any pixel from the {media} above, then copy the
               picked HEX, RGB or HSL value.
             </p>
             <p>
-              Looking for another {isCricket ? 'team' : 'club'}?{' '}
+              Looking for another {config.itemSingular}?{' '}
               <Link href={hubHref} className="text-rose-500 hover:underline font-medium">
-                Browse all {isCricket ? 'cricket' : 'football'} team colors
+                Browse all {config.browseLabel}
               </Link>{' '}
               on one page with the interactive {media} color picker.
             </p>
@@ -164,7 +157,7 @@ export default function TeamColorPage({ team, related, sport = 'football' }: Tea
           <div className="flex flex-wrap items-end justify-between gap-3 mb-4">
             <div>
               <span className="text-[11px] font-semibold uppercase tracking-wider text-rose-500">Keep exploring</span>
-              <h2 className="mt-1 text-xl sm:text-2xl font-bold tracking-tight text-slate-900 dark:text-white">Related {isCricket ? 'Cricket' : 'Football'} Team Colors</h2>
+              <h2 className="mt-1 text-xl sm:text-2xl font-bold tracking-tight text-slate-900 dark:text-white">{config.relatedHeading}</h2>
             </div>
             <Link
               href={hubHref}
@@ -177,14 +170,14 @@ export default function TeamColorPage({ team, related, sport = 'football' }: Tea
             {related.map(item => (
               <Link
                 key={item.id}
-                href={`/${item.slug}/`}
+                href={config.teamPath(item)}
                 prefetch={false}
                 className="group rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 overflow-hidden hover:border-rose-300 dark:hover:border-rose-700 hover:shadow-lg hover:-translate-y-0.5 transition-all"
               >
                 <div className="aspect-square bg-gradient-to-br from-slate-50 to-slate-100 dark:from-slate-800 dark:to-slate-800/60 p-4 flex items-center justify-center overflow-hidden">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
-                    src={relatedImageUrl(item.id)}
+                    src={relatedImageUrl(item)}
                     alt={`${item.name} ${media}`}
                     loading="lazy"
                     decoding="async"

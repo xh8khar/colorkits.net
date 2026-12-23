@@ -12,7 +12,9 @@ const outDir = path.join(__dirname, '..', 'out')
 const teamDataPaths = [
   path.join(__dirname, '..', 'src', 'lib', 'teamData.ts'),
   path.join(__dirname, '..', 'src', 'lib', 'cricketData.ts'),
+  path.join(__dirname, '..', 'src', 'lib', 'leagueTeamData.ts'),
 ]
+const companyDataPath = path.join(__dirname, '..', 'src', 'lib', 'companyData.ts')
 
 if (!fs.existsSync(outDir)) {
   console.error('out/ not found — run next build first')
@@ -26,11 +28,11 @@ const teamSlugs = new Set(
     [...fs.readFileSync(file, 'utf8').matchAll(/slug: '([^']+)'/g)].map(m => m[1])
   )
 )
+const companySlugs = [...fs.readFileSync(companyDataPath, 'utf8').matchAll(/slug: '([^']+)'/g)].map(m => m[1])
 
 let removed = 0
-for (const slug of teamSlugs) {
-  const dir = path.join(outDir, slug)
-  if (!fs.existsSync(dir)) continue
+function pruneRouteDir(dir) {
+  if (!fs.existsSync(dir)) return
   for (const entry of fs.readdirSync(dir)) {
     if (entry.startsWith('__next.') && entry.endsWith('.txt')) {
       fs.unlinkSync(path.join(dir, entry))
@@ -38,6 +40,8 @@ for (const slug of teamSlugs) {
     }
   }
 }
+for (const slug of teamSlugs) pruneRouteDir(path.join(outDir, slug))
+for (const slug of companySlugs) pruneRouteDir(path.join(outDir, 'company-logos', slug))
 
 let total = 0
 function count(dir) {

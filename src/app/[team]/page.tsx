@@ -1,20 +1,21 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import TeamColorPage from '@/components/tools/TeamColorPage'
-import { FOOTBALL_TEAMS } from '@/lib/teamData'
-import { getFootballTeamBySlug, getRelatedTeams } from '@/lib/teamSlugs'
-import { CRICKET_TEAMS } from '@/lib/cricketData'
-import { getCricketTeamBySlug, getRelatedCricketTeams, cricketColorPageName } from '@/lib/cricketSlugs'
+import { TEAM_SPORT_LIST, getRelatedTeams, type TeamRecord, type TeamSportConfig } from '@/lib/teamSports'
 import { buildTeamColorCodes, buildTeamFaq } from '@/lib/teamColors'
 import { SITE_URL } from '@/lib/site'
 
 export const dynamicParams = false
 
+const TEAM_ROUTES = new Map<string, { config: TeamSportConfig; team: TeamRecord }>()
+for (const config of TEAM_SPORT_LIST) {
+  for (const team of config.teams) {
+    TEAM_ROUTES.set(team.slug, { config, team })
+  }
+}
+
 export function generateStaticParams() {
-  return [
-    ...FOOTBALL_TEAMS.map(t => ({ team: t.slug })),
-    ...CRICKET_TEAMS.map(t => ({ team: t.slug })),
-  ]
+  return [...TEAM_ROUTES.keys()].map(team => ({ team }))
 }
 
 interface TeamRouteProps {
@@ -23,16 +24,13 @@ interface TeamRouteProps {
 
 export async function generateMetadata({ params }: TeamRouteProps): Promise<Metadata> {
   const { team: slug } = await params
-  const footballTeam = getFootballTeamBySlug(slug)
-  const cricketTeam = footballTeam ? undefined : getCricketTeamBySlug(slug)
-  const team = footballTeam ?? cricketTeam
-  if (!team) return {}
-  const isCricket = Boolean(cricketTeam)
-  const media = isCricket ? 'logo' : 'crest'
+  const route = TEAM_ROUTES.get(slug)
+  if (!route) return {}
+  const { config, team } = route
   const hexList = team.colors.map(c => c.hex).join(', ')
-  const pageName = isCricket ? cricketColorPageName(team.name) : `${team.name} Color Codes`
+  const pageName = config.pageName(team.name)
   const title = `${pageName} — HEX, RGB, HSL, CMYK`
-  const description = `${pageName}: ${hexList}. HEX, RGB, HSL, CMYK and HSV values from the ${team.name} ${media}, logo color picker, and CSS variables.`
+  const description = `${pageName}: ${hexList}. HEX, RGB, HSL, CMYK and HSV values from the ${team.name} ${config.media}, logo color picker, and CSS variables.`
   const metaTitle = `${pageName} — HEX, RGB, HSL | ColorKits`
   const url = `${SITE_URL}/${team.slug}/`
   const lower = team.name.toLowerCase()
@@ -40,7 +38,7 @@ export async function generateMetadata({ params }: TeamRouteProps): Promise<Meta
     title,
     description,
     alternates: { canonical: `/${team.slug}/` },
-    keywords: [`${lower} colors`, `${lower} color codes`, `${lower} cricket color codes`, `${lower} hex`, `${lower} rgb`, isCricket ? 'cricket team colors' : 'football team colors', 'team color codes'],
+    keywords: [`${lower} colors`, `${lower} color codes`, `${lower} ${config.sportLabel} color codes`, `${lower} hex`, `${lower} rgb`, `${config.sportLabel.toLowerCase()} team colors`, 'team color codes'],
     openGraph: {
       title: metaTitle,
       description,
@@ -57,22 +55,16 @@ export async function generateMetadata({ params }: TeamRouteProps): Promise<Meta
 
 export default async function Page({ params }: TeamRouteProps) {
   const { team: slug } = await params
-  const footballTeam = getFootballTeamBySlug(slug)
-  const cricketTeam = footballTeam ? undefined : getCricketTeamBySlug(slug)
-  const team = footballTeam ?? cricketTeam
-  if (!team) notFound()
-
-  const isCricket = Boolean(cricketTeam)
-  const media = isCricket ? 'logo' : 'crest'
-  const hubPath = isCricket ? '/cricket-team-colors/' : '/football-team-colors/'
-  const hubLabel = isCricket ? 'Cricket Team Colors' : 'Football Team Colors'
-  const related = isCricket ? getRelatedCricketTeams(team.slug) : getRelatedTeams(team.slug)
+  const route = TEAM_ROUTES.get(slug)
+  if (!route) notFound()
+  const { config, team } = route
+  const related = getRelatedTeams(config, team.slug)
   const codes = buildTeamColorCodes(team)
-  const faq = buildTeamFaq(team, codes, media)
-  const pageName = isCricket ? cricketColorPageName(team.name) : `${team.name} Color Codes`
+  const faq = buildTeamFaq(team, codes, config.media)
+  const pageName = config.pageName(team.name)
   const url = `${SITE_URL}/${team.slug}/`
   const title = `${pageName} — HEX, RGB, HSL, CMYK`
-  const description = `${pageName}: ${team.colors.map(c => c.hex).join(', ')}. HEX, RGB, HSL, CMYK and HSV values from the ${team.name} ${media}, logo color picker, and CSS variables.`
+  const description = `${pageName}: ${team.colors.map(c => c.hex).join(', ')}. HEX, RGB, HSL, CMYK and HSV values from the ${team.name} ${config.media}, logo color picker, and CSS variables.`
 
   const jsonLd = [
     {
@@ -89,7 +81,7 @@ export default async function Page({ params }: TeamRouteProps) {
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
-        { '@type': 'ListItem', position: 2, name: hubLabel, item: `${SITE_URL}${hubPath}` },
+        { '@type': 'ListItem', position: 2, name: config.hubLabel, item: `${SITE_URL}${config.hubPath}` },
         { '@type': 'ListItem', position: 3, name: pageName, item: url },
       ],
     },
@@ -106,7 +98,7 @@ export default async function Page({ params }: TeamRouteProps) {
 
   return (
     <>
-      <TeamColorPage team={team} related={related} sport={isCricket ? 'cricket' : 'football'} />
+      <TeamColorPage team={team} related={related} sport={config.id} />
       {jsonLd.map((block, i) => (
         <script
           key={i}

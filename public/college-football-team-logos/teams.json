@@ -1,0 +1,1382 @@
+[
+  {
+    "league": "College Football",
+    "rank": 1,
+    "espn_id": "2636",
+    "abbreviation": "UTSA",
+    "name": "UTSA Roadrunners",
+    "slug": "utsa-roadrunners",
+    "file": "UTSA Roadrunners.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 2,
+    "espn_id": "249",
+    "abbreviation": "UNT",
+    "name": "North Texas Mean Green",
+    "slug": "north-texas-mean-green",
+    "file": "North Texas Mean Green.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/249.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 3,
+    "espn_id": "235",
+    "abbreviation": "MEM",
+    "name": "Memphis Tigers",
+    "slug": "memphis-tigers",
+    "file": "Memphis Tigers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 4,
+    "espn_id": "2226",
+    "abbreviation": "FAU",
+    "name": "Florida Atlantic Owls",
+    "slug": "florida-atlantic-owls",
+    "file": "Florida Atlantic Owls.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2226.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 5,
+    "espn_id": "151",
+    "abbreviation": "ECU",
+    "name": "East Carolina Pirates",
+    "slug": "east-carolina-pirates",
+    "file": "East Carolina Pirates.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 6,
+    "espn_id": "349",
+    "abbreviation": "ARMY",
+    "name": "Army Black Knights",
+    "slug": "army-black-knights",
+    "file": "Army Black Knights.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 7,
+    "espn_id": "202",
+    "abbreviation": "TLSA",
+    "name": "Tulsa Golden Hurricane",
+    "slug": "tulsa-golden-hurricane",
+    "file": "Tulsa Golden Hurricane.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/202.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 8,
+    "espn_id": "2655",
+    "abbreviation": "TULN",
+    "name": "Tulane Green Wave",
+    "slug": "tulane-green-wave",
+    "file": "Tulane Green Wave.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2655.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 9,
+    "espn_id": "5",
+    "abbreviation": "UAB",
+    "name": "UAB Blazers",
+    "slug": "uab-blazers",
+    "file": "UAB Blazers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/5.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 10,
+    "espn_id": "2426",
+    "abbreviation": "NAVY",
+    "name": "Navy Midshipmen",
+    "slug": "navy-midshipmen",
+    "file": "Navy Midshipmen.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2426.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 11,
+    "espn_id": "58",
+    "abbreviation": "USF",
+    "name": "South Florida Bulls",
+    "slug": "south-florida-bulls",
+    "file": "South Florida Bulls.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/58.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 12,
+    "espn_id": "218",
+    "abbreviation": "TEM",
+    "name": "Temple Owls",
+    "slug": "temple-owls",
+    "file": "Temple Owls.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/218.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 13,
+    "espn_id": "242",
+    "abbreviation": "RICE",
+    "name": "Rice Owls",
+    "slug": "rice-owls",
+    "file": "Rice Owls.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/242.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 14,
+    "espn_id": "2429",
+    "abbreviation": "CLT",
+    "name": "Charlotte 49ers",
+    "slug": "charlotte-49ers",
+    "file": "Charlotte 49ers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2429.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 15,
+    "espn_id": "2390",
+    "abbreviation": "MIA",
+    "name": "Miami Hurricanes",
+    "slug": "miami-hurricanes",
+    "file": "Miami Hurricanes.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 16,
+    "espn_id": "154",
+    "abbreviation": "WAKE",
+    "name": "Wake Forest Demon Deacons",
+    "slug": "wake-forest-demon-deacons",
+    "file": "Wake Forest Demon Deacons.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 17,
+    "espn_id": "97",
+    "abbreviation": "LOU",
+    "name": "Louisville Cardinals",
+    "slug": "louisville-cardinals",
+    "file": "Louisville Cardinals.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 18,
+    "espn_id": "228",
+    "abbreviation": "CLEM",
+    "name": "Clemson Tigers",
+    "slug": "clemson-tigers",
+    "file": "Clemson Tigers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/228.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 19,
+    "espn_id": "2567",
+    "abbreviation": "SMU",
+    "name": "SMU Mustangs",
+    "slug": "smu-mustangs",
+    "file": "SMU Mustangs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2567.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 20,
+    "espn_id": "24",
+    "abbreviation": "STAN",
+    "name": "Stanford Cardinal",
+    "slug": "stanford-cardinal",
+    "file": "Stanford Cardinal.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/24.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 21,
+    "espn_id": "258",
+    "abbreviation": "UVA",
+    "name": "Virginia Cavaliers",
+    "slug": "virginia-cavaliers",
+    "file": "Virginia Cavaliers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 22,
+    "espn_id": "150",
+    "abbreviation": "DUKE",
+    "name": "Duke Blue Devils",
+    "slug": "duke-blue-devils",
+    "file": "Duke Blue Devils.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 23,
+    "espn_id": "153",
+    "abbreviation": "UNC",
+    "name": "North Carolina Tar Heels",
+    "slug": "north-carolina-tar-heels",
+    "file": "North Carolina Tar Heels.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 24,
+    "espn_id": "52",
+    "abbreviation": "FSU",
+    "name": "Florida State Seminoles",
+    "slug": "florida-state-seminoles",
+    "file": "Florida State Seminoles.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/52.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 25,
+    "espn_id": "103",
+    "abbreviation": "BC",
+    "name": "Boston College Eagles",
+    "slug": "boston-college-eagles",
+    "file": "Boston College Eagles.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/103.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 26,
+    "espn_id": "221",
+    "abbreviation": "PITT",
+    "name": "Pittsburgh Panthers",
+    "slug": "pittsburgh-panthers",
+    "file": "Pittsburgh Panthers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 27,
+    "espn_id": "259",
+    "abbreviation": "VT",
+    "name": "Virginia Tech Hokies",
+    "slug": "virginia-tech-hokies",
+    "file": "Virginia Tech Hokies.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 28,
+    "espn_id": "183",
+    "abbreviation": "SYR",
+    "name": "Syracuse Orange",
+    "slug": "syracuse-orange",
+    "file": "Syracuse Orange.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 29,
+    "espn_id": "152",
+    "abbreviation": "NCSU",
+    "name": "NC State Wolfpack",
+    "slug": "nc-state-wolfpack",
+    "file": "NC State Wolfpack.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/152.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 30,
+    "espn_id": "25",
+    "abbreviation": "CAL",
+    "name": "California Golden Bears",
+    "slug": "california-golden-bears",
+    "file": "California Golden Bears.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/25.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 31,
+    "espn_id": "59",
+    "abbreviation": "GT",
+    "name": "Georgia Tech Yellow Jackets",
+    "slug": "georgia-tech-yellow-jackets",
+    "file": "Georgia Tech Yellow Jackets.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/59.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 32,
+    "espn_id": "254",
+    "abbreviation": "UTAH",
+    "name": "Utah Utes",
+    "slug": "utah-utes",
+    "file": "Utah Utes.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 33,
+    "espn_id": "2641",
+    "abbreviation": "TTU",
+    "name": "Texas Tech Red Raiders",
+    "slug": "texas-tech-red-raiders",
+    "file": "Texas Tech Red Raiders.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 34,
+    "espn_id": "252",
+    "abbreviation": "BYU",
+    "name": "BYU Cougars",
+    "slug": "byu-cougars",
+    "file": "BYU Cougars.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 35,
+    "espn_id": "12",
+    "abbreviation": "ARIZ",
+    "name": "Arizona Wildcats",
+    "slug": "arizona-wildcats",
+    "file": "Arizona Wildcats.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 36,
+    "espn_id": "248",
+    "abbreviation": "HOU",
+    "name": "Houston Cougars",
+    "slug": "houston-cougars",
+    "file": "Houston Cougars.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 37,
+    "espn_id": "197",
+    "abbreviation": "OKST",
+    "name": "Oklahoma State Cowboys",
+    "slug": "oklahoma-state-cowboys",
+    "file": "Oklahoma State Cowboys.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/197.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 38,
+    "espn_id": "239",
+    "abbreviation": "BAY",
+    "name": "Baylor Bears",
+    "slug": "baylor-bears",
+    "file": "Baylor Bears.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/239.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 39,
+    "espn_id": "2116",
+    "abbreviation": "UCF",
+    "name": "UCF Knights",
+    "slug": "ucf-knights",
+    "file": "UCF Knights.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2116.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 40,
+    "espn_id": "66",
+    "abbreviation": "ISU",
+    "name": "Iowa State Cyclones",
+    "slug": "iowa-state-cyclones",
+    "file": "Iowa State Cyclones.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/66.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 41,
+    "espn_id": "9",
+    "abbreviation": "ASU",
+    "name": "Arizona State Sun Devils",
+    "slug": "arizona-state-sun-devils",
+    "file": "Arizona State Sun Devils.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 42,
+    "espn_id": "2132",
+    "abbreviation": "CIN",
+    "name": "Cincinnati Bearcats",
+    "slug": "cincinnati-bearcats",
+    "file": "Cincinnati Bearcats.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2132.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 43,
+    "espn_id": "38",
+    "abbreviation": "COLO",
+    "name": "Colorado Buffaloes",
+    "slug": "colorado-buffaloes",
+    "file": "Colorado Buffaloes.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/38.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 44,
+    "espn_id": "2628",
+    "abbreviation": "TCU",
+    "name": "TCU Horned Frogs",
+    "slug": "tcu-horned-frogs",
+    "file": "TCU Horned Frogs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2628.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 45,
+    "espn_id": "2305",
+    "abbreviation": "KU",
+    "name": "Kansas Jayhawks",
+    "slug": "kansas-jayhawks",
+    "file": "Kansas Jayhawks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2305.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 46,
+    "espn_id": "277",
+    "abbreviation": "WVU",
+    "name": "West Virginia Mountaineers",
+    "slug": "west-virginia-mountaineers",
+    "file": "West Virginia Mountaineers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 47,
+    "espn_id": "2306",
+    "abbreviation": "KSU",
+    "name": "Kansas State Wildcats",
+    "slug": "kansas-state-wildcats",
+    "file": "Kansas State Wildcats.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2306.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 48,
+    "espn_id": "2294",
+    "abbreviation": "IOWA",
+    "name": "Iowa Hawkeyes",
+    "slug": "iowa-hawkeyes",
+    "file": "Iowa Hawkeyes.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 49,
+    "espn_id": "84",
+    "abbreviation": "IU",
+    "name": "Indiana Hoosiers",
+    "slug": "indiana-hoosiers",
+    "file": "Indiana Hoosiers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 50,
+    "espn_id": "26",
+    "abbreviation": "UCLA",
+    "name": "UCLA Bruins",
+    "slug": "ucla-bruins",
+    "file": "UCLA Bruins.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 51,
+    "espn_id": "30",
+    "abbreviation": "USC",
+    "name": "USC Trojans",
+    "slug": "usc-trojans",
+    "file": "USC Trojans.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 52,
+    "espn_id": "194",
+    "abbreviation": "OSU",
+    "name": "Ohio State Buckeyes",
+    "slug": "ohio-state-buckeyes",
+    "file": "Ohio State Buckeyes.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 53,
+    "espn_id": "2483",
+    "abbreviation": "ORE",
+    "name": "Oregon Ducks",
+    "slug": "oregon-ducks",
+    "file": "Oregon Ducks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 54,
+    "espn_id": "275",
+    "abbreviation": "WIS",
+    "name": "Wisconsin Badgers",
+    "slug": "wisconsin-badgers",
+    "file": "Wisconsin Badgers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/275.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 55,
+    "espn_id": "264",
+    "abbreviation": "WASH",
+    "name": "Washington Huskies",
+    "slug": "washington-huskies",
+    "file": "Washington Huskies.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 56,
+    "espn_id": "158",
+    "abbreviation": "NEB",
+    "name": "Nebraska Cornhuskers",
+    "slug": "nebraska-cornhuskers",
+    "file": "Nebraska Cornhuskers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 57,
+    "espn_id": "77",
+    "abbreviation": "NU",
+    "name": "Northwestern Wildcats",
+    "slug": "northwestern-wildcats",
+    "file": "Northwestern Wildcats.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/77.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 58,
+    "espn_id": "213",
+    "abbreviation": "PSU",
+    "name": "Penn State Nittany Lions",
+    "slug": "penn-state-nittany-lions",
+    "file": "Penn State Nittany Lions.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 59,
+    "espn_id": "356",
+    "abbreviation": "ILL",
+    "name": "Illinois Fighting Illini",
+    "slug": "illinois-fighting-illini",
+    "file": "Illinois Fighting Illini.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 60,
+    "espn_id": "135",
+    "abbreviation": "MINN",
+    "name": "Minnesota Golden Gophers",
+    "slug": "minnesota-golden-gophers",
+    "file": "Minnesota Golden Gophers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 61,
+    "espn_id": "130",
+    "abbreviation": "MICH",
+    "name": "Michigan Wolverines",
+    "slug": "michigan-wolverines",
+    "file": "Michigan Wolverines.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 62,
+    "espn_id": "120",
+    "abbreviation": "MD",
+    "name": "Maryland Terrapins",
+    "slug": "maryland-terrapins",
+    "file": "Maryland Terrapins.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/120.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 63,
+    "espn_id": "127",
+    "abbreviation": "MSU",
+    "name": "Michigan State Spartans",
+    "slug": "michigan-state-spartans",
+    "file": "Michigan State Spartans.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 64,
+    "espn_id": "2509",
+    "abbreviation": "PUR",
+    "name": "Purdue Boilermakers",
+    "slug": "purdue-boilermakers",
+    "file": "Purdue Boilermakers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2509.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 65,
+    "espn_id": "164",
+    "abbreviation": "RUTG",
+    "name": "Rutgers Scarlet Knights",
+    "slug": "rutgers-scarlet-knights",
+    "file": "Rutgers Scarlet Knights.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/164.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 66,
+    "espn_id": "2335",
+    "abbreviation": "LIB",
+    "name": "Liberty Flames",
+    "slug": "liberty-flames",
+    "file": "Liberty Flames.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2335.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 67,
+    "espn_id": "55",
+    "abbreviation": "JXST",
+    "name": "Jacksonville State Gamecocks",
+    "slug": "jacksonville-state-gamecocks",
+    "file": "Jacksonville State Gamecocks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/55.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 68,
+    "espn_id": "338",
+    "abbreviation": "KENN",
+    "name": "Kennesaw State Owls",
+    "slug": "kennesaw-state-owls",
+    "file": "Kennesaw State Owls.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/338.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 69,
+    "espn_id": "2393",
+    "abbreviation": "MTSU",
+    "name": "Middle Tennessee Blue Raiders",
+    "slug": "middle-tennessee-blue-raiders",
+    "file": "Middle Tennessee Blue Raiders.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2393.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 70,
+    "espn_id": "48",
+    "abbreviation": "DEL",
+    "name": "Delaware Blue Hens",
+    "slug": "delaware-blue-hens",
+    "file": "Delaware Blue Hens.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/48.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 71,
+    "espn_id": "2229",
+    "abbreviation": "FIU",
+    "name": "Florida International Panthers",
+    "slug": "florida-international-panthers",
+    "file": "Florida International Panthers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2229.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 72,
+    "espn_id": "98",
+    "abbreviation": "WKU",
+    "name": "Western Kentucky Hilltoppers",
+    "slug": "western-kentucky-hilltoppers",
+    "file": "Western Kentucky Hilltoppers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/98.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 73,
+    "espn_id": "2623",
+    "abbreviation": "MOST",
+    "name": "Missouri State Bears",
+    "slug": "missouri-state-bears",
+    "file": "Missouri State Bears.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2623.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 74,
+    "espn_id": "166",
+    "abbreviation": "NMSU",
+    "name": "New Mexico State Aggies",
+    "slug": "new-mexico-state-aggies",
+    "file": "New Mexico State Aggies.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/166.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 75,
+    "espn_id": "2534",
+    "abbreviation": "SHSU",
+    "name": "Sam Houston Bearkats",
+    "slug": "sam-houston-bearkats",
+    "file": "Sam Houston Bearkats.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2534.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 76,
+    "espn_id": "87",
+    "abbreviation": "ND",
+    "name": "Notre Dame Fighting Irish",
+    "slug": "notre-dame-fighting-irish",
+    "file": "Notre Dame Fighting Irish.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 77,
+    "espn_id": "41",
+    "abbreviation": "CONN",
+    "name": "UConn Huskies",
+    "slug": "uconn-huskies",
+    "file": "UConn Huskies.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 78,
+    "espn_id": "2649",
+    "abbreviation": "TOL",
+    "name": "Toledo Rockets",
+    "slug": "toledo-rockets",
+    "file": "Toledo Rockets.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2649.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 79,
+    "espn_id": "2084",
+    "abbreviation": "BUF",
+    "name": "Buffalo Bulls",
+    "slug": "buffalo-bulls",
+    "file": "Buffalo Bulls.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2084.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 80,
+    "espn_id": "193",
+    "abbreviation": "M-OH",
+    "name": "Miami (OH) RedHawks",
+    "slug": "miami-oh-redhawks",
+    "file": "Miami (OH) RedHawks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/193.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 81,
+    "espn_id": "195",
+    "abbreviation": "OHIO",
+    "name": "Ohio Bobcats",
+    "slug": "ohio-bobcats",
+    "file": "Ohio Bobcats.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/195.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 82,
+    "espn_id": "2711",
+    "abbreviation": "WMU",
+    "name": "Western Michigan Broncos",
+    "slug": "western-michigan-broncos",
+    "file": "Western Michigan Broncos.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2711.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 83,
+    "espn_id": "2117",
+    "abbreviation": "CMU",
+    "name": "Central Michigan Chippewas",
+    "slug": "central-michigan-chippewas",
+    "file": "Central Michigan Chippewas.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2117.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 84,
+    "espn_id": "2199",
+    "abbreviation": "EMU",
+    "name": "Eastern Michigan Eagles",
+    "slug": "eastern-michigan-eagles",
+    "file": "Eastern Michigan Eagles.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2199.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 85,
+    "espn_id": "113",
+    "abbreviation": "MASS",
+    "name": "Massachusetts Minutemen",
+    "slug": "massachusetts-minutemen",
+    "file": "Massachusetts Minutemen.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/113.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 86,
+    "espn_id": "189",
+    "abbreviation": "BGSU",
+    "name": "Bowling Green Falcons",
+    "slug": "bowling-green-falcons",
+    "file": "Bowling Green Falcons.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/189.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 87,
+    "espn_id": "2309",
+    "abbreviation": "KENT",
+    "name": "Kent State Golden Flashes",
+    "slug": "kent-state-golden-flashes",
+    "file": "Kent State Golden Flashes.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2309.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 88,
+    "espn_id": "2050",
+    "abbreviation": "BALL",
+    "name": "Ball State Cardinals",
+    "slug": "ball-state-cardinals",
+    "file": "Ball State Cardinals.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2050.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 89,
+    "espn_id": "2006",
+    "abbreviation": "AKR",
+    "name": "Akron Zips",
+    "slug": "akron-zips",
+    "file": "Akron Zips.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2006.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 90,
+    "espn_id": "16",
+    "abbreviation": "SAC",
+    "name": "Sacramento State Hornets",
+    "slug": "sacramento-state-hornets",
+    "file": "Sacramento State Hornets.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/16.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 91,
+    "espn_id": "167",
+    "abbreviation": "UNM",
+    "name": "New Mexico Lobos",
+    "slug": "new-mexico-lobos",
+    "file": "New Mexico Lobos.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/167.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 92,
+    "espn_id": "2449",
+    "abbreviation": "NDSU",
+    "name": "North Dakota State Bison",
+    "slug": "north-dakota-state-bison",
+    "file": "North Dakota State Bison.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2449.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 93,
+    "espn_id": "2439",
+    "abbreviation": "UNLV",
+    "name": "UNLV Rebels",
+    "slug": "unlv-rebels",
+    "file": "UNLV Rebels.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2439.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 94,
+    "espn_id": "2751",
+    "abbreviation": "WYO",
+    "name": "Wyoming Cowboys",
+    "slug": "wyoming-cowboys",
+    "file": "Wyoming Cowboys.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2751.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 95,
+    "espn_id": "2005",
+    "abbreviation": "AF",
+    "name": "Air Force Falcons",
+    "slug": "air-force-falcons",
+    "file": "Air Force Falcons.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2005.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 96,
+    "espn_id": "2440",
+    "abbreviation": "NEV",
+    "name": "Nevada Wolf Pack",
+    "slug": "nevada-wolf-pack",
+    "file": "Nevada Wolf Pack.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2440.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 97,
+    "espn_id": "23",
+    "abbreviation": "SJSU",
+    "name": "San José State Spartans",
+    "slug": "san-jose-state-spartans",
+    "file": "San José State Spartans.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/23.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 98,
+    "espn_id": "62",
+    "abbreviation": "HAW",
+    "name": "Hawai'i Rainbow Warriors",
+    "slug": "hawaii-rainbow-warriors",
+    "file": "Hawai'i Rainbow Warriors.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/62.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 99,
+    "espn_id": "2459",
+    "abbreviation": "NIU",
+    "name": "Northern Illinois Huskies",
+    "slug": "northern-illinois-huskies",
+    "file": "Northern Illinois Huskies.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2459.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 100,
+    "espn_id": "2638",
+    "abbreviation": "UTEP",
+    "name": "UTEP Miners",
+    "slug": "utep-miners",
+    "file": "UTEP Miners.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2638.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 101,
+    "espn_id": "68",
+    "abbreviation": "BOIS",
+    "name": "Boise State Broncos",
+    "slug": "boise-state-broncos",
+    "file": "Boise State Broncos.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 102,
+    "espn_id": "21",
+    "abbreviation": "SDSU",
+    "name": "San Diego State Aztecs",
+    "slug": "san-diego-state-aztecs",
+    "file": "San Diego State Aztecs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 103,
+    "espn_id": "326",
+    "abbreviation": "TXST",
+    "name": "Texas State Bobcats",
+    "slug": "texas-state-bobcats",
+    "file": "Texas State Bobcats.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/326.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 104,
+    "espn_id": "204",
+    "abbreviation": "ORST",
+    "name": "Oregon State Beavers",
+    "slug": "oregon-state-beavers",
+    "file": "Oregon State Beavers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/204.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 105,
+    "espn_id": "328",
+    "abbreviation": "USU",
+    "name": "Utah State Aggies",
+    "slug": "utah-state-aggies",
+    "file": "Utah State Aggies.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/328.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 106,
+    "espn_id": "278",
+    "abbreviation": "FRES",
+    "name": "Fresno State Bulldogs",
+    "slug": "fresno-state-bulldogs",
+    "file": "Fresno State Bulldogs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/278.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 107,
+    "espn_id": "265",
+    "abbreviation": "WSU",
+    "name": "Washington State Cougars",
+    "slug": "washington-state-cougars",
+    "file": "Washington State Cougars.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/265.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 108,
+    "espn_id": "36",
+    "abbreviation": "CSU",
+    "name": "Colorado State Rams",
+    "slug": "colorado-state-rams",
+    "file": "Colorado State Rams.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/36.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 109,
+    "espn_id": "61",
+    "abbreviation": "UGA",
+    "name": "Georgia Bulldogs",
+    "slug": "georgia-bulldogs",
+    "file": "Georgia Bulldogs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 110,
+    "espn_id": "251",
+    "abbreviation": "TEX",
+    "name": "Texas Longhorns",
+    "slug": "texas-longhorns",
+    "file": "Texas Longhorns.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 111,
+    "espn_id": "2633",
+    "abbreviation": "TENN",
+    "name": "Tennessee Volunteers",
+    "slug": "tennessee-volunteers",
+    "file": "Tennessee Volunteers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 112,
+    "espn_id": "333",
+    "abbreviation": "ALA",
+    "name": "Alabama Crimson Tide",
+    "slug": "alabama-crimson-tide",
+    "file": "Alabama Crimson Tide.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 113,
+    "espn_id": "201",
+    "abbreviation": "OU",
+    "name": "Oklahoma Sooners",
+    "slug": "oklahoma-sooners",
+    "file": "Oklahoma Sooners.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 114,
+    "espn_id": "2",
+    "abbreviation": "AUB",
+    "name": "Auburn Tigers",
+    "slug": "auburn-tigers",
+    "file": "Auburn Tigers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 115,
+    "espn_id": "57",
+    "abbreviation": "FLA",
+    "name": "Florida Gators",
+    "slug": "florida-gators",
+    "file": "Florida Gators.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 116,
+    "espn_id": "96",
+    "abbreviation": "UK",
+    "name": "Kentucky Wildcats",
+    "slug": "kentucky-wildcats",
+    "file": "Kentucky Wildcats.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 117,
+    "espn_id": "145",
+    "abbreviation": "MISS",
+    "name": "Ole Miss Rebels",
+    "slug": "ole-miss-rebels",
+    "file": "Ole Miss Rebels.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 118,
+    "espn_id": "99",
+    "abbreviation": "LSU",
+    "name": "LSU Tigers",
+    "slug": "lsu-tigers",
+    "file": "LSU Tigers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 119,
+    "espn_id": "142",
+    "abbreviation": "MIZ",
+    "name": "Missouri Tigers",
+    "slug": "missouri-tigers",
+    "file": "Missouri Tigers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 120,
+    "espn_id": "2579",
+    "abbreviation": "SC",
+    "name": "South Carolina Gamecocks",
+    "slug": "south-carolina-gamecocks",
+    "file": "South Carolina Gamecocks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 121,
+    "espn_id": "344",
+    "abbreviation": "MSST",
+    "name": "Mississippi State Bulldogs",
+    "slug": "mississippi-state-bulldogs",
+    "file": "Mississippi State Bulldogs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/344.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 122,
+    "espn_id": "8",
+    "abbreviation": "ARK",
+    "name": "Arkansas Razorbacks",
+    "slug": "arkansas-razorbacks",
+    "file": "Arkansas Razorbacks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/8.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 123,
+    "espn_id": "245",
+    "abbreviation": "TA&M",
+    "name": "Texas A&M Aggies",
+    "slug": "texas-a-and-m-aggies",
+    "file": "Texas A&M Aggies.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/245.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 124,
+    "espn_id": "238",
+    "abbreviation": "VAN",
+    "name": "Vanderbilt Commodores",
+    "slug": "vanderbilt-commodores",
+    "file": "Vanderbilt Commodores.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/238.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 125,
+    "espn_id": "290",
+    "abbreviation": "GASO",
+    "name": "Georgia Southern Eagles",
+    "slug": "georgia-southern-eagles",
+    "file": "Georgia Southern Eagles.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/290.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 126,
+    "espn_id": "256",
+    "abbreviation": "JMU",
+    "name": "James Madison Dukes",
+    "slug": "james-madison-dukes",
+    "file": "James Madison Dukes.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/256.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 127,
+    "espn_id": "2026",
+    "abbreviation": "APP",
+    "name": "App State Mountaineers",
+    "slug": "app-state-mountaineers",
+    "file": "App State Mountaineers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2026.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 128,
+    "espn_id": "276",
+    "abbreviation": "MRSH",
+    "name": "Marshall Thundering Herd",
+    "slug": "marshall-thundering-herd",
+    "file": "Marshall Thundering Herd.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/276.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 129,
+    "espn_id": "324",
+    "abbreviation": "CCU",
+    "name": "Coastal Carolina Chanticleers",
+    "slug": "coastal-carolina-chanticleers",
+    "file": "Coastal Carolina Chanticleers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/324.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 130,
+    "espn_id": "2247",
+    "abbreviation": "GAST",
+    "name": "Georgia State Panthers",
+    "slug": "georgia-state-panthers",
+    "file": "Georgia State Panthers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2247.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 131,
+    "espn_id": "295",
+    "abbreviation": "ODU",
+    "name": "Old Dominion Monarchs",
+    "slug": "old-dominion-monarchs",
+    "file": "Old Dominion Monarchs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/295.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 132,
+    "espn_id": "2348",
+    "abbreviation": "LT",
+    "name": "Louisiana Tech Bulldogs",
+    "slug": "louisiana-tech-bulldogs",
+    "file": "Louisiana Tech Bulldogs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2348.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 133,
+    "espn_id": "309",
+    "abbreviation": "UL",
+    "name": "Louisiana Ragin' Cajuns",
+    "slug": "louisiana-ragin-cajuns",
+    "file": "Louisiana Ragin' Cajuns.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/309.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 134,
+    "espn_id": "6",
+    "abbreviation": "USA",
+    "name": "South Alabama Jaguars",
+    "slug": "south-alabama-jaguars",
+    "file": "South Alabama Jaguars.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/6.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 135,
+    "espn_id": "2032",
+    "abbreviation": "ARST",
+    "name": "Arkansas State Red Wolves",
+    "slug": "arkansas-state-red-wolves",
+    "file": "Arkansas State Red Wolves.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2032.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 136,
+    "espn_id": "2572",
+    "abbreviation": "USM",
+    "name": "Southern Miss Golden Eagles",
+    "slug": "southern-miss-golden-eagles",
+    "file": "Southern Miss Golden Eagles.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2572.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 137,
+    "espn_id": "2653",
+    "abbreviation": "TROY",
+    "name": "Troy Trojans",
+    "slug": "troy-trojans",
+    "file": "Troy Trojans.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2653.png"
+  },
+  {
+    "league": "College Football",
+    "rank": 138,
+    "espn_id": "2433",
+    "abbreviation": "ULM",
+    "name": "UL Monroe Warhawks",
+    "slug": "ul-monroe-warhawks",
+    "file": "UL Monroe Warhawks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2433.png"
+  }
+]

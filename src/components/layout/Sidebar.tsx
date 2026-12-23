@@ -180,7 +180,7 @@ export default function Sidebar({ mobileOpen, onMobileClose }: SidebarProps) {
               {/* Teams & flags shortcuts below Utilities */}
               <div className="mt-3 pt-3 border-t border-slate-200 dark:border-slate-800 space-y-0.5">
                 <p className="px-2 py-1.5 text-[11px] font-semibold text-slate-400 uppercase tracking-wider">
-                  Teams &amp; Flags
+                  Team, Flags &amp; More
                 </p>
                 <Link
                   href="/football-team-colors/"
@@ -203,6 +203,72 @@ export default function Sidebar({ mobileOpen, onMobileClose }: SidebarProps) {
                   }`}
                 >
                   Cricket Team Colors
+                </Link>
+                <Link
+                  href="/nba-team-colors/"
+                  onClick={onMobileClose}
+                  className={`block px-2 py-1.5 rounded-lg text-sm transition-colors ${
+                    pathname === '/nba-team-colors' || pathname === '/nba-team-colors/'
+                      ? 'bg-rose-50 dark:bg-rose-900/30 text-rose-600 dark:text-rose-400 font-medium'
+                      : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
+                  }`}
+                >
+                  NBA Team Colors
+                </Link>
+                <Link
+                  href="/nfl-team-colors/"
+                  onClick={onMobileClose}
+                  className={`block px-2 py-1.5 rounded-lg text-sm transition-colors ${
+                    pathname === '/nfl-team-colors' || pathname === '/nfl-team-colors/'
+                      ? 'bg-rose-50 dark:bg-rose-900/30 text-rose-600 dark:text-rose-400 font-medium'
+                      : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
+                  }`}
+                >
+                  NFL Team Colors
+                </Link>
+                <Link
+                  href="/nhl-team-colors/"
+                  onClick={onMobileClose}
+                  className={`block px-2 py-1.5 rounded-lg text-sm transition-colors ${
+                    pathname === '/nhl-team-colors' || pathname === '/nhl-team-colors/'
+                      ? 'bg-rose-50 dark:bg-rose-900/30 text-rose-600 dark:text-rose-400 font-medium'
+                      : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
+                  }`}
+                >
+                  NHL Team Colors
+                </Link>
+                <Link
+                  href="/college-football-team-colors/"
+                  onClick={onMobileClose}
+                  className={`block px-2 py-1.5 rounded-lg text-sm transition-colors ${
+                    pathname === '/college-football-team-colors' || pathname === '/college-football-team-colors/'
+                      ? 'bg-rose-50 dark:bg-rose-900/30 text-rose-600 dark:text-rose-400 font-medium'
+                      : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
+                  }`}
+                >
+                  College Football Team Colors
+                </Link>
+                <Link
+                  href="/college-basketball-team-colors/"
+                  onClick={onMobileClose}
+                  className={`block px-2 py-1.5 rounded-lg text-sm transition-colors ${
+                    pathname === '/college-basketball-team-colors' || pathname === '/college-basketball-team-colors/'
+                      ? 'bg-rose-50 dark:bg-rose-900/30 text-rose-600 dark:text-rose-400 font-medium'
+                      : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
+                  }`}
+                >
+                  College Basketball Team Colors
+                </Link>
+                <Link
+                  href="/company-logos/"
+                  onClick={onMobileClose}
+                  className={`block px-2 py-1.5 rounded-lg text-sm transition-colors ${
+                    pathname === '/company-logos' || pathname === '/company-logos/' || pathname.startsWith('/company-logos/')
+                      ? 'bg-rose-50 dark:bg-rose-900/30 text-rose-600 dark:text-rose-400 font-medium'
+                      : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
+                  }`}
+                >
+                  Company Logo Colors
                 </Link>
                 <Link
                   href="/country-flag-colors/"

@@ -4,6 +4,8 @@ import { FLAG_COUNTRIES } from '@/lib/flagData'
 import { flagCountryPath } from '@/lib/flagSlugs'
 import { FOOTBALL_TEAMS } from '@/lib/teamData'
 import { CRICKET_TEAMS } from '@/lib/cricketData'
+import { ALL_LEAGUE_TEAMS } from '@/lib/leagueTeamData'
+import { COMPANY_LOGOS } from '@/lib/companyData'
 import { blogPosts } from '@/lib/blog/posts'
 import { learnPosts } from '@/lib/learn/posts'
 
@@ -51,6 +53,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     ...CRICKET_TEAMS.map(t => ({
       url: `${BASE_URL}/${t.slug}/`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly' as const,
+      priority: 0.7,
+    })),
+    ...ALL_LEAGUE_TEAMS.map(t => ({
+      url: `${BASE_URL}/${t.slug}/`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly' as const,
+      priority: 0.7,
+    })),
+    ...COMPANY_LOGOS.map(c => ({
+      url: `${BASE_URL}/company-logos/${c.slug}/`,
       lastModified: new Date(),
       changeFrequency: 'monthly' as const,
       priority: 0.7,
