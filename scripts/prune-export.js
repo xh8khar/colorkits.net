@@ -21,27 +21,23 @@ if (!fs.existsSync(outDir)) {
   process.exit(1)
 }
 
-// Only team pages need pruning to stay under the limit; keep segment
-// payloads for the rest of the site so their prefetches stay fast.
-const teamSlugs = new Set(
-  teamDataPaths.flatMap(file =>
-    [...fs.readFileSync(file, 'utf8').matchAll(/slug: '([^']+)'/g)].map(m => m[1])
-  )
-)
-const companySlugs = [...fs.readFileSync(companyDataPath, 'utf8').matchAll(/slug: '([^']+)'/g)].map(m => m[1])
-
+// Cloudflare Pages counts every file in out/ toward its 20,000-file limit.
+// Next.js writes per-route RSC segment payloads (__next.*.txt) next to every
+// index.html. Client navigation only needs index.txt, so remove all segment
+// payloads across the entire export.
 let removed = 0
-function pruneRouteDir(dir) {
-  if (!fs.existsSync(dir)) return
-  for (const entry of fs.readdirSync(dir)) {
-    if (entry.startsWith('__next.') && entry.endsWith('.txt')) {
-      fs.unlinkSync(path.join(dir, entry))
+function pruneDir(dir) {
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name)
+    if (entry.isDirectory()) {
+      pruneDir(full)
+    } else if (entry.name.startsWith('__next.') && entry.name.endsWith('.txt')) {
+      fs.unlinkSync(full)
       removed++
     }
   }
 }
-for (const slug of teamSlugs) pruneRouteDir(path.join(outDir, slug))
-for (const slug of companySlugs) pruneRouteDir(path.join(outDir, 'company-logos', slug))
+pruneDir(outDir)
 
 let total = 0
 function count(dir) {
