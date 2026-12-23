@@ -206,31 +206,21 @@ export function CodeBlock({ title, filename, language, code }: {
 }
 
 export function FaqAccordion({ items }: { items: { q: string; a: string }[] }) {
-  const [openIndex, setOpenIndex] = useState<number | null>(0)
   return (
     <div className="space-y-2.5">
-      {items.map((item, i) => {
-        const isOpen = openIndex === i
-        return (
-          <div key={item.q} className={`rounded-xl border overflow-hidden transition-colors ${isOpen ? 'border-rose-200 dark:border-rose-500/30 bg-white dark:bg-slate-900' : 'border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900'}`}>
-            <button
-              onClick={() => setOpenIndex(isOpen ? null : i)}
-              aria-expanded={isOpen}
-              className="w-full flex items-center justify-between gap-3 px-4 py-3.5 text-left cursor-pointer group"
-            >
-              <span className="text-sm font-semibold text-slate-800 dark:text-slate-100">{item.q}</span>
-              <span className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full border transition-all ${isOpen ? 'border-rose-500 bg-rose-500 text-white rotate-180' : 'border-slate-200 dark:border-slate-700 text-slate-400 group-hover:border-rose-300 group-hover:text-rose-500'}`}>
-                <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M19 9l-7 7-7-7" />
-                </svg>
-              </span>
-            </button>
-            {isOpen && (
-              <div className="px-4 pb-4 -mt-1 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">{item.a}</div>
-            )}
-          </div>
-        )
-      })}
+      {items.map((item, i) => (
+        <details key={item.q} open={i === 0} className="group rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 overflow-hidden open:border-rose-200 dark:open:border-rose-500/30 transition-colors">
+          <summary className="w-full flex items-center justify-between gap-3 px-4 py-3.5 text-left cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+            <span className="text-sm font-semibold text-slate-800 dark:text-slate-100">{item.q}</span>
+            <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-slate-200 dark:border-slate-700 text-slate-400 transition-all group-open:rotate-180 group-open:border-rose-500 group-open:bg-rose-500 group-open:text-white">
+              <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M19 9l-7 7-7-7" />
+              </svg>
+            </span>
+          </summary>
+          <div className="px-4 pb-4 -mt-1 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">{item.a}</div>
+        </details>
+      ))}
     </div>
   )
 }

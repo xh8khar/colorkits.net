@@ -1,6 +1,6 @@
 'use client'
 
-import { useMemo, useState } from 'react'
+import { useMemo } from 'react'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { getToolContent } from '@/lib/tool-content'
@@ -52,35 +52,24 @@ function renderInline(text: string): React.ReactNode[] {
 }
 
 function FAQAccordion({ items }: { items: FAQItem[] }) {
-  const [openIndex, setOpenIndex] = useState<number | null>(0)
-
   return (
     <div className="space-y-2">
-      {items.map((item, i) => {
-        const isOpen = openIndex === i
-        return (
-          <div key={i} className="border border-slate-200 dark:border-slate-700 rounded-lg overflow-hidden">
-            <button
-              className="w-full flex items-center justify-between px-4 py-3 text-left text-sm font-medium text-slate-800 dark:text-slate-200 bg-slate-50 dark:bg-slate-800/50 hover:bg-slate-100 dark:hover:bg-slate-700/50 transition-colors"
-              onClick={() => setOpenIndex(isOpen ? null : i)}
-              aria-expanded={isOpen}
+      {items.map((item, i) => (
+        <details key={i} open={i === 0} className="group border border-slate-200 dark:border-slate-700 rounded-lg overflow-hidden">
+          <summary className="w-full flex items-center justify-between gap-3 px-4 py-3 text-left text-sm font-medium text-slate-800 dark:text-slate-200 bg-slate-50 dark:bg-slate-800/50 hover:bg-slate-100 dark:hover:bg-slate-700/50 transition-colors cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+            <span>{item.q}</span>
+            <svg
+              className="w-4 h-4 text-slate-400 shrink-0 transition-transform group-open:rotate-180"
+              fill="none" stroke="currentColor" viewBox="0 0 24 24"
             >
-              <span>{item.q}</span>
-              <svg
-                className={`w-4 h-4 text-slate-400 shrink-0 transition-transform ${isOpen ? 'rotate-180' : ''}`}
-                fill="none" stroke="currentColor" viewBox="0 0 24 24"
-              >
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-              </svg>
-            </button>
-            {isOpen && (
-              <div className="px-4 py-3 text-sm text-slate-600 dark:text-slate-400 border-t border-slate-200 dark:border-slate-700 leading-relaxed">
-                {renderInline(item.a)}
-              </div>
-            )}
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+            </svg>
+          </summary>
+          <div className="px-4 py-3 text-sm text-slate-600 dark:text-slate-400 border-t border-slate-200 dark:border-slate-700 leading-relaxed">
+            {renderInline(item.a)}
           </div>
-        )
-      })}
+        </details>
+      ))}
     </div>
   )
 }

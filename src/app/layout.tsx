@@ -52,6 +52,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
+        <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM-friendly site index" />
+        <link rel="alternate" type="text/plain" href="/llms-full.txt" title="LLM-friendly full content and FAQs" />
         <script async src="https://www.googletagmanager.com/gtag/js?id=G-SK4H0M2ZRK" />
         <script
           dangerouslySetInnerHTML={{

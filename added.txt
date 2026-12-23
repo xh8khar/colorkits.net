@@ -92,3 +92,197 @@ VERIFICATION
 - 597 league logo references checked, 0 missing
 - 300 company logo references checked, 0 missing
 - Navigation/sidebar/config/sitemap wiring verified for all 5 team hubs
+
+================================================================================
+ADDITIONAL UPDATES — 2026-12-24 (LATEST)
+================================================================================
+
+CONVERTERS — 20 NEW TOOLS ADDED (55 → 75 total)
+------------------------------------------------
+Added hub-detail pages, navigation entries, metadata, tool content, and
+conversion logic in src/lib/converters.ts for:
+
+ 1. HSL to CMYK       — /hsl-to-cmyk/
+ 2. HSV to CMYK       — /hsv-to-cmyk/
+ 3. CMYK to HSV       — /cmyk-to-hsv/
+ 4. CMYK to HSL       — /cmyk-to-hsl/
+ 5. HWB to CMYK       — /hwb-to-cmyk/
+ 6. CMYK to HWB       — /cmyk-to-hwb/
+ 7. RGB to RGBA       — /rgb-to-rgba/
+ 8. RGBA to RGB       — /rgba-to-rgb/
+ 9. HSL to HSLA       — /hsl-to-hsla/
+10. HSLA to HSL       — /hsla-to-hsl/
+11. RGBA to HSLA      — /rgba-to-hsla/
+12. HSLA to RGBA      — /hsla-to-rgba/
+13. LAB to LCH        — /lab-to-lch/
+14. LCH to LAB        — /lch-to-lab/
+15. OKLab to OKLCH    — /oklab-to-oklch/
+16. OKLCH to OKLab    — /oklch-to-oklab/
+17. HWB to HSL        — /hwb-to-hsl/
+18. HSL to HWB        — /hsl-to-hwb/
+19. HEX to RGB565     — /hex-to-rgb565/
+20. RGB565 to HEX     — /rgb565-to-hex/
+
+New converter helpers:
+- src/lib/colorPickerInput.ts — maps picked HEX colors to each converter's
+  expected input format (RGB, HSL, CMYK, LAB, RGB565, etc.)
+- src/components/tools/ColorPanelPicker.tsx — native color picker + quick
+  swatch palette used by all converter tools
+- src/components/tools/ConverterWorkspace.tsx — redesigned Live Preview card
+  with large preview panel, overlay value, copy button, and integrated manual
+  color picker
+
+CONVERTER UX
+------------
+- Added manual color selection to all 55 original converters and the 20 new
+  converters (75 total).
+- Moved the picker controls into the Live Preview area and removed the old
+  separate "Or pick a color manually" panel.
+- Restored/redesigned the Live Preview visual swatch, value, and copy control.
+
+SEO — SITE-WIDE PASS
+--------------------
+- Added unique titles, descriptions, canonicals, Open Graph, and Twitter card
+  metadata to all pages.
+- Added og:image and twitter:image to all pages (default PNG generated at
+  public/og-image.png, 1200x630).
+- Team, flag, and company detail pages now use their own logo/flag/crest image
+  as the Open Graph/Twitter image.
+- Added global WebSite + Organization JSON-LD in src/app/layout.tsx.
+- Added Article + Breadcrumb JSON-LD to blog and learn posts.
+- Fixed missing og:url and twitter metadata on blog, learn, and legal pages.
+- Eliminated duplicate titles/descriptions (college sport naming and duplicate
+  team name disambiguation).
+- Verified 7,807 pages: 0 missing metadata fields, 0 duplicate titles, 0 images
+  without alt text.
+- Updated flag page metadata descriptions across all 202 individual flag pages
+  with more human copy.
+
+TYPOGRAPHY
+----------
+- Unified the entire site to the homepage hero serif font stack
+  (ui-serif, Georgia, Cambria, "Times New Roman", Times, serif), including
+  --font-sans, --font-serif, and --font-mono tokens in src/app/globals.css.
+
+HOMEPAGE
+--------
+- Reduced excessive top padding above the "ColorKits · Free browser tools"
+  hero eyebrow in src/components/home/HomeContent.tsx.
+
+ANALYTICS
+---------
+- Added Google tag (GA4) G-SK4H0M2ZRK to src/app/layout.tsx using gtag.js with
+  gtag('config', 'G-SK4H0M2ZRK').
+
+COMPANY LOGO COLORS — FULL PAGES + NAVIGATION
+---------------------------------------------
+- Company Logo Colors hub: /company-logos/
+- Added 300 company detail pages at /<company-slug>-company-color-codes/
+  (e.g. /apple-company-color-codes/)
+- Removed old /company-logos/<slug>/ detail routes; /company-logos/ hub remains.
+- Added company links to navigation, sidebar, sitemap, related-team links.
+- Company data/logos: src/lib/companyData.ts + public/company-logos/
+
+COPY — TEAM, FLAGS & MORE
+-------------------------
+- Rewrote hub intros/metadata and shared how-to/FAQ copy for Football, Cricket,
+  NBA, NFL, NHL, College Football, College Basketball, Company Logos, Country
+  Flags, and FIFA Teams to sound more natural and less templated.
+- Refreshed team detail page copy (hero blurbs, picker hints, overview, FAQ
+  headings) and flag detail page copy.
+- Humanized all 202 individual flag page descriptions.
+
+NEW ESPN TEAM LOGO HUBS (2026 EXPANSION)
+----------------------------------------
+Extended scripts/build-league-team-data.js to fetch ESPN team feeds + logos,
+extract palettes, write manifests, and regenerate src/lib/leagueTeamData.ts.
+Added hub pages, detail routes, sidebar/nav links, sitemap entries, featured
+teams, metadata, and related tools:
+
+ 1. MLB Team Colors                    — 30 teams  — /mlb-team-colors/
+ 2. MLS Team Colors                    — 30 clubs  — /mls-team-colors/
+ 3. WNBA Team Colors                   — 15 teams  — /wnba-team-colors/
+ 4. NBA G League Team Colors           — 32 teams  — /nba-g-league-team-colors/
+ 5. Women's College Basketball Colors  — 363 teams — /womens-college-basketball-team-colors/
+ 6. College Baseball Team Colors       — 406 teams — /college-baseball-team-colors/
+ 7. Men's College Hockey Team Colors   — 89 teams  — /mens-college-hockey-team-colors/
+ 8. Women's College Hockey Team Colors — 47 teams  — /womens-college-hockey-team-colors/
+ 9. Women's College Volleyball Colors  — 347 teams — /womens-college-volleyball-team-colors/
+10. UFL Team Colors                    — 8 teams   — /ufl-team-colors/
+
+- Expanded College Football Team Colors from 138 FBS teams to 681 ESPN teams
+  while preserving all existing team URLs.
+- Total league teams in src/lib/leagueTeamData.ts: 2,507
+- New logo directories:
+  public/mlb-team-logos/
+  public/mls-team-logos/
+  public/wnba-team-logos/
+  public/nba-g-league-team-logos/
+  public/womens-college-basketball-team-logos/
+  public/college-baseball-team-logos/
+  public/mens-college-hockey-team-logos/
+  public/womens-college-hockey-team-logos/
+  public/womens-college-volleyball-team-logos/
+  public/ufl-team-logos/
+- Updated scripts/build-league-team-data.js with concurrent logo downloads and
+  dynamic LeagueTeamSport/ALL_LEAGUE_TEAMS generation.
+- ESPN feeds with no usable team logo URL (e.g. F1, NASCAR, AHL, college
+  softball via site API) were skipped.
+
+UPDATED FILES (LATEST)
+----------------------
+- added.txt
+- config/navigation.json
+- scripts/build-league-team-data.js
+- src/app/layout.tsx
+- src/app/page.tsx
+- src/app/sitemap.ts
+- src/app/[team]/page.tsx
+- src/app/about/page.tsx
+- src/app/contact/page.tsx
+- src/app/cookies/page.tsx
+- src/app/disclaimer/page.tsx
+- src/app/privacy/page.tsx
+- src/app/terms/page.tsx
+- src/app/blog/page.tsx
+- src/app/blog/[slug]/page.tsx
+- src/app/learn/page.tsx
+- src/app/learn/[slug]/page.tsx
+- src/app/company-logos/page.tsx
+- src/app/country-flag-colors/page.tsx
+- src/app/fifa-team-colors/page.tsx
+- src/app/fifa-team-colors/ToolPageClient.tsx
+- src/app/country-flag-colors/ToolPageClient.tsx
+- src/app/*/page.tsx (metadata images/OG/Twitter updates across tool pages)
+- src/app/*-flag-colors-codes/page.tsx (202 flag pages metadata copy)
+- src/components/home/HomeContent.tsx
+- src/components/layout/Sidebar.tsx
+- src/components/tools/ColorConverterTool.tsx
+- src/components/tools/ColorPanelPicker.tsx (new)
+- src/components/tools/ConverterWorkspace.tsx
+- src/components/tools/CountryFlagPage.tsx
+- src/components/tools/FlagColorExplorer.tsx
+- src/components/tools/NationalTeamExplorer.tsx
+- src/components/tools/TeamColorExplorer.tsx
+- src/components/tools/TeamColorPage.tsx
+- src/lib/colorPickerInput.ts (new)
+- src/lib/converters.ts
+- src/lib/flagColors.ts
+- src/lib/leagueTeamData.ts
+- src/lib/navigation.ts
+- src/lib/teamColors.ts
+- src/lib/teamSports.ts
+- src/lib/tool-content.ts
+- src/app/company-logos/[company]/page.tsx (removed)
+- public/og-image.png (new)
+- public/*-team-logos/ (new ESPN logo sets + manifests)
+
+VERIFICATION (LATEST)
+---------------------
+- npm run build: passed
+- Total exported HTML pages: 7,807
+- Sitemap covers all pages (7,807 URLs)
+- 0 pages missing canonical/OG/Twitter image metadata
+- 0 duplicate titles or descriptions
+- 0 images missing alt text
+- All 75 converters have manual color picker + redesigned Live Preview
