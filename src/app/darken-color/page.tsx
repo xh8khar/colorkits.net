@@ -2,16 +2,18 @@ import type { Metadata } from 'next'
 import ToolPageClient from './ToolPageClient'
 
 export const metadata: Metadata = {
-  title: 'Darken Color - Free Online Color Tool | ColorKits',
-  description: 'Use this free online darken color tool for developers and designers. Convert, generate, and analyze colors with real-time preview and export features. Perfect for web design and development projects.',
+  title: 'Darken Color - Free Online Color Tool',
+  description: 'Darken any color by a specified percentage amount. Free browser-based tool — instant results, no sign-up, nothing uploaded.',
+  alternates: { canonical: '/darken-color/' },
   keywords: ['darken color', 'darken color tool', 'darken color online', 'darken color color tool'],
   openGraph: {
+    url: 'https://www.colorkits.net/darken-color/',
     title: 'Darken Color - Free Online Color Tool | ColorKits',
-    description: 'Use this free online darken color tool for developers and designers.',
+    description: 'Darken any color by a specified percentage amount.',
   },
   twitter: {
     title: 'Darken Color - Free Online Color Tool | ColorKits',
-    description: 'Use this free online darken color tool for developers and designers.',
+    description: 'Darken any color by a specified percentage amount.',
   },
 }
 

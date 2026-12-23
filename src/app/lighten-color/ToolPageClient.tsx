@@ -3,6 +3,6 @@ import ColorAdjusterTool from '@/components/tools/ColorAdjusterTool'
 
 export default function ToolPageClient() {
   return (
-    <ColorAdjusterTool title="Lighten Color" description="Lighten Color. Free online color tool for developers and designers." adjustmentType="lighten" />
+    <ColorAdjusterTool title="Lighten Color" description="Lighten any color by a specified percentage amount." adjustmentType="lighten" />
   )
 }

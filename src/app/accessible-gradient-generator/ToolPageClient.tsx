@@ -3,6 +3,6 @@ import AccessibilityTool from '@/components/tools/AccessibilityTool'
 
 export default function ToolPageClient() {
   return (
-    <AccessibilityTool title="Accessible Gradient Generator" description="Accessible Gradient Generator. Free online color tool for developers and designers." toolType="accessible-gradient" />
+    <AccessibilityTool title="Accessible Gradient Generator" description="Generate accessible gradient for your design projects." toolType="accessible-gradient" />
   )
 }

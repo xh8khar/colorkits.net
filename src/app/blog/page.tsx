@@ -3,7 +3,8 @@ import Link from 'next/link'
 import { blogPosts } from '@/lib/blog/posts'
 
 export const metadata: Metadata = {
-  title: 'Blog — ColorKits: Color Tools, Tutorials, and Guides',
+  alternates: { canonical: '/blog/' },
+  title: 'Blog — Color Tools, Tutorials, and Guides',
   description: 'Explore tutorials, guides, and articles about color theory, color conversion, accessibility, and web design. Learn how to use color effectively in your projects.',
   keywords: 'color blog, color tutorial, color guide, color how to, color tips, color theory blog, color design blog, web color tutorials',
   openGraph: {

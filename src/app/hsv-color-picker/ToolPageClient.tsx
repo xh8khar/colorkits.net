@@ -3,6 +3,6 @@ import ColorPickerTool from '@/components/tools/ColorPickerTool'
 
 export default function ToolPageClient() {
   return (
-    <ColorPickerTool title="HSV Color Picker" description="HSV Color Picker. Free online color tool for developers and designers." mode="hsv" />
+    <ColorPickerTool title="HSV Color Picker" description="Pick HSV colors with an interactive color picker." mode="hsv" />
   )
 }

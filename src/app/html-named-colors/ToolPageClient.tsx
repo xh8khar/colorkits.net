@@ -3,6 +3,6 @@ import ColorReferenceTool from '@/components/tools/ColorReferenceTool'
 
 export default function ToolPageClient() {
   return (
-    <ColorReferenceTool title="HTML Named Colors" description="HTML Named Colors. Free online color tool for developers and designers." referenceType="html-named" />
+    <ColorReferenceTool title="HTML Named Colors" description="Browse and explore html named colors reference for your design projects." referenceType="html-named" />
   )
 }

@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import { useMemo, useState } from 'react'
 import ToolCard from './ToolCard'
 import { tools } from '@/lib/navigation'
 import type { ToolCategory } from '@/types'
@@ -21,14 +21,24 @@ const categories: { label: string; value: ToolCategory | 'all' }[] = [
 export default function ToolGrid({ searchQuery = '' }: { searchQuery?: string }) {
   const [activeCategory, setActiveCategory] = useState<ToolCategory | 'all'>('all')
 
-  const filtered = tools.filter(t => {
-    const matchCategory = activeCategory === 'all' || t.category === activeCategory
-    const query = searchQuery.toLowerCase()
-    const matchSearch = !query ||
-      t.name.toLowerCase().includes(query) ||
-      t.description.toLowerCase().includes(query)
-    return matchCategory && matchSearch
-  })
+  const counts = useMemo(() => {
+    const map: Record<string, number> = { all: tools.length }
+    for (const tool of tools) {
+      map[tool.category] = (map[tool.category] || 0) + 1
+    }
+    return map
+  }, [])
+
+  const filtered = useMemo(() => {
+    const query = searchQuery.trim().toLowerCase()
+    return tools.filter(t => {
+      const matchCategory = activeCategory === 'all' || t.category === activeCategory
+      const matchSearch = !query ||
+        t.name.toLowerCase().includes(query) ||
+        t.description.toLowerCase().includes(query)
+      return matchCategory && matchSearch
+    })
+  }, [activeCategory, searchQuery])
 
   return (
     <section>
@@ -44,19 +54,37 @@ export default function ToolGrid({ searchQuery = '' }: { searchQuery?: string })
             }`}
           >
             {cat.label}
+            <span className={`ml-1.5 text-xs ${activeCategory === cat.value ? 'text-rose-100' : 'text-slate-400 dark:text-slate-500'}`}>
+              {counts[cat.value] ?? 0}
+            </span>
           </button>
         ))}
       </div>
+
       {filtered.length === 0 ? (
-        <p className="text-slate-500 dark:text-slate-400 text-center py-12">
-          No tools found{searchQuery ? ` for &ldquo;${searchQuery}&rdquo;` : ''} in this category.
-        </p>
-      ) : (
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          {filtered.map(tool => (
-            <ToolCard key={tool.id} tool={tool} />
-          ))}
+        <div className="text-center py-12">
+          <p className="text-slate-500 dark:text-slate-400">
+            No tools found{searchQuery ? ` for \u201c${searchQuery}\u201d` : ''}
+            {activeCategory !== 'all' ? ' in this category' : ''}.
+          </p>
+          <button
+            onClick={() => setActiveCategory('all')}
+            className="mt-3 text-sm font-medium text-rose-500 hover:text-rose-600 dark:hover:text-rose-400"
+          >
+            Show all categories
+          </button>
         </div>
+      ) : (
+        <>
+          <p className="text-xs text-slate-500 dark:text-slate-400 mb-3">
+            Showing {filtered.length} of {tools.length} tools
+          </p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {filtered.map(tool => (
+              <ToolCard key={tool.id} tool={tool} />
+            ))}
+          </div>
+        </>
       )}
     </section>
   )

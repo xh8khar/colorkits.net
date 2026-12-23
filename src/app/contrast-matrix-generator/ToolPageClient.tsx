@@ -3,6 +3,6 @@ import AccessibilityTool from '@/components/tools/AccessibilityTool'
 
 export default function ToolPageClient() {
   return (
-    <AccessibilityTool title="Contrast Matrix Generator" description="Contrast Matrix Generator. Free online color tool for developers and designers." toolType="contrast-matrix" />
+    <AccessibilityTool title="Contrast Matrix Generator" description="Check color contrast against WCAG accessibility standards." toolType="contrast-matrix" />
   )
 }

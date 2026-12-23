@@ -3,6 +3,6 @@ import GradientGeneratorTool from '@/components/tools/GradientGeneratorTool'
 
 export default function ToolPageClient() {
   return (
-    <GradientGeneratorTool title="SVG Gradient Generator" description="SVG Gradient Generator. Free online color tool for developers and designers." gradientType="svg" />
+    <GradientGeneratorTool title="SVG Gradient Generator" description="Create beautiful svg gradient with customizable colors and angles." gradientType="svg" />
   )
 }

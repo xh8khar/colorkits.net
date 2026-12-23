@@ -6,6 +6,6 @@ const example = '#ff0044cc'
 
 export default function ToolPageClient() {
   return (
-    <ColorConverterTool title="HEX to RGBA" description="HEX to RGBA. Free online color converter tool for developers." convertFn={hexToRgba} exampleInput={example} colorPreview="#ff0044" />
+    <ColorConverterTool title="HEX to RGBA" description="Convert HEX color codes to RGBA values with alpha channel." convertFn={hexToRgba} exampleInput={example} colorPreview="#ff0044" />
   )
 }

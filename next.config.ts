@@ -5,7 +5,6 @@ const nextConfig: NextConfig = {
   trailingSlash: true,
   images: { unoptimized: true },
   skipTrailingSlashRedirect: true,
-  distDir: 'out',
 }
 
 export default nextConfig

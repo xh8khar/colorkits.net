@@ -6,6 +6,6 @@ const example = '#ff0044'
 
 export default function ToolPageClient() {
   return (
-    <ColorConverterTool title="Flutter Color Converter" description="Flutter Color Converter. Free online color converter tool for developers." convertFn={cssColorConverter} exampleInput={example} colorPreview="#ff0044" />
+    <ColorConverterTool title="Flutter Color Converter" description="Convert colors to and from Flutter Color constructor syntax." convertFn={cssColorConverter} exampleInput={example} colorPreview="#ff0044" />
   )
 }

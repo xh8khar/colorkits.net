@@ -3,6 +3,6 @@ import ImageColorTool from '@/components/tools/ImageColorTool'
 
 export default function ToolPageClient() {
   return (
-    <ImageColorTool title="Color Balance Analyzer" description="Color Balance Analyzer. Free online color tool for developers and designers." toolType="balance-analyzer" />
+    <ImageColorTool title="Color Balance Analyzer" description="Analyze and detect colors in images and designs." toolType="balance-analyzer" />
   )
 }

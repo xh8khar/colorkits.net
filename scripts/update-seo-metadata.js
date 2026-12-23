@@ -786,20 +786,25 @@ for (const dir of toolDirs) {
 
   const { title, desc, kw } = meta
   const firstSentence = desc.split('.')[0] + '.'
+  // Root layout template adds " | ColorKits"; keep titles free of duplicate brand.
+  const cleanTitle = title.replace(/ \| ColorKits$/, '')
+  const brandTitle = `${cleanTitle} | ColorKits`
 
   const newContent = `import type { Metadata } from 'next'
 import ToolPageClient from './ToolPageClient'
 
 export const metadata: Metadata = {
-  title: '${title}',
+  title: '${cleanTitle}',
   description: '${desc}',
+  alternates: { canonical: '/${dir}/' },
   keywords: [${kw.map(k => `'${k.replace(/'/g, "\\'")}'`).join(', ')}],
   openGraph: {
-    title: '${title}',
+    url: 'https://www.colorkits.net/${dir}/',
+    title: '${brandTitle}',
     description: '${firstSentence}',
   },
   twitter: {
-    title: '${title}',
+    title: '${brandTitle}',
     description: '${firstSentence}',
   },
 }

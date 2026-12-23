@@ -6,6 +6,6 @@ const example = 'lab(50%, 70, 30)'
 
 export default function ToolPageClient() {
   return (
-    <ColorConverterTool title="LAB to HEX" description="LAB to HEX. Free online color converter tool for developers." convertFn={labToHex} exampleInput={example} colorPreview="#ff0044" />
+    <ColorConverterTool title="LAB to HEX" description="Convert CIELAB (L*a*b*) color space values to HEX codes instantly." convertFn={labToHex} exampleInput={example} colorPreview="#ff0044" />
   )
 }

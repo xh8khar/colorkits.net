@@ -3,6 +3,6 @@ import AccessibilityTool from '@/components/tools/AccessibilityTool'
 
 export default function ToolPageClient() {
   return (
-    <AccessibilityTool title="Accessibility Heatmap" description="Accessibility Heatmap. Free online color tool for developers and designers." toolType="heatmap" />
+    <AccessibilityTool title="Accessibility Heatmap" description="Check color contrast against WCAG accessibility standards." toolType="heatmap" />
   )
 }

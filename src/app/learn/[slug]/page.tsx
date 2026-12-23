@@ -16,7 +16,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const post = learnPosts.find(p => p.slug === slug)
   if (!post) return {}
   return {
-    title: `${post.title} — ColorKits Learn`,
+    alternates: { canonical: `/learn/${post.slug}/` },
+    title: post.title,
     description: post.description,
     keywords: post.keywords,
     openGraph: {

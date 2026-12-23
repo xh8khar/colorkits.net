@@ -6,6 +6,6 @@ const example = '#ff0044'
 
 export default function ToolPageClient() {
   return (
-    <ColorConverterTool title="HEX to OKLab" description="HEX to OKLab. Free online color converter tool for developers." convertFn={hexToOklab} exampleInput={example} colorPreview="#ff0044" />
+    <ColorConverterTool title="HEX to OKLab" description="Convert HEX color codes to OKLab color space values instantly." convertFn={hexToOklab} exampleInput={example} colorPreview="#ff0044" />
   )
 }

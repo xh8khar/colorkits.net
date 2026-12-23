@@ -3,6 +3,6 @@ import ColorReferenceTool from '@/components/tools/ColorReferenceTool'
 
 export default function ToolPageClient() {
   return (
-    <ColorReferenceTool title="Instagram Colors" description="Instagram Colors. Free online color tool for developers and designers." referenceType="instagram" />
+    <ColorReferenceTool title="Instagram Colors" description="Browse and explore instagram brand colors for your design projects." referenceType="instagram" />
   )
 }

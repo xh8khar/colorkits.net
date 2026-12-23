@@ -3,6 +3,6 @@ import ImageColorTool from '@/components/tools/ImageColorTool'
 
 export default function ToolPageClient() {
   return (
-    <ImageColorTool title="Vibrance Analyzer" description="Vibrance Analyzer. Free online color tool for developers and designers." toolType="vibrance-analyzer" />
+    <ImageColorTool title="Vibrance Analyzer" description="Analyze and detect colors in images and designs." toolType="vibrance-analyzer" />
   )
 }

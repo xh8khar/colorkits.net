@@ -3,6 +3,6 @@ import PaletteGeneratorTool from '@/components/tools/PaletteGeneratorTool'
 
 export default function ToolPageClient() {
   return (
-    <PaletteGeneratorTool title="Split Complementary Palette" description="Split Complementary Palette. Free online color tool for developers and designers." paletteType="split-complementary" />
+    <PaletteGeneratorTool title="Split Complementary Palette" description="Generate stunning split complementary palette color schemes instantly." paletteType="split-complementary" />
   )
 }

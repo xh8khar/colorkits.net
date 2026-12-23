@@ -3,6 +3,6 @@ import PaletteGeneratorTool from '@/components/tools/PaletteGeneratorTool'
 
 export default function ToolPageClient() {
   return (
-    <PaletteGeneratorTool title="Food Palette" description="Food Palette. Free online color tool for developers and designers." paletteType="food" />
+    <PaletteGeneratorTool title="Food Palette" description="Generate stunning food palette color schemes instantly." paletteType="food" />
   )
 }

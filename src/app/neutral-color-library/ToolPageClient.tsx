@@ -3,6 +3,6 @@ import ColorReferenceTool from '@/components/tools/ColorReferenceTool'
 
 export default function ToolPageClient() {
   return (
-    <ColorReferenceTool title="Neutral Color Library" description="Neutral Color Library. Free online color tool for developers and designers." referenceType="neutral" />
+    <ColorReferenceTool title="Neutral Color Library" description="Browse and explore neutral color library for your design projects." referenceType="neutral" />
   )
 }

@@ -3,6 +3,6 @@ import ColorReferenceTool from '@/components/tools/ColorReferenceTool'
 
 export default function ToolPageClient() {
   return (
-    <ColorReferenceTool title="Semantic Color Library" description="Semantic Color Library. Free online color tool for developers and designers." referenceType="semantic" />
+    <ColorReferenceTool title="Semantic Color Library" description="Browse and explore semantic color library for your design projects." referenceType="semantic" />
   )
 }

@@ -6,6 +6,6 @@ const example = '#ff0044'
 
 export default function ToolPageClient() {
   return (
-    <ColorConverterTool title="C# Color Converter" description="C# Color Converter. Free online color converter tool for developers." convertFn={cssColorConverter} exampleInput={example} colorPreview="#ff0044" />
+    <ColorConverterTool title="C# Color Converter" description="Convert colors to and from C# System.Drawing.Color syntax." convertFn={cssColorConverter} exampleInput={example} colorPreview="#ff0044" />
   )
 }

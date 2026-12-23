@@ -2,6 +2,7 @@
 
 import { useState, useMemo, useCallback } from 'react'
 import ToolContent from './ToolContent'
+import FlagColorExplorer from './FlagColorExplorer'
 import { getToolContent } from '@/lib/toolContent'
 import { usePathname } from 'next/navigation'
 import { useToast } from '@/components/ui/Toast'
@@ -706,6 +707,10 @@ export default function ColorReferenceTool({ title, description, referenceType }
   }, [addToast])
 
   const isMeaning = referenceType === 'meaning' || referenceType === 'psychological'
+
+  if (referenceType === 'country-flags' || referenceType === 'national-flags') {
+    return <FlagColorExplorer title={title} description={description} content={content} />
+  }
 
   return (
     <ToolContent title={title} description={description} howToUse={content.howToUse} faq={content.faq} relatedTools={content.relatedTools}>

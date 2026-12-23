@@ -3,6 +3,6 @@ import PaletteGeneratorTool from '@/components/tools/PaletteGeneratorTool'
 
 export default function ToolPageClient() {
   return (
-    <PaletteGeneratorTool title="Dark Theme Palette" description="Dark Theme Palette. Free online color tool for developers and designers." paletteType="dark-theme" />
+    <PaletteGeneratorTool title="Dark Theme Palette" description="Generate stunning dark theme palette color schemes instantly." paletteType="dark-theme" />
   )
 }

@@ -6,6 +6,6 @@ const example = '#ff0044'
 
 export default function ToolPageClient() {
   return (
-    <ColorConverterTool title="Swift UIColor Converter" description="Swift UIColor Converter. Free online color converter tool for developers." convertFn={cssColorConverter} exampleInput={example} colorPreview="#ff0044" />
+    <ColorConverterTool title="Swift UIColor Converter" description="Convert colors to and from Swift UIColor initializer syntax." convertFn={cssColorConverter} exampleInput={example} colorPreview="#ff0044" />
   )
 }

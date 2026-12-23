@@ -3,6 +3,6 @@ import ColorPickerTool from '@/components/tools/ColorPickerTool'
 
 export default function ToolPageClient() {
   return (
-    <ColorPickerTool title="LCH Color Picker" description="LCH Color Picker. Free online color tool for developers and designers." mode="lch" />
+    <ColorPickerTool title="LCH Color Picker" description="Pick LCH color values with an interactive color picker." mode="lch" />
   )
 }

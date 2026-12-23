@@ -2,16 +2,18 @@ import type { Metadata } from 'next'
 import ToolPageClient from './ToolPageClient'
 
 export const metadata: Metadata = {
-  title: 'Font Color Recommender - Free Online Color Tool | ColorKits',
-  description: 'Use this free online font color recommender tool for developers and designers. Convert, generate, and analyze colors with real-time preview and export features. Perfect for web design and development projects.',
+  title: 'Font Color Recommender - Free Online Color Tool',
+  description: 'Get accessible font color recommendations for any background color. Free browser-based tool — instant results, no sign-up, nothing uploaded.',
+  alternates: { canonical: '/font-color-recommender/' },
   keywords: ['font color recommender', 'font color recommender tool', 'font color recommender online', 'font color recommender color tool'],
   openGraph: {
+    url: 'https://www.colorkits.net/font-color-recommender/',
     title: 'Font Color Recommender - Free Online Color Tool | ColorKits',
-    description: 'Use this free online font color recommender tool for developers and designers.',
+    description: 'Get accessible font color recommendations for any background color.',
   },
   twitter: {
     title: 'Font Color Recommender - Free Online Color Tool | ColorKits',
-    description: 'Use this free online font color recommender tool for developers and designers.',
+    description: 'Get accessible font color recommendations for any background color.',
   },
 }
 

@@ -3,6 +3,6 @@ import UtilityTool from '@/components/tools/UtilityTool'
 
 export default function ToolPageClient() {
   return (
-    <UtilityTool title="Tailwind Theme Generator" description="Tailwind Theme Generator. Free online color tool for developers and designers." utilityType="tailwind-theme" />
+    <UtilityTool title="Tailwind Theme Generator" description="Generate tailwind theme for your projects." utilityType="tailwind-theme" />
   )
 }

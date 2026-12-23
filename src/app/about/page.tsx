@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/about/' },
   title: 'About',
   description: 'ColorKits is a free collection of browser-based color tools for developers.',
 }

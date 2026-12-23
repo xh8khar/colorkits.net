@@ -6,6 +6,6 @@ const example = '#ff0044'
 
 export default function ToolPageClient() {
   return (
-    <ColorConverterTool title="Java Color Converter" description="Java Color Converter. Free online color converter tool for developers." convertFn={cssColorConverter} exampleInput={example} colorPreview="#ff0044" />
+    <ColorConverterTool title="Java Color Converter" description="Convert colors to and from Java Color class instantiation." convertFn={cssColorConverter} exampleInput={example} colorPreview="#ff0044" />
   )
 }

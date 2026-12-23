@@ -3,6 +3,6 @@ import AccessibilityTool from '@/components/tools/AccessibilityTool'
 
 export default function ToolPageClient() {
   return (
-    <AccessibilityTool title="Background Color Recommender" description="Background Color Recommender. Free online color tool for developers and designers." toolType="bg-recommender" />
+    <AccessibilityTool title="Background Color Recommender" description="Find accessible background colors that work with your text colors." toolType="bg-recommender" />
   )
 }

@@ -3,6 +3,6 @@ import PaletteGeneratorTool from '@/components/tools/PaletteGeneratorTool'
 
 export default function ToolPageClient() {
   return (
-    <PaletteGeneratorTool title="Autumn Palette Generator" description="Autumn Palette Generator. Free online color tool for developers and designers." paletteType="autumn" />
+    <PaletteGeneratorTool title="Autumn Palette Generator" description="Generate stunning autumn palette generator color schemes instantly." paletteType="autumn" />
   )
 }

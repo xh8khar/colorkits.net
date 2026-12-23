@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/cookies/' },
   title: 'Cookie Policy',
   description: 'ColorKits cookie policy.',
 }

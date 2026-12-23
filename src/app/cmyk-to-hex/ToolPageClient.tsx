@@ -6,6 +6,6 @@ const example = 'cmyk(0, 100%, 73%, 0%)'
 
 export default function ToolPageClient() {
   return (
-    <ColorConverterTool title="CMYK to HEX" description="CMYK to HEX. Free online color converter tool for developers." convertFn={cmykToHex} exampleInput={example} colorPreview="#ff0044" />
+    <ColorConverterTool title="CMYK to HEX" description="Convert CMYK color values to HEX codes for web development." convertFn={cmykToHex} exampleInput={example} colorPreview="#ff0044" />
   )
 }

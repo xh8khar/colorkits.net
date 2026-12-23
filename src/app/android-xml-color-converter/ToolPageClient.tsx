@@ -6,6 +6,6 @@ const example = '#ff0044'
 
 export default function ToolPageClient() {
   return (
-    <ColorConverterTool title="Android XML Color Converter" description="Android XML Color Converter. Free online color converter tool for developers." convertFn={cssColorConverter} exampleInput={example} colorPreview="#ff0044" />
+    <ColorConverterTool title="Android XML Color Converter" description="Convert colors to and from Android XML color resource format." convertFn={cssColorConverter} exampleInput={example} colorPreview="#ff0044" />
   )
 }

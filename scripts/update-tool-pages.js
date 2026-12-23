@@ -517,10 +517,15 @@ function main() {
       }
 
       const name = escapeJs(item.label)
-      const descSuffix = category === 'converter'
-        ? `Free online color converter tool for developers.`
-        : `Free online color tool for developers and designers.`
-      const description = `${item.label}. ${descSuffix}`
+      const pagePath = path.join(toolDir, 'page.tsx')
+      let description = `${item.label}. Free online color tool for developers and designers.`
+      if (fs.existsSync(pagePath)) {
+        const meta = fs.readFileSync(pagePath, 'utf-8').match(/description: '((?:[^'\\]|\\.)*)'/)
+        if (meta) {
+          const first = meta[1].split('. ')[0]
+          description = first.endsWith('.') ? first : `${first}.`
+        }
+      }
 
       const content = generateFileContent(slug, name, description, category)
       fs.writeFileSync(filePath, content, 'utf-8')

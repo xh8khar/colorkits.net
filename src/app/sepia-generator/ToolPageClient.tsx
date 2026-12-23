@@ -3,6 +3,6 @@ import ColorAdjusterTool from '@/components/tools/ColorAdjusterTool'
 
 export default function ToolPageClient() {
   return (
-    <ColorAdjusterTool title="Sepia Generator" description="Sepia Generator. Free online color tool for developers and designers." adjustmentType="sepia" />
+    <ColorAdjusterTool title="Sepia Generator" description="Generate sepia for your design projects." adjustmentType="sepia" />
   )
 }

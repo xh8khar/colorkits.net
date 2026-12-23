@@ -3,6 +3,6 @@ import ImageColorTool from '@/components/tools/ImageColorTool'
 
 export default function ToolPageClient() {
   return (
-    <ImageColorTool title="Shadow Detector" description="Shadow Detector. Free online color tool for developers and designers." toolType="shadow-detector" />
+    <ImageColorTool title="Shadow Detector" description="Analyze and detect colors in images and designs." toolType="shadow-detector" />
   )
 }

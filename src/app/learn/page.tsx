@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { learnPosts } from '@/lib/learn/posts'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/learn/' },
   title: 'Learn Color Theory — Free Online Color Tutorials',
   description: 'Master color theory with our comprehensive collection of tutorials and guides. Learn color models, accessibility, harmony, and best practices for design and development.',
   keywords: 'learn color theory, color tutorial, color guide, color for beginners, color design, color theory basics, color tips and tricks, color best practices',

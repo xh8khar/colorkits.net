@@ -6,6 +6,6 @@ const example = '#ff0044'
 
 export default function ToolPageClient() {
   return (
-    <ColorConverterTool title="HEX to HSV" description="HEX to HSV. Free online color converter tool for developers." convertFn={hexToHsv} exampleInput={example} colorPreview="#ff0044" />
+    <ColorConverterTool title="HEX to HSV" description="Convert HEX color codes to HSV (Hue, Saturation, Value) values instantly." convertFn={hexToHsv} exampleInput={example} colorPreview="#ff0044" />
   )
 }

@@ -3,6 +3,6 @@ import AccessibilityTool from '@/components/tools/AccessibilityTool'
 
 export default function ToolPageClient() {
   return (
-    <AccessibilityTool title="Accessibility Palette Optimizer" description="Accessibility Palette Optimizer. Free online color tool for developers and designers." toolType="palette-optimizer" />
+    <AccessibilityTool title="Accessibility Palette Optimizer" description="Check color contrast against WCAG accessibility standards." toolType="palette-optimizer" />
   )
 }

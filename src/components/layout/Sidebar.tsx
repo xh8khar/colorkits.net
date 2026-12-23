@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useMemo, useState } from 'react'
+import { useMemo, useState } from 'react'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { tools } from '@/lib/navigation'
@@ -45,12 +45,6 @@ export default function Sidebar({ mobileOpen, onMobileClose }: SidebarProps) {
   )
 
   const [expanded, setExpanded] = useState<Set<ToolCategory>>(() => new Set(['converter']))
-
-  useEffect(() => {
-    if (activeCategory) {
-      setExpanded(prev => (prev.has(activeCategory) ? prev : new Set(prev).add(activeCategory)))
-    }
-  }, [activeCategory])
 
   const toggleCategory = (cat: ToolCategory) => {
     setExpanded(prev => {
@@ -144,7 +138,7 @@ export default function Sidebar({ mobileOpen, onMobileClose }: SidebarProps) {
             <div className="px-2 space-y-0.5">
               {categoryGroups.map(group => {
                 const groupTools = tools.filter(t => t.category === group.value)
-                const isOpen = expanded.has(group.value)
+                const isOpen = expanded.has(group.value) || activeCategory === group.value
                 return (
                   <div key={group.value}>
                     <button
@@ -181,6 +175,35 @@ export default function Sidebar({ mobileOpen, onMobileClose }: SidebarProps) {
                   </div>
                 )
               })}
+
+              {/* Teams & flags shortcuts below Utilities */}
+              <div className="mt-3 pt-3 border-t border-slate-200 dark:border-slate-800 space-y-0.5">
+                <p className="px-2 py-1.5 text-[11px] font-semibold text-slate-400 uppercase tracking-wider">
+                  Teams &amp; Flags
+                </p>
+                <Link
+                  href="/football-team-colors/"
+                  onClick={onMobileClose}
+                  className={`block px-2 py-1.5 rounded-lg text-sm transition-colors ${
+                    pathname === '/football-team-colors' || pathname === '/football-team-colors/'
+                      ? 'bg-rose-50 dark:bg-rose-900/30 text-rose-600 dark:text-rose-400 font-medium'
+                      : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
+                  }`}
+                >
+                  Football Team Colors
+                </Link>
+                <Link
+                  href="/country-flag-colors/"
+                  onClick={onMobileClose}
+                  className={`block px-2 py-1.5 rounded-lg text-sm transition-colors ${
+                    pathname === '/country-flag-colors' || pathname === '/country-flag-colors/'
+                      ? 'bg-rose-50 dark:bg-rose-900/30 text-rose-600 dark:text-rose-400 font-medium'
+                      : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
+                  }`}
+                >
+                  Country Flag Colors
+                </Link>
+              </div>
             </div>
           )}
         </nav>

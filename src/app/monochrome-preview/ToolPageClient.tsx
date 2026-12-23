@@ -3,6 +3,6 @@ import AccessibilityTool from '@/components/tools/AccessibilityTool'
 
 export default function ToolPageClient() {
   return (
-    <AccessibilityTool title="Monochrome Preview" description="Monochrome Preview. Free online color tool for developers and designers." toolType="monochrome" />
+    <AccessibilityTool title="Monochrome Preview" description="Preview monochrome preview in real-time for your design projects." toolType="monochrome" />
   )
 }

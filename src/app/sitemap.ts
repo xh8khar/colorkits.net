@@ -1,5 +1,8 @@
 import type { MetadataRoute } from 'next'
 import { tools } from '@/lib/navigation'
+import { FLAG_COUNTRIES } from '@/lib/flagData'
+import { flagCountryPath } from '@/lib/flagSlugs'
+import { FOOTBALL_TEAMS } from '@/lib/teamData'
 import { blogPosts } from '@/lib/blog/posts'
 import { learnPosts } from '@/lib/learn/posts'
 
@@ -28,10 +31,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: p.priority,
     })),
     ...tools.map(t => ({
-      url: `${BASE_URL}${t.slug}/`,
+      url: `${BASE_URL}${t.slug.replace(/\/+$/, '')}/`,
       lastModified: new Date(),
       changeFrequency: 'weekly' as const,
       priority: 0.8,
+    })),
+    ...FLAG_COUNTRIES.map(c => ({
+      url: `${BASE_URL}${flagCountryPath(c.id)}`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly' as const,
+      priority: 0.7,
+    })),
+    ...FOOTBALL_TEAMS.map(t => ({
+      url: `${BASE_URL}/${t.slug}/`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly' as const,
+      priority: 0.7,
     })),
     ...blogPosts.map(post => ({
       url: `${BASE_URL}/blog/${post.slug}/`,

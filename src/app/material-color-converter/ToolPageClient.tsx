@@ -6,6 +6,6 @@ const example = 'red-500'
 
 export default function ToolPageClient() {
   return (
-    <ColorConverterTool title="Material Color Converter" description="Material Color Converter. Free online color converter tool for developers." convertFn={cssColorConverter} exampleInput={example} />
+    <ColorConverterTool title="Material Color Converter" description="Convert Material Design color names to their corresponding hex codes." convertFn={cssColorConverter} exampleInput={example} />
   )
 }

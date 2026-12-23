@@ -3,6 +3,6 @@ import ColorAdjusterTool from '@/components/tools/ColorAdjusterTool'
 
 export default function ToolPageClient() {
   return (
-    <ColorAdjusterTool title="Burn Generator" description="Burn Generator. Free online color tool for developers and designers." adjustmentType="burn" />
+    <ColorAdjusterTool title="Burn Generator" description="Generate burn for your design projects." adjustmentType="burn" />
   )
 }

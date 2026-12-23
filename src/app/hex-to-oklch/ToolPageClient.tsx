@@ -6,6 +6,6 @@ const example = '#ff0044'
 
 export default function ToolPageClient() {
   return (
-    <ColorConverterTool title="HEX to OKLCH" description="HEX to OKLCH. Free online color converter tool for developers." convertFn={hexToOklch} exampleInput={example} colorPreview="#ff0044" />
+    <ColorConverterTool title="HEX to OKLCH" description="Convert HEX color codes to OKLCH (Lightness, Chroma, Hue) values instantly." convertFn={hexToOklch} exampleInput={example} colorPreview="#ff0044" />
   )
 }

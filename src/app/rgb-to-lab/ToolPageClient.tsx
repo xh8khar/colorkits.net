@@ -6,6 +6,6 @@ const example = 'rgb(255, 0, 68)'
 
 export default function ToolPageClient() {
   return (
-    <ColorConverterTool title="RGB to LAB" description="RGB to LAB. Free online color converter tool for developers." convertFn={rgbToLab} exampleInput={example} colorPreview="#ff0044" />
+    <ColorConverterTool title="RGB to LAB" description="Convert RGB color values to CIELAB (L*a*b*) color space instantly." convertFn={rgbToLab} exampleInput={example} colorPreview="#ff0044" />
   )
 }

@@ -6,6 +6,6 @@ const example = 'lch(50%, 76, 23)'
 
 export default function ToolPageClient() {
   return (
-    <ColorConverterTool title="LCH to HEX" description="LCH to HEX. Free online color converter tool for developers." convertFn={lchToHex} exampleInput={example} colorPreview="#ff0044" />
+    <ColorConverterTool title="LCH to HEX" description="Convert LCH (Lightness, Chroma, Hue) color values to HEX codes instantly." convertFn={lchToHex} exampleInput={example} colorPreview="#ff0044" />
   )
 }

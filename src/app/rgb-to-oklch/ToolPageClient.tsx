@@ -6,6 +6,6 @@ const example = 'rgb(255, 0, 68)'
 
 export default function ToolPageClient() {
   return (
-    <ColorConverterTool title="RGB to OKLCH" description="RGB to OKLCH. Free online color converter tool for developers." convertFn={rgbToOklch} exampleInput={example} colorPreview="#ff0044" />
+    <ColorConverterTool title="RGB to OKLCH" description="Convert RGB color values to OKLCH (Lightness, Chroma, Hue) format instantly." convertFn={rgbToOklch} exampleInput={example} colorPreview="#ff0044" />
   )
 }

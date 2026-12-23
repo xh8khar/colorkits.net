@@ -2,10 +2,12 @@ import type { Metadata } from 'next'
 import ToolPageClient from './ToolPageClient'
 
 export const metadata: Metadata = {
-  title: 'Netflix Brand Colors - Free Online Color Tool | ColorKits',
+  title: 'Netflix Brand Colors - Free Online Color Tool',
   description: 'Browse and explore netflix brand colors for your design projects. Free online reference tool for designers and developers. Find and copy exact brand color values with HEX, RGB, and HSL codes.',
+  alternates: { canonical: '/netflix-colors/' },
   keywords: ['netflix colors', 'netflix colors tool', 'netflix colors online', 'netflix colors color tool'],
   openGraph: {
+    url: 'https://www.colorkits.net/netflix-colors/',
     title: 'Netflix Brand Colors - Free Online Color Tool | ColorKits',
     description: 'Browse and explore netflix brand colors for your design projects.',
   },

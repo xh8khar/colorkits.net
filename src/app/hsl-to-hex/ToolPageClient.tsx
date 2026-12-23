@@ -6,6 +6,6 @@ const example = 'hsl(348, 100%, 50%)'
 
 export default function ToolPageClient() {
   return (
-    <ColorConverterTool title="HSL to HEX" description="HSL to HEX. Free online color converter tool for developers." convertFn={hslToHex} exampleInput={example} colorPreview="#ff0044" />
+    <ColorConverterTool title="HSL to HEX" description="Convert HSL color values to HEX codes instantly." convertFn={hslToHex} exampleInput={example} colorPreview="#ff0044" />
   )
 }

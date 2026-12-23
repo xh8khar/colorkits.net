@@ -3,6 +3,6 @@ import ColorReferenceTool from '@/components/tools/ColorReferenceTool'
 
 export default function ToolPageClient() {
   return (
-    <ColorReferenceTool title="Apple Colors" description="Apple Colors. Free online color tool for developers and designers." referenceType="apple" />
+    <ColorReferenceTool title="Apple Colors" description="Browse and explore apple brand colors for your design projects." referenceType="apple" />
   )
 }

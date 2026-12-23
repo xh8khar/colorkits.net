@@ -1,4 +1,8 @@
+import { getToolContent as getGeneratedToolContent } from './tool-content'
+import { tools as allTools } from './navigation'
+
 export interface ToolContent {
+  whatIs?: string
   howToUse: string[]
   faq: { q: string; a: string }[]
   relatedTools: { name: string; href: string; description: string }[]
@@ -2904,5 +2908,33 @@ const toolContent: ToolContentMap = {
 }
 
 export function getToolContent(toolId: string): ToolContent {
-  return toolContent[toolId] || toolContent['default']
+  const curated = toolContent[toolId]
+  const generated = getGeneratedToolContent(toolId)
+  const hasCurated = Boolean(curated) && toolId !== 'default'
+
+  if (!hasCurated && !generated) return toolContent['default']
+
+  const whatIs = generated?.whatIs
+
+  const howToUse = hasCurated && curated && curated.howToUse.length > 0
+    ? curated.howToUse
+    : (generated?.howToUse ?? toolContent['default'].howToUse)
+
+  const faq = hasCurated && curated && curated.faq.length > 0
+    ? curated.faq
+    : (generated
+        ? generated.faq.map(f => ({ q: f.question, a: f.answer }))
+        : toolContent['default'].faq)
+
+  const relatedTools = hasCurated && curated && curated.relatedTools.length > 0
+    ? curated.relatedTools
+    : (generated
+        ? generated.relatedTools.map(r => ({
+            name: r.name,
+            href: `/${r.slug}/`,
+            description: allTools.find(t => t.id === r.slug)?.description ?? '',
+          }))
+        : toolContent['default'].relatedTools)
+
+  return { whatIs, howToUse, faq, relatedTools }
 }

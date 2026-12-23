@@ -2,16 +2,18 @@ import type { Metadata } from 'next'
 import ToolPageClient from './ToolPageClient'
 
 export const metadata: Metadata = {
-  title: 'Lighten Color - Free Online Color Tool | ColorKits',
-  description: 'Use this free online lighten color tool for developers and designers. Convert, generate, and analyze colors with real-time preview and export features. Perfect for web design and development projects.',
+  title: 'Lighten Color - Free Online Color Tool',
+  description: 'Lighten any color by a specified percentage amount. Free browser-based tool — instant results, no sign-up, nothing uploaded.',
+  alternates: { canonical: '/lighten-color/' },
   keywords: ['lighten color', 'lighten color tool', 'lighten color online', 'lighten color color tool'],
   openGraph: {
+    url: 'https://www.colorkits.net/lighten-color/',
     title: 'Lighten Color - Free Online Color Tool | ColorKits',
-    description: 'Use this free online lighten color tool for developers and designers.',
+    description: 'Lighten any color by a specified percentage amount.',
   },
   twitter: {
     title: 'Lighten Color - Free Online Color Tool | ColorKits',
-    description: 'Use this free online lighten color tool for developers and designers.',
+    description: 'Lighten any color by a specified percentage amount.',
   },
 }
 

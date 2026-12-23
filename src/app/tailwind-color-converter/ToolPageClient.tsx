@@ -6,6 +6,6 @@ const example = 'slate-500'
 
 export default function ToolPageClient() {
   return (
-    <ColorConverterTool title="Tailwind Color Converter" description="Tailwind Color Converter. Free online color converter tool for developers." convertFn={cssColorConverter} exampleInput={example} />
+    <ColorConverterTool title="Tailwind Color Converter" description="Convert between Tailwind CSS color names and their hex values." convertFn={cssColorConverter} exampleInput={example} />
   )
 }

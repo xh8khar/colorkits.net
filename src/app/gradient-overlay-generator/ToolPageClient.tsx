@@ -3,6 +3,6 @@ import GradientGeneratorTool from '@/components/tools/GradientGeneratorTool'
 
 export default function ToolPageClient() {
   return (
-    <GradientGeneratorTool title="Gradient Overlay Generator" description="Gradient Overlay Generator. Free online color tool for developers and designers." gradientType="overlay" />
+    <GradientGeneratorTool title="Gradient Overlay Generator" description="Generate and explore gradient overlay generator for your design projects." gradientType="overlay" />
   )
 }

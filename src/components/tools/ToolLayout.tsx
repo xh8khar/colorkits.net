@@ -1,14 +1,11 @@
 'use client'
 
 import { useState, useCallback, useEffect, useRef, useMemo } from 'react'
-import { usePathname } from 'next/navigation'
 import { Button } from '@/components/ui/Button'
 import { useToast } from '@/components/ui/Toast'
 import InputPanel from './InputPanel'
 import OutputPanel from './OutputPanel'
-import ContentSections from './ContentSections'
 
-import { SITE_URL } from '@/lib/site'
 const MAX_HISTORY = 20
 
 interface HistoryEntry { input: string; output: string; timestamp: number }
@@ -63,6 +60,7 @@ export default function ToolLayout({
   useEffect(() => {
     const slug = toolSlug || window.location.pathname.replace(/^\//, '')
     slugRef.current = slug
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setHistory(loadHistory(slug))
   }, [toolSlug])
 
@@ -95,7 +93,7 @@ export default function ToolLayout({
       }
       m = t.match(/^hsla?\(([\d.]+),\s*([\d.]+)%,\s*([\d.]+)%/)
       if (m) {
-        let h = parseFloat(m[1]), s = parseFloat(m[2]) / 100, l = parseFloat(m[3]) / 100
+        const h = parseFloat(m[1]), s = parseFloat(m[2]) / 100, l = parseFloat(m[3]) / 100
         const c = (1 - Math.abs(2 * l - 1)) * s, x = c * (1 - Math.abs((h / 60) % 2 - 1)), m2 = l - c / 2
         let r = 0, g = 0, b_ = 0
         if (h < 60) { r = c; g = x } else if (h < 120) { r = x; g = c } else if (h < 180) { g = c; b_ = x } else if (h < 240) { g = x; b_ = c } else if (h < 300) { r = x; b_ = c } else { r = c; b_ = x }
@@ -103,7 +101,7 @@ export default function ToolLayout({
       }
       m = t.match(/^hsva?\(([\d.]+),\s*([\d.]+)%,\s*([\d.]+)%/)
       if (m) {
-        let h = parseFloat(m[1]), s = parseFloat(m[2]) / 100, v = parseFloat(m[3]) / 100
+        const h = parseFloat(m[1]), s = parseFloat(m[2]) / 100, v = parseFloat(m[3]) / 100
         const c = v * s, x = c * (1 - Math.abs((h / 60) % 2 - 1)), m2 = v - c
         let r = 0, g = 0, b_ = 0
         if (h < 60) { r = c; g = x } else if (h < 120) { r = x; g = c } else if (h < 180) { g = c; b_ = x } else if (h < 240) { g = x; b_ = c } else if (h < 300) { r = x; b_ = c } else { r = c; b_ = x }
@@ -111,11 +109,11 @@ export default function ToolLayout({
       }
       m = t.match(/^hwba?\(([\d.]+),\s*([\d.]+)%,\s*([\d.]+)%/)
       if (m) {
-        let h = parseFloat(m[1]), w = parseFloat(m[2]) / 100, b_ = parseFloat(m[3]) / 100
-        const ratio = 1 - b_, x = ratio === 0 ? 0 : w / ratio
+        const h = parseFloat(m[1]), w = parseFloat(m[2]) / 100, b_ = parseFloat(m[3]) / 100
+        const ratio = 1 - b_
         let r = 0, g = 0, bb = 0
         if (ratio === 0) { r = 1 - w; g = 1 - w; bb = 1 - w } else {
-          const c = ratio, s2 = x === 1 ? 0 : 1 - x, m2 = 1 - ratio
+          const c = ratio, m2 = 1 - ratio
           const x2 = c * (1 - Math.abs((h / 60) % 2 - 1))
           if (h < 60) { r = c; g = x2 } else if (h < 120) { r = x2; g = c } else if (h < 180) { g = c; bb = x2 } else if (h < 240) { g = x2; bb = c } else if (h < 300) { r = x2; bb = c } else { r = c; bb = x2 }
           r = r + m2; g = g + m2; bb = bb + m2
@@ -184,8 +182,6 @@ export default function ToolLayout({
       </div>
 
       {children}
-
-      <ContentSections />
     </div>
   )
 }

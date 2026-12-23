@@ -6,6 +6,6 @@ const example = 'rgb(255, 0, 68)'
 
 export default function ToolPageClient() {
   return (
-    <ColorConverterTool title="RGB to HSL" description="RGB to HSL. Free online color converter tool for developers." convertFn={rgbToHsl} exampleInput={example} colorPreview="#ff0044" />
+    <ColorConverterTool title="RGB to HSL" description="Convert RGB color values to HSL (Hue, Saturation, Lightness) format instantly." convertFn={rgbToHsl} exampleInput={example} colorPreview="#ff0044" />
   )
 }

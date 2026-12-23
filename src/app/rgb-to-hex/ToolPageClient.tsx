@@ -6,6 +6,6 @@ const example = 'rgb(255, 0, 68)'
 
 export default function ToolPageClient() {
   return (
-    <ColorConverterTool title="RGB to HEX" description="RGB to HEX. Free online color converter tool for developers." convertFn={rgbToHex} exampleInput={example} colorPreview="#ff0044" />
+    <ColorConverterTool title="RGB to HEX" description="Convert RGB color values to HEX codes instantly." convertFn={rgbToHex} exampleInput={example} colorPreview="#ff0044" />
   )
 }

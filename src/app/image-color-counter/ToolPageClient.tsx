@@ -3,6 +3,6 @@ import ImageColorTool from '@/components/tools/ImageColorTool'
 
 export default function ToolPageClient() {
   return (
-    <ImageColorTool title="Image Color Counter" description="Image Color Counter. Free online color tool for developers and designers." toolType="color-counter" />
+    <ImageColorTool title="Image Color Counter" description="Analyze and detect colors in images and designs." toolType="color-counter" />
   )
 }

@@ -2,10 +2,12 @@ import type { Metadata } from 'next'
 import ToolPageClient from './ToolPageClient'
 
 export const metadata: Metadata = {
-  title: 'Brand Colors Database - Free Online Color Tool | ColorKits',
+  title: 'Brand Colors Database - Free Online Color Tool',
   description: 'Browse and explore brand colors database for your design projects. Free online brand colors database reference tool for designers and developers. Find colors with search, filter, and copy-ready color values.',
+  alternates: { canonical: '/brand-colors-database/' },
   keywords: ['brand colors database', 'brand colors database reference', 'brand colors database library', 'brand colors database online', 'color reference'],
   openGraph: {
+    url: 'https://www.colorkits.net/brand-colors-database/',
     title: 'Brand Colors Database - Free Online Color Tool | ColorKits',
     description: 'Browse and explore brand colors database for your design projects.',
   },

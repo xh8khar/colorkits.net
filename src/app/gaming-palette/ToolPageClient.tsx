@@ -3,6 +3,6 @@ import PaletteGeneratorTool from '@/components/tools/PaletteGeneratorTool'
 
 export default function ToolPageClient() {
   return (
-    <PaletteGeneratorTool title="Gaming Palette" description="Gaming Palette. Free online color tool for developers and designers." paletteType="gaming" />
+    <PaletteGeneratorTool title="Gaming Palette" description="Generate energetic gaming color palettes for immersive experiences." paletteType="gaming" />
   )
 }

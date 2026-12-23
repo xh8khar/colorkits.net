@@ -3,6 +3,6 @@ import ColorReferenceTool from '@/components/tools/ColorReferenceTool'
 
 export default function ToolPageClient() {
   return (
-    <ColorReferenceTool title="CSS Color Names Search" description="CSS Color Names Search. Free online color tool for developers and designers." referenceType="css-search" />
+    <ColorReferenceTool title="CSS Color Names Search" description="Find the name of any color by its HEX or RGB value." referenceType="css-search" />
   )
 }

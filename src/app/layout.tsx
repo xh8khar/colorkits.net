@@ -18,7 +18,6 @@ export const metadata: Metadata = {
     follow: true,
     googleBot: { index: true, follow: true, 'max-snippet': -1, 'max-image-preview': 'large', 'max-video-preview': -1 },
   },
-  alternates: { canonical: SITE_URL },
   openGraph: {
     type: 'website',
     locale: 'en_US',
@@ -26,11 +25,13 @@ export const metadata: Metadata = {
     siteName: 'ColorKits',
     title: 'ColorKits — Free Online Color Tools for Developers',
     description: 'Free online color tools: converter, palette generator, contrast checker.',
+    images: ['/og-image.svg'],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'ColorKits — Free Online Color Tools',
     description: 'Free online color tools: converter, palette generator, contrast checker.',
+    images: ['/og-image.svg'],
   },
   icons: {
     icon: { url: '/favicon.svg', type: 'image/svg+xml' },

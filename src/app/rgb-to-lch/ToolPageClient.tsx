@@ -6,6 +6,6 @@ const example = 'rgb(255, 0, 68)'
 
 export default function ToolPageClient() {
   return (
-    <ColorConverterTool title="RGB to LCH" description="RGB to LCH. Free online color converter tool for developers." convertFn={rgbToLch} exampleInput={example} colorPreview="#ff0044" />
+    <ColorConverterTool title="RGB to LCH" description="Convert RGB color values to LCH (Lightness, Chroma, Hue) format instantly." convertFn={rgbToLch} exampleInput={example} colorPreview="#ff0044" />
   )
 }

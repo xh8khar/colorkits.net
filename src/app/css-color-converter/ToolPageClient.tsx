@@ -6,6 +6,6 @@ const example = '#ff0044'
 
 export default function ToolPageClient() {
   return (
-    <ColorConverterTool title="CSS Color Converter" description="CSS Color Converter. Free online color converter tool for developers." convertFn={cssColorConverter} exampleInput={example} colorPreview="#ff0044" />
+    <ColorConverterTool title="CSS Color Converter" description="Convert between all CSS color formats including named colors and functions." convertFn={cssColorConverter} exampleInput={example} colorPreview="#ff0044" />
   )
 }

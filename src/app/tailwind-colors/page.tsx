@@ -2,10 +2,12 @@ import type { Metadata } from 'next'
 import ToolPageClient from './ToolPageClient'
 
 export const metadata: Metadata = {
-  title: 'Tailwind CSS Colors Reference - Free Online Color Tool | ColorKits',
+  title: 'Tailwind CSS Colors Reference - Free Online Color Tool',
   description: 'Browse and explore tailwind css colors reference for your design projects. Free online reference tool for designers and developers. Find and copy exact brand color values with HEX, RGB, and HSL codes.',
+  alternates: { canonical: '/tailwind-colors/' },
   keywords: ['tailwind colors', 'tailwind colors tool', 'tailwind colors online', 'tailwind colors color tool'],
   openGraph: {
+    url: 'https://www.colorkits.net/tailwind-colors/',
     title: 'Tailwind CSS Colors Reference - Free Online Color Tool | ColorKits',
     description: 'Browse and explore tailwind css colors reference for your design projects.',
   },

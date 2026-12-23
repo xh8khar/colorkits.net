@@ -2,16 +2,18 @@ import type { Metadata } from 'next'
 import ToolPageClient from './ToolPageClient'
 
 export const metadata: Metadata = {
-  title: 'Color Equalizer - Free Online Color Tool | ColorKits',
-  description: 'Use this free online color equalizer tool for developers and designers. Convert, generate, and analyze colors with real-time preview and export features. Perfect for web design and development projects.',
+  title: 'Color Equalizer - Free Online Color Tool',
+  description: 'Fine-tune individual color channels with an equalizer interface. Free browser-based tool — instant results, no sign-up, nothing uploaded.',
+  alternates: { canonical: '/color-equalizer/' },
   keywords: ['color equalizer', 'color equalizer tool', 'color equalizer online', 'color equalizer color tool'],
   openGraph: {
+    url: 'https://www.colorkits.net/color-equalizer/',
     title: 'Color Equalizer - Free Online Color Tool | ColorKits',
-    description: 'Use this free online color equalizer tool for developers and designers.',
+    description: 'Fine-tune individual color channels with an equalizer interface.',
   },
   twitter: {
     title: 'Color Equalizer - Free Online Color Tool | ColorKits',
-    description: 'Use this free online color equalizer tool for developers and designers.',
+    description: 'Fine-tune individual color channels with an equalizer interface.',
   },
 }
 

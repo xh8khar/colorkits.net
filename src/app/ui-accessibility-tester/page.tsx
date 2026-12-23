@@ -2,10 +2,12 @@ import type { Metadata } from 'next'
 import ToolPageClient from './ToolPageClient'
 
 export const metadata: Metadata = {
-  title: 'UI Accessibility Tester - Free Online Color Tool | ColorKits',
+  title: 'UI Accessibility Tester - Free Online Color Tool',
   description: 'Check color contrast against WCAG accessibility standards. Free online ui accessibility tester for web developers and designers. Ensure your designs meet WCAG 2.2 AA and AAA requirements with detailed pass/fail analysis.',
+  alternates: { canonical: '/ui-accessibility-tester/' },
   keywords: ['ui accessibility tester', 'ui accessibility tester tool', 'web accessibility contrast', 'wcag 2.2 compliance', 'accessibility checker'],
   openGraph: {
+    url: 'https://www.colorkits.net/ui-accessibility-tester/',
     title: 'UI Accessibility Tester - Free Online Color Tool | ColorKits',
     description: 'Check color contrast against WCAG accessibility standards.',
   },

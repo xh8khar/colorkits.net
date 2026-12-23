@@ -2,10 +2,12 @@ import type { Metadata } from 'next'
 import ToolPageClient from './ToolPageClient'
 
 export const metadata: Metadata = {
-  title: 'HTML Named Colors Reference - Free Online Color Tool | ColorKits',
+  title: 'HTML Named Colors Reference - Free Online Color Tool',
   description: 'Browse and explore html named colors reference for your design projects. Free online reference tool for designers and developers. Find and copy exact brand color values with HEX, RGB, and HSL codes.',
+  alternates: { canonical: '/html-named-colors/' },
   keywords: ['html named colors', 'html named colors tool', 'html named colors online', 'html named colors color tool'],
   openGraph: {
+    url: 'https://www.colorkits.net/html-named-colors/',
     title: 'HTML Named Colors Reference - Free Online Color Tool | ColorKits',
     description: 'Browse and explore html named colors reference for your design projects.',
   },

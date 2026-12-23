@@ -2,16 +2,18 @@ import type { Metadata } from 'next'
 import ToolPageClient from './ToolPageClient'
 
 export const metadata: Metadata = {
-  title: 'Mobile App Palette - Free Online Color Tool | ColorKits',
-  description: 'Use this free online mobile app palette tool for developers and designers. Convert, generate, and analyze colors with real-time preview and export features. Perfect for web design and development projects.',
+  title: 'Mobile App Palette - Free Online Color Tool',
+  description: 'Create mobile-optimized color palettes for iOS and Android apps. Free browser-based tool — instant results, no sign-up, nothing uploaded.',
+  alternates: { canonical: '/mobile-app-palette/' },
   keywords: ['mobile app palette', 'mobile app palette tool', 'mobile app palette online', 'mobile app palette color tool'],
   openGraph: {
+    url: 'https://www.colorkits.net/mobile-app-palette/',
     title: 'Mobile App Palette - Free Online Color Tool | ColorKits',
-    description: 'Use this free online mobile app palette tool for developers and designers.',
+    description: 'Create mobile-optimized color palettes for iOS and Android apps.',
   },
   twitter: {
     title: 'Mobile App Palette - Free Online Color Tool | ColorKits',
-    description: 'Use this free online mobile app palette tool for developers and designers.',
+    description: 'Create mobile-optimized color palettes for iOS and Android apps.',
   },
 }
 

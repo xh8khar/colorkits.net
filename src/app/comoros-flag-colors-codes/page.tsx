@@ -1,0 +1,82 @@
+import type { Metadata } from 'next'
+import CountryFlagPage from '@/components/tools/CountryFlagPage'
+import { getFlagCountry, getRelatedFlags } from '@/lib/flagSlugs'
+import { buildFlagColorCodes, buildFlagFaq } from '@/lib/flagColors'
+import { SITE_URL } from '@/lib/site'
+
+const country = getFlagCountry('comoros')!
+
+export const metadata: Metadata = {
+  title: "Comoros Flag Colors & Codes — HEX, RGB, HSL, CMYK",
+  description: "Comoros flag colors and color codes: #3d8e33, #ffc61e, #3a75c4, #ffffff, #ce1126. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  alternates: { canonical: '/comoros-flag-colors-codes/' },
+  keywords: ["comoros flag colors","comoros flag color codes","comoros flag hex","comoros flag rgb","flag colors","flag color codes"],
+  openGraph: {
+    title: "Comoros Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
+    description: "Comoros flag colors and color codes: #3d8e33, #ffc61e, #3a75c4, #ffffff, #ce1126. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+    url: `${SITE_URL}/comoros-flag-colors-codes/`,
+    type: 'article',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: "Comoros Flag Colors & Codes — HEX, RGB, HSL | ColorKits",
+    description: "Comoros flag colors and color codes: #3d8e33, #ffc61e, #3a75c4, #ffffff, #ce1126. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+  },
+}
+
+export default function Page() {
+  const related = getRelatedFlags('comoros')
+  const codes = buildFlagColorCodes(country)
+  const faq = buildFlagFaq(country, codes)
+  const pageUrl = `${SITE_URL}/comoros-flag-colors-codes/`
+
+  const jsonLd = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'WebPage',
+      name: "Comoros Flag Colors & Codes — HEX, RGB, HSL, CMYK",
+      description: "Comoros flag colors and color codes: #3d8e33, #ffc61e, #3a75c4, #ffffff, #ce1126. HEX, RGB, HSL, CMYK and HSV values, flag image color picker, and CSS variables.",
+      url: pageUrl,
+      about: {
+        '@type': 'Thing',
+        name: `Flag of Comoros`,
+      },
+      isPartOf: {
+        '@type': 'WebSite',
+        name: 'ColorKits',
+        url: `${SITE_URL}/`,
+      },
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+        { '@type': 'ListItem', position: 2, name: 'Country Flag Colors', item: `${SITE_URL}/country-flag-colors/` },
+        { '@type': 'ListItem', position: 3, name: "Comoros Flag Colors & Codes", item: pageUrl },
+      ],
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: faq.map(item => ({
+        '@type': 'Question',
+        name: item.q,
+        acceptedAnswer: { '@type': 'Answer', text: item.a },
+      })),
+    },
+  ]
+
+  return (
+    <>
+      <CountryFlagPage country={country} related={related} />
+      {jsonLd.map((block, i) => (
+        <script
+          key={i}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(block) }}
+        />
+      ))}
+    </>
+  )
+}

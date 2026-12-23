@@ -3,6 +3,6 @@ import ColorAdjusterTool from '@/components/tools/ColorAdjusterTool'
 
 export default function ToolPageClient() {
   return (
-    <ColorAdjusterTool title="Color Harmonizer" description="Color Harmonizer. Free online color tool for developers and designers." adjustmentType="harmonizer" />
+    <ColorAdjusterTool title="Color Harmonizer" description="Automatically adjust colors to create harmonious combinations." adjustmentType="harmonizer" />
   )
 }

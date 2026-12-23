@@ -2,10 +2,12 @@ import type { Metadata } from 'next'
 import ToolPageClient from './ToolPageClient'
 
 export const metadata: Metadata = {
-  title: 'HSL Color Picker - Free Online Color Tool | ColorKits',
+  title: 'HSL Color Picker - Free Online Color Tool',
   description: 'Pick HSL colors with an interactive color picker. Free online HSL color picker for web developers and designers. Select colors visually and get hsl() values with real-time preview.',
+  alternates: { canonical: '/hsl-color-picker/' },
   keywords: ['hsl color picker', 'hsl color picker tool', 'hsl color picker online', 'hsl color picker color tool'],
   openGraph: {
+    url: 'https://www.colorkits.net/hsl-color-picker/',
     title: 'HSL Color Picker - Free Online Color Tool | ColorKits',
     description: 'Pick HSL colors with an interactive color picker.',
   },

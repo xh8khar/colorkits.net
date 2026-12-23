@@ -3,6 +3,6 @@ import PaletteGeneratorTool from '@/components/tools/PaletteGeneratorTool'
 
 export default function ToolPageClient() {
   return (
-    <PaletteGeneratorTool title="AI Palette Generator" description="AI Palette Generator. Free online color tool for developers and designers." paletteType="ai" />
+    <PaletteGeneratorTool title="AI Palette Generator" description="Generate ai palette for your design projects." paletteType="ai" />
   )
 }
