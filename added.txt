@@ -1,0 +1,94 @@
+ColorKits — New Team Colors & Company Logo Data (2026-12-24)
+
+TEAM COLORS ADDED TO "TEAMS & FLAGS"
+------------------------------------
+Added full interactive hub pages, dedicated color-code detail pages, local logo
+assets, extracted color palettes, FAQs, sitemaps, and navigation entries for:
+
+1. NBA Team Colors
+   - 30 teams (all NBA teams)
+   - Hub: /nba-team-colors/
+   - Detail pages: /<team>-nba-color-codes/
+   - Logos: public/nba-team-logos/
+   - Data: NBA_TEAMS in src/lib/leagueTeamData.ts
+
+2. NFL Team Colors
+   - 32 teams (all NFL teams)
+   - Hub: /nfl-team-colors/
+   - Detail pages: /<team>-nfl-color-codes/
+   - Logos: public/nfl-team-logos/
+   - Data: NFL_TEAMS in src/lib/leagueTeamData.ts
+
+3. NHL Team Colors
+   - 32 teams (all NHL teams)
+   - Hub: /nhl-team-colors/
+   - Detail pages: /<team>-nhl-color-codes/
+   - Logos: public/nhl-team-logos/
+   - Data: NHL_TEAMS in src/lib/leagueTeamData.ts
+
+4. College Football Team Colors
+   - 138 FBS teams from ESPN college football standings
+   - Hub: /college-football-team-colors/
+   - Detail pages: /<team>-college-football-color-codes/
+   - Logos: public/college-football-team-logos/
+   - Manifest: public/college-football-team-logos/teams.json
+   - Data: COLLEGE_FOOTBALL_TEAMS in src/lib/leagueTeamData.ts
+
+5. College Basketball Team Colors
+   - 365 men's college basketball teams from ESPN standings
+   - Hub: /college-basketball-team-colors/
+   - Detail pages: /<team>-college-basketball-color-codes/
+   - Logos: public/mens-college-basketball-team-logos/
+   - Manifest: public/mens-college-basketball-team-logos/teams.json
+   - Data: COLLEGE_BASKETBALL_TEAMS in src/lib/leagueTeamData.ts
+
+Total new league teams: 597
+Total team detail pages now: 5,209 (4,214 football + 216 cricket + 597 league)
+
+COMPANY LOGOS ADDED TO DATA
+---------------------------
+Downloaded 300 company logos from CompaniesMarketCap pages 1–3:
+- https://companiesmarketcap.com/page/1/
+- https://companiesmarketcap.com/page/2/
+- https://companiesmarketcap.com/page/3/
+- Files: public/company-logos/<company-slug>.png (300 PNG files)
+- Manifest: public/company-logos/companies.json (rank, ticker, name, slug, file, logo, source)
+- Data: src/lib/companyData.ts with COMPANY_LOGOS (rank, ticker, name, slug, local logo path, extracted colors)
+- Companies are available in data only; no company-specific pages/navigation links were added.
+
+NEW FILES
+---------
+- scripts/build-league-team-data.js
+- scripts/fetch-company-logos.js
+- src/lib/leagueTeamData.ts
+- src/lib/teamSports.ts
+- src/lib/companyData.ts
+- src/app/nfl-team-colors/page.tsx
+- src/app/nhl-team-colors/page.tsx
+- src/app/college-football-team-colors/page.tsx
+- src/app/college-basketball-team-colors/page.tsx
+- public/college-football-team-logos/ (138 PNGs + teams.json)
+- public/mens-college-basketball-team-logos/ (365 PNGs + teams.json)
+- public/company-logos/ (300 PNGs + companies.json)
+- added.txt
+
+UPDATED FILES
+-------------
+- src/app/nba-team-colors/page.tsx — replaced generic reference tool with new team color explorer hub
+- src/app/nba-team-colors/ToolPageClient.tsx — removed (obsolete generic NBA client page)
+- src/app/[team]/page.tsx — now resolves all 7 team sports and 5,209 detail routes
+- src/components/tools/TeamColorExplorer.tsx — now generic for football, cricket, NBA, NFL, NHL, college football, college basketball
+- src/components/tools/TeamColorPage.tsx — now generic for all team sports
+- src/lib/teamColors.ts — now accepts any team record with colors
+- src/lib/navigation.ts — added NFL, NHL, college football, college basketball and updated NBA entry
+- config/navigation.json — added all five team hub links to Reference navigation
+- src/components/layout/Sidebar.tsx — added all five team hub shortcuts under Teams & Flags
+- src/app/sitemap.ts — includes ALL_LEAGUE_TEAMS detail pages
+- scripts/prune-export.js — includes leagueTeamData.ts team slugs for export pruning
+
+VERIFICATION
+------------
+- npx tsc --noEmit: passed
+- 597 league logo references checked, 0 missing
+- 300 company logo references checked, 0 missing
+- Navigation/sidebar/config/sitemap wiring verified for all 5 team hubs
