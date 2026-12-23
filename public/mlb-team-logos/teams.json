@@ -1,0 +1,302 @@
+[
+  {
+    "league": "MLB",
+    "rank": 1,
+    "espn_id": "29",
+    "abbreviation": "ARI",
+    "name": "Arizona Diamondbacks",
+    "slug": "arizona-diamondbacks",
+    "file": "Arizona Diamondbacks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/mlb/500/ari.png"
+  },
+  {
+    "league": "MLB",
+    "rank": 2,
+    "espn_id": "11",
+    "abbreviation": "ATH",
+    "name": "Athletics",
+    "slug": "athletics",
+    "file": "Athletics.png",
+    "source": "https://a.espncdn.com/i/teamlogos/mlb/500/ath.png"
+  },
+  {
+    "league": "MLB",
+    "rank": 3,
+    "espn_id": "15",
+    "abbreviation": "ATL",
+    "name": "Atlanta Braves",
+    "slug": "atlanta-braves",
+    "file": "Atlanta Braves.png",
+    "source": "https://a.espncdn.com/i/teamlogos/mlb/500/atl.png"
+  },
+  {
+    "league": "MLB",
+    "rank": 4,
+    "espn_id": "1",
+    "abbreviation": "BAL",
+    "name": "Baltimore Orioles",
+    "slug": "baltimore-orioles",
+    "file": "Baltimore Orioles.png",
+    "source": "https://a.espncdn.com/i/teamlogos/mlb/500/bal.png"
+  },
+  {
+    "league": "MLB",
+    "rank": 5,
+    "espn_id": "2",
+    "abbreviation": "BOS",
+    "name": "Boston Red Sox",
+    "slug": "boston-red-sox",
+    "file": "Boston Red Sox.png",
+    "source": "https://a.espncdn.com/i/teamlogos/mlb/500/bos.png"
+  },
+  {
+    "league": "MLB",
+    "rank": 6,
+    "espn_id": "16",
+    "abbreviation": "CHC",
+    "name": "Chicago Cubs",
+    "slug": "chicago-cubs",
+    "file": "Chicago Cubs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/mlb/500/chc.png"
+  },
+  {
+    "league": "MLB",
+    "rank": 7,
+    "espn_id": "4",
+    "abbreviation": "CHW",
+    "name": "Chicago White Sox",
+    "slug": "chicago-white-sox",
+    "file": "Chicago White Sox.png",
+    "source": "https://a.espncdn.com/i/teamlogos/mlb/500/chw.png"
+  },
+  {
+    "league": "MLB",
+    "rank": 8,
+    "espn_id": "17",
+    "abbreviation": "CIN",
+    "name": "Cincinnati Reds",
+    "slug": "cincinnati-reds",
+    "file": "Cincinnati Reds.png",
+    "source": "https://a.espncdn.com/i/teamlogos/mlb/500/cin.png"
+  },
+  {
+    "league": "MLB",
+    "rank": 9,
+    "espn_id": "5",
+    "abbreviation": "CLE",
+    "name": "Cleveland Guardians",
+    "slug": "cleveland-guardians",
+    "file": "Cleveland Guardians.png",
+    "source": "https://a.espncdn.com/i/teamlogos/mlb/500/cle.png"
+  },
+  {
+    "league": "MLB",
+    "rank": 10,
+    "espn_id": "27",
+    "abbreviation": "COL",
+    "name": "Colorado Rockies",
+    "slug": "colorado-rockies",
+    "file": "Colorado Rockies.png",
+    "source": "https://a.espncdn.com/i/teamlogos/mlb/500/col.png"
+  },
+  {
+    "league": "MLB",
+    "rank": 11,
+    "espn_id": "6",
+    "abbreviation": "DET",
+    "name": "Detroit Tigers",
+    "slug": "detroit-tigers",
+    "file": "Detroit Tigers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/mlb/500/det.png"
+  },
+  {
+    "league": "MLB",
+    "rank": 12,
+    "espn_id": "18",
+    "abbreviation": "HOU",
+    "name": "Houston Astros",
+    "slug": "houston-astros",
+    "file": "Houston Astros.png",
+    "source": "https://a.espncdn.com/i/teamlogos/mlb/500/hou.png"
+  },
+  {
+    "league": "MLB",
+    "rank": 13,
+    "espn_id": "7",
+    "abbreviation": "KC",
+    "name": "Kansas City Royals",
+    "slug": "kansas-city-royals",
+    "file": "Kansas City Royals.png",
+    "source": "https://a.espncdn.com/i/teamlogos/mlb/500/kc.png"
+  },
+  {
+    "league": "MLB",
+    "rank": 14,
+    "espn_id": "3",
+    "abbreviation": "LAA",
+    "name": "Los Angeles Angels",
+    "slug": "los-angeles-angels",
+    "file": "Los Angeles Angels.png",
+    "source": "https://a.espncdn.com/i/teamlogos/mlb/500/laa.png"
+  },
+  {
+    "league": "MLB",
+    "rank": 15,
+    "espn_id": "19",
+    "abbreviation": "LAD",
+    "name": "Los Angeles Dodgers",
+    "slug": "los-angeles-dodgers",
+    "file": "Los Angeles Dodgers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/mlb/500/lad.png"
+  },
+  {
+    "league": "MLB",
+    "rank": 16,
+    "espn_id": "28",
+    "abbreviation": "MIA",
+    "name": "Miami Marlins",
+    "slug": "miami-marlins",
+    "file": "Miami Marlins.png",
+    "source": "https://a.espncdn.com/i/teamlogos/mlb/500/mia.png"
+  },
+  {
+    "league": "MLB",
+    "rank": 17,
+    "espn_id": "8",
+    "abbreviation": "MIL",
+    "name": "Milwaukee Brewers",
+    "slug": "milwaukee-brewers",
+    "file": "Milwaukee Brewers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/mlb/500/mil.png"
+  },
+  {
+    "league": "MLB",
+    "rank": 18,
+    "espn_id": "9",
+    "abbreviation": "MIN",
+    "name": "Minnesota Twins",
+    "slug": "minnesota-twins",
+    "file": "Minnesota Twins.png",
+    "source": "https://a.espncdn.com/i/teamlogos/mlb/500/min.png"
+  },
+  {
+    "league": "MLB",
+    "rank": 19,
+    "espn_id": "21",
+    "abbreviation": "NYM",
+    "name": "New York Mets",
+    "slug": "new-york-mets",
+    "file": "New York Mets.png",
+    "source": "https://a.espncdn.com/i/teamlogos/mlb/500/nym.png"
+  },
+  {
+    "league": "MLB",
+    "rank": 20,
+    "espn_id": "10",
+    "abbreviation": "NYY",
+    "name": "New York Yankees",
+    "slug": "new-york-yankees",
+    "file": "New York Yankees.png",
+    "source": "https://a.espncdn.com/i/teamlogos/mlb/500/nyy.png"
+  },
+  {
+    "league": "MLB",
+    "rank": 21,
+    "espn_id": "22",
+    "abbreviation": "PHI",
+    "name": "Philadelphia Phillies",
+    "slug": "philadelphia-phillies",
+    "file": "Philadelphia Phillies.png",
+    "source": "https://a.espncdn.com/i/teamlogos/mlb/500/phi.png"
+  },
+  {
+    "league": "MLB",
+    "rank": 22,
+    "espn_id": "23",
+    "abbreviation": "PIT",
+    "name": "Pittsburgh Pirates",
+    "slug": "pittsburgh-pirates",
+    "file": "Pittsburgh Pirates.png",
+    "source": "https://a.espncdn.com/i/teamlogos/mlb/500/pit.png"
+  },
+  {
+    "league": "MLB",
+    "rank": 23,
+    "espn_id": "25",
+    "abbreviation": "SD",
+    "name": "San Diego Padres",
+    "slug": "san-diego-padres",
+    "file": "San Diego Padres.png",
+    "source": "https://a.espncdn.com/i/teamlogos/mlb/500/sd.png"
+  },
+  {
+    "league": "MLB",
+    "rank": 24,
+    "espn_id": "26",
+    "abbreviation": "SF",
+    "name": "San Francisco Giants",
+    "slug": "san-francisco-giants",
+    "file": "San Francisco Giants.png",
+    "source": "https://a.espncdn.com/i/teamlogos/mlb/500/sf.png"
+  },
+  {
+    "league": "MLB",
+    "rank": 25,
+    "espn_id": "12",
+    "abbreviation": "SEA",
+    "name": "Seattle Mariners",
+    "slug": "seattle-mariners",
+    "file": "Seattle Mariners.png",
+    "source": "https://a.espncdn.com/i/teamlogos/mlb/500/sea.png"
+  },
+  {
+    "league": "MLB",
+    "rank": 26,
+    "espn_id": "24",
+    "abbreviation": "STL",
+    "name": "St. Louis Cardinals",
+    "slug": "st-louis-cardinals",
+    "file": "St. Louis Cardinals.png",
+    "source": "https://a.espncdn.com/i/teamlogos/mlb/500/stl.png"
+  },
+  {
+    "league": "MLB",
+    "rank": 27,
+    "espn_id": "30",
+    "abbreviation": "TB",
+    "name": "Tampa Bay Rays",
+    "slug": "tampa-bay-rays",
+    "file": "Tampa Bay Rays.png",
+    "source": "https://a.espncdn.com/i/teamlogos/mlb/500/tb.png"
+  },
+  {
+    "league": "MLB",
+    "rank": 28,
+    "espn_id": "13",
+    "abbreviation": "TEX",
+    "name": "Texas Rangers",
+    "slug": "texas-rangers",
+    "file": "Texas Rangers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/mlb/500/tex.png"
+  },
+  {
+    "league": "MLB",
+    "rank": 29,
+    "espn_id": "14",
+    "abbreviation": "TOR",
+    "name": "Toronto Blue Jays",
+    "slug": "toronto-blue-jays",
+    "file": "Toronto Blue Jays.png",
+    "source": "https://a.espncdn.com/i/teamlogos/mlb/500/tor.png"
+  },
+  {
+    "league": "MLB",
+    "rank": 30,
+    "espn_id": "20",
+    "abbreviation": "WSH",
+    "name": "Washington Nationals",
+    "slug": "washington-nationals",
+    "file": "Washington Nationals.png",
+    "source": "https://a.espncdn.com/i/teamlogos/mlb/500/wsh.png"
+  }
+]

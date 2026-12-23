@@ -2,6 +2,7 @@
 
 import { useState, useCallback, useMemo } from 'react'
 import ConverterWorkspace from './ConverterWorkspace'
+import ColorPanelPicker from './ColorPanelPicker'
 import ToolContent from './ToolContent'
 import { getToolContent } from '@/lib/toolContent'
 import { usePathname } from 'next/navigation'
@@ -155,6 +156,7 @@ export default function ColorConverterTool(props: ColorConverterToolProps) {
           exampleInput={exampleInput}
           colorPreview={colorPreview}
           bidirectional={bidirectional}
+          toolId={toolId}
         />
       </ToolContent>
     )
@@ -194,6 +196,15 @@ export default function ColorConverterTool(props: ColorConverterToolProps) {
           className="w-full min-h-[160px] p-4 font-mono text-sm bg-transparent text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 resize-y focus:outline-none"
           spellCheck={false}
         />
+        <div className="border-t border-slate-200 dark:border-slate-700 p-3">
+          <ColorPanelPicker
+            onSelect={value => {
+              setInput(prev => (mode === 'batch' && prev.trim() ? `${prev.trim()}\n${value}` : value))
+              setDetectResult(null)
+              setDetectError('')
+            }}
+          />
+        </div>
       </div>
 
       <div className="flex flex-wrap items-center gap-3 mb-6">

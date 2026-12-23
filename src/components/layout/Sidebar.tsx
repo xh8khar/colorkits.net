@@ -260,6 +260,116 @@ export default function Sidebar({ mobileOpen, onMobileClose }: SidebarProps) {
                   College Basketball Team Colors
                 </Link>
                 <Link
+                  href="/mlb-team-colors/"
+                  onClick={onMobileClose}
+                  className={`block px-2 py-1.5 rounded-lg text-sm transition-colors ${
+                    pathname === '/mlb-team-colors' || pathname === '/mlb-team-colors/'
+                      ? 'bg-rose-50 dark:bg-rose-900/30 text-rose-600 dark:text-rose-400 font-medium'
+                      : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
+                  }`}
+                >
+                  MLB Team Colors
+                </Link>
+                <Link
+                  href="/mls-team-colors/"
+                  onClick={onMobileClose}
+                  className={`block px-2 py-1.5 rounded-lg text-sm transition-colors ${
+                    pathname === '/mls-team-colors' || pathname === '/mls-team-colors/'
+                      ? 'bg-rose-50 dark:bg-rose-900/30 text-rose-600 dark:text-rose-400 font-medium'
+                      : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
+                  }`}
+                >
+                  MLS Team Colors
+                </Link>
+                <Link
+                  href="/wnba-team-colors/"
+                  onClick={onMobileClose}
+                  className={`block px-2 py-1.5 rounded-lg text-sm transition-colors ${
+                    pathname === '/wnba-team-colors' || pathname === '/wnba-team-colors/'
+                      ? 'bg-rose-50 dark:bg-rose-900/30 text-rose-600 dark:text-rose-400 font-medium'
+                      : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
+                  }`}
+                >
+                  WNBA Team Colors
+                </Link>
+                <Link
+                  href="/nba-g-league-team-colors/"
+                  onClick={onMobileClose}
+                  className={`block px-2 py-1.5 rounded-lg text-sm transition-colors ${
+                    pathname === '/nba-g-league-team-colors' || pathname === '/nba-g-league-team-colors/'
+                      ? 'bg-rose-50 dark:bg-rose-900/30 text-rose-600 dark:text-rose-400 font-medium'
+                      : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
+                  }`}
+                >
+                  NBA G League Team Colors
+                </Link>
+                <Link
+                  href="/womens-college-basketball-team-colors/"
+                  onClick={onMobileClose}
+                  className={`block px-2 py-1.5 rounded-lg text-sm transition-colors ${
+                    pathname === '/womens-college-basketball-team-colors' || pathname === '/womens-college-basketball-team-colors/'
+                      ? 'bg-rose-50 dark:bg-rose-900/30 text-rose-600 dark:text-rose-400 font-medium'
+                      : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
+                  }`}
+                >
+                  Women’s College Basketball Team Colors
+                </Link>
+                <Link
+                  href="/college-baseball-team-colors/"
+                  onClick={onMobileClose}
+                  className={`block px-2 py-1.5 rounded-lg text-sm transition-colors ${
+                    pathname === '/college-baseball-team-colors' || pathname === '/college-baseball-team-colors/'
+                      ? 'bg-rose-50 dark:bg-rose-900/30 text-rose-600 dark:text-rose-400 font-medium'
+                      : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
+                  }`}
+                >
+                  College Baseball Team Colors
+                </Link>
+                <Link
+                  href="/mens-college-hockey-team-colors/"
+                  onClick={onMobileClose}
+                  className={`block px-2 py-1.5 rounded-lg text-sm transition-colors ${
+                    pathname === '/mens-college-hockey-team-colors' || pathname === '/mens-college-hockey-team-colors/'
+                      ? 'bg-rose-50 dark:bg-rose-900/30 text-rose-600 dark:text-rose-400 font-medium'
+                      : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
+                  }`}
+                >
+                  Men’s College Hockey Team Colors
+                </Link>
+                <Link
+                  href="/womens-college-hockey-team-colors/"
+                  onClick={onMobileClose}
+                  className={`block px-2 py-1.5 rounded-lg text-sm transition-colors ${
+                    pathname === '/womens-college-hockey-team-colors' || pathname === '/womens-college-hockey-team-colors/'
+                      ? 'bg-rose-50 dark:bg-rose-900/30 text-rose-600 dark:text-rose-400 font-medium'
+                      : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
+                  }`}
+                >
+                  Women’s College Hockey Team Colors
+                </Link>
+                <Link
+                  href="/womens-college-volleyball-team-colors/"
+                  onClick={onMobileClose}
+                  className={`block px-2 py-1.5 rounded-lg text-sm transition-colors ${
+                    pathname === '/womens-college-volleyball-team-colors' || pathname === '/womens-college-volleyball-team-colors/'
+                      ? 'bg-rose-50 dark:bg-rose-900/30 text-rose-600 dark:text-rose-400 font-medium'
+                      : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
+                  }`}
+                >
+                  Women’s College Volleyball Team Colors
+                </Link>
+                <Link
+                  href="/ufl-team-colors/"
+                  onClick={onMobileClose}
+                  className={`block px-2 py-1.5 rounded-lg text-sm transition-colors ${
+                    pathname === '/ufl-team-colors' || pathname === '/ufl-team-colors/'
+                      ? 'bg-rose-50 dark:bg-rose-900/30 text-rose-600 dark:text-rose-400 font-medium'
+                      : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
+                  }`}
+                >
+                  UFL Team Colors
+                </Link>
+                <Link
                   href="/company-logos/"
                   onClick={onMobileClose}
                   className={`block px-2 py-1.5 rounded-lg text-sm transition-colors ${

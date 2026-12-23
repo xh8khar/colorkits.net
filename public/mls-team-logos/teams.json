@@ -1,0 +1,302 @@
+[
+  {
+    "league": "MLS",
+    "rank": 1,
+    "espn_id": "18418",
+    "abbreviation": "ATL",
+    "name": "Atlanta United FC",
+    "slug": "atlanta-united-fc",
+    "file": "Atlanta United FC.png",
+    "source": "https://a.espncdn.com/i/teamlogos/soccer/500/18418.png"
+  },
+  {
+    "league": "MLS",
+    "rank": 2,
+    "espn_id": "20906",
+    "abbreviation": "ATX",
+    "name": "Austin FC",
+    "slug": "austin-fc",
+    "file": "Austin FC.png",
+    "source": "https://a.espncdn.com/i/teamlogos/soccer/500/20906.png"
+  },
+  {
+    "league": "MLS",
+    "rank": 3,
+    "espn_id": "9720",
+    "abbreviation": "MTL",
+    "name": "CF Montréal",
+    "slug": "cf-montreal",
+    "file": "CF Montréal.png",
+    "source": "https://a.espncdn.com/i/teamlogos/soccer/500/9720.png"
+  },
+  {
+    "league": "MLS",
+    "rank": 4,
+    "espn_id": "21300",
+    "abbreviation": "CLT",
+    "name": "Charlotte FC",
+    "slug": "charlotte-fc",
+    "file": "Charlotte FC.png",
+    "source": "https://a.espncdn.com/i/teamlogos/soccer/500/21300.png"
+  },
+  {
+    "league": "MLS",
+    "rank": 5,
+    "espn_id": "182",
+    "abbreviation": "CHI",
+    "name": "Chicago Fire FC",
+    "slug": "chicago-fire-fc",
+    "file": "Chicago Fire FC.png",
+    "source": "https://a.espncdn.com/i/teamlogos/soccer/500/182.png"
+  },
+  {
+    "league": "MLS",
+    "rank": 6,
+    "espn_id": "184",
+    "abbreviation": "COL",
+    "name": "Colorado Rapids",
+    "slug": "colorado-rapids",
+    "file": "Colorado Rapids.png",
+    "source": "https://a.espncdn.com/i/teamlogos/soccer/500/184.png"
+  },
+  {
+    "league": "MLS",
+    "rank": 7,
+    "espn_id": "183",
+    "abbreviation": "CLB",
+    "name": "Columbus Crew",
+    "slug": "columbus-crew",
+    "file": "Columbus Crew.png",
+    "source": "https://a.espncdn.com/i/teamlogos/soccer/500/183.png"
+  },
+  {
+    "league": "MLS",
+    "rank": 8,
+    "espn_id": "193",
+    "abbreviation": "DC",
+    "name": "D.C. United",
+    "slug": "d-c-united",
+    "file": "D.C. United.png",
+    "source": "https://a.espncdn.com/i/teamlogos/soccer/500/193.png"
+  },
+  {
+    "league": "MLS",
+    "rank": 9,
+    "espn_id": "18267",
+    "abbreviation": "CIN",
+    "name": "FC Cincinnati",
+    "slug": "fc-cincinnati",
+    "file": "FC Cincinnati.png",
+    "source": "https://a.espncdn.com/i/teamlogos/soccer/500/18267.png"
+  },
+  {
+    "league": "MLS",
+    "rank": 10,
+    "espn_id": "185",
+    "abbreviation": "DAL",
+    "name": "FC Dallas",
+    "slug": "fc-dallas",
+    "file": "FC Dallas.png",
+    "source": "https://a.espncdn.com/i/teamlogos/soccer/500/185.png"
+  },
+  {
+    "league": "MLS",
+    "rank": 11,
+    "espn_id": "6077",
+    "abbreviation": "HOU",
+    "name": "Houston Dynamo FC",
+    "slug": "houston-dynamo-fc",
+    "file": "Houston Dynamo FC.png",
+    "source": "https://a.espncdn.com/i/teamlogos/soccer/500/6077.png"
+  },
+  {
+    "league": "MLS",
+    "rank": 12,
+    "espn_id": "20232",
+    "abbreviation": "MIA",
+    "name": "Inter Miami CF",
+    "slug": "inter-miami-cf",
+    "file": "Inter Miami CF.png",
+    "source": "https://a.espncdn.com/i/teamlogos/soccer/500/20232.png"
+  },
+  {
+    "league": "MLS",
+    "rank": 13,
+    "espn_id": "187",
+    "abbreviation": "LA",
+    "name": "LA Galaxy",
+    "slug": "la-galaxy",
+    "file": "LA Galaxy.png",
+    "source": "https://a.espncdn.com/i/teamlogos/soccer/500/187.png"
+  },
+  {
+    "league": "MLS",
+    "rank": 14,
+    "espn_id": "18966",
+    "abbreviation": "LAFC",
+    "name": "LAFC",
+    "slug": "lafc",
+    "file": "LAFC.png",
+    "source": "https://a.espncdn.com/i/teamlogos/soccer/500/18966.png"
+  },
+  {
+    "league": "MLS",
+    "rank": 15,
+    "espn_id": "17362",
+    "abbreviation": "MIN",
+    "name": "Minnesota United FC",
+    "slug": "minnesota-united-fc",
+    "file": "Minnesota United FC.png",
+    "source": "https://a.espncdn.com/i/teamlogos/soccer/500/17362.png"
+  },
+  {
+    "league": "MLS",
+    "rank": 16,
+    "espn_id": "18986",
+    "abbreviation": "NSH",
+    "name": "Nashville SC",
+    "slug": "nashville-sc",
+    "file": "Nashville SC.png",
+    "source": "https://a.espncdn.com/i/teamlogos/soccer/500/18986.png"
+  },
+  {
+    "league": "MLS",
+    "rank": 17,
+    "espn_id": "189",
+    "abbreviation": "NE",
+    "name": "New England Revolution",
+    "slug": "new-england-revolution",
+    "file": "New England Revolution.png",
+    "source": "https://a.espncdn.com/i/teamlogos/soccer/500/189.png"
+  },
+  {
+    "league": "MLS",
+    "rank": 18,
+    "espn_id": "17606",
+    "abbreviation": "NYC",
+    "name": "New York City FC",
+    "slug": "new-york-city-fc",
+    "file": "New York City FC.png",
+    "source": "https://a.espncdn.com/i/teamlogos/soccer/500/17606.png"
+  },
+  {
+    "league": "MLS",
+    "rank": 19,
+    "espn_id": "12011",
+    "abbreviation": "ORL",
+    "name": "Orlando City SC",
+    "slug": "orlando-city-sc",
+    "file": "Orlando City SC.png",
+    "source": "https://a.espncdn.com/i/teamlogos/soccer/500/12011.png"
+  },
+  {
+    "league": "MLS",
+    "rank": 20,
+    "espn_id": "10739",
+    "abbreviation": "PHI",
+    "name": "Philadelphia Union",
+    "slug": "philadelphia-union",
+    "file": "Philadelphia Union.png",
+    "source": "https://a.espncdn.com/i/teamlogos/soccer/500/10739.png"
+  },
+  {
+    "league": "MLS",
+    "rank": 21,
+    "espn_id": "9723",
+    "abbreviation": "POR",
+    "name": "Portland Timbers",
+    "slug": "portland-timbers",
+    "file": "Portland Timbers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/soccer/500/9723.png"
+  },
+  {
+    "league": "MLS",
+    "rank": 22,
+    "espn_id": "4771",
+    "abbreviation": "RSL",
+    "name": "Real Salt Lake",
+    "slug": "real-salt-lake",
+    "file": "Real Salt Lake.png",
+    "source": "https://a.espncdn.com/i/teamlogos/soccer/500/4771.png"
+  },
+  {
+    "league": "MLS",
+    "rank": 23,
+    "espn_id": "190",
+    "abbreviation": "RBNY",
+    "name": "Red Bull New York",
+    "slug": "red-bull-new-york",
+    "file": "Red Bull New York.png",
+    "source": "https://a.espncdn.com/i/teamlogos/soccer/500/190.png"
+  },
+  {
+    "league": "MLS",
+    "rank": 24,
+    "espn_id": "22529",
+    "abbreviation": "SD",
+    "name": "San Diego FC",
+    "slug": "san-diego-fc",
+    "file": "San Diego FC.png",
+    "source": "https://a.espncdn.com/i/teamlogos/soccer/500/22529.png"
+  },
+  {
+    "league": "MLS",
+    "rank": 25,
+    "espn_id": "191",
+    "abbreviation": "SJ",
+    "name": "San Jose Earthquakes",
+    "slug": "san-jose-earthquakes",
+    "file": "San Jose Earthquakes.png",
+    "source": "https://a.espncdn.com/i/teamlogos/soccer/500/191.png"
+  },
+  {
+    "league": "MLS",
+    "rank": 26,
+    "espn_id": "9726",
+    "abbreviation": "SEA",
+    "name": "Seattle Sounders FC",
+    "slug": "seattle-sounders-fc",
+    "file": "Seattle Sounders FC.png",
+    "source": "https://a.espncdn.com/i/teamlogos/soccer/500/9726.png"
+  },
+  {
+    "league": "MLS",
+    "rank": 27,
+    "espn_id": "186",
+    "abbreviation": "SKC",
+    "name": "Sporting Kansas City",
+    "slug": "sporting-kansas-city",
+    "file": "Sporting Kansas City.png",
+    "source": "https://a.espncdn.com/i/teamlogos/soccer/500/186.png"
+  },
+  {
+    "league": "MLS",
+    "rank": 28,
+    "espn_id": "21812",
+    "abbreviation": "STL",
+    "name": "St. Louis CITY SC",
+    "slug": "st-louis-city-sc",
+    "file": "St. Louis CITY SC.png",
+    "source": "https://a.espncdn.com/i/teamlogos/soccer/500/21812.png"
+  },
+  {
+    "league": "MLS",
+    "rank": 29,
+    "espn_id": "7318",
+    "abbreviation": "TOR",
+    "name": "Toronto FC",
+    "slug": "toronto-fc",
+    "file": "Toronto FC.png",
+    "source": "https://a.espncdn.com/i/teamlogos/soccer/500/7318.png"
+  },
+  {
+    "league": "MLS",
+    "rank": 30,
+    "espn_id": "9727",
+    "abbreviation": "VAN",
+    "name": "Vancouver Whitecaps",
+    "slug": "vancouver-whitecaps",
+    "file": "Vancouver Whitecaps.png",
+    "source": "https://a.espncdn.com/i/teamlogos/soccer/500/9727.png"
+  }
+]

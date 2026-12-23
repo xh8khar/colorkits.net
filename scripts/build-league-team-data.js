@@ -23,11 +23,10 @@ const COLLEGE_SOURCES = {
   'college-football': {
     league: 'College Football',
     dir: 'college-football-team-logos',
-    standingsUrl: 'https://www.espn.com/college-football/standings',
     apiUrl: 'https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams?limit=1000',
-    idPattern: /\/college-football\/team\/_\/id\/(\d+)/g,
     slugSuffix: 'college-football',
-    expected: 138,
+    apiOnly: true,
+    requireLogo: true,
   },
   'college-basketball': {
     league: "Men's College Basketball",
@@ -44,6 +43,19 @@ const MANIFEST_SOURCES = [
   { sport: 'nba', dir: 'nba-team-logos', league: 'NBA', slugSuffix: 'nba' },
   { sport: 'nfl', dir: 'nfl-team-logos', league: 'NFL', slugSuffix: 'nfl' },
   { sport: 'nhl', dir: 'nhl-team-logos', league: 'NHL', slugSuffix: 'nhl' },
+]
+
+const API_SOURCES = [
+  { sport: 'mlb', dir: 'mlb-team-logos', league: 'MLB', slugSuffix: 'mlb', constName: 'MLB_TEAMS', apiUrl: 'https://site.api.espn.com/apis/site/v2/sports/baseball/mlb/teams?limit=1000', requireLogo: true },
+  { sport: 'mls', dir: 'mls-team-logos', league: 'MLS', slugSuffix: 'mls', constName: 'MLS_TEAMS', apiUrl: 'https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/teams?limit=1000', requireLogo: true },
+  { sport: 'wnba', dir: 'wnba-team-logos', league: 'WNBA', slugSuffix: 'wnba', constName: 'WNBA_TEAMS', apiUrl: 'https://site.api.espn.com/apis/site/v2/sports/basketball/wnba/teams?limit=1000', requireLogo: true },
+  { sport: 'nba-g-league', dir: 'nba-g-league-team-logos', league: 'NBA G League', slugSuffix: 'nba-g-league', constName: 'NBA_G_LEAGUE_TEAMS', apiUrl: 'https://site.api.espn.com/apis/site/v2/sports/basketball/nba-development/teams?limit=1000', requireLogo: true },
+  { sport: 'womens-college-basketball', dir: 'womens-college-basketball-team-logos', league: "Women's College Basketball", slugSuffix: 'womens-college-basketball', constName: 'WOMENS_COLLEGE_BASKETBALL_TEAMS', apiUrl: 'https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/teams?limit=1000', requireLogo: true },
+  { sport: 'college-baseball', dir: 'college-baseball-team-logos', league: 'College Baseball', slugSuffix: 'college-baseball', constName: 'COLLEGE_BASEBALL_TEAMS', apiUrl: 'https://site.api.espn.com/apis/site/v2/sports/baseball/college-baseball/teams?limit=1000', requireLogo: true },
+  { sport: 'mens-college-hockey', dir: 'mens-college-hockey-team-logos', league: "Men's College Hockey", slugSuffix: 'mens-college-hockey', constName: 'MENS_COLLEGE_HOCKEY_TEAMS', apiUrl: 'https://site.api.espn.com/apis/site/v2/sports/hockey/mens-college-hockey/teams?limit=1000', requireLogo: true },
+  { sport: 'womens-college-hockey', dir: 'womens-college-hockey-team-logos', league: "Women's College Hockey", slugSuffix: 'womens-college-hockey', constName: 'WOMENS_COLLEGE_HOCKEY_TEAMS', apiUrl: 'https://site.api.espn.com/apis/site/v2/sports/hockey/womens-college-hockey/teams?limit=1000', requireLogo: true },
+  { sport: 'womens-college-volleyball', dir: 'womens-college-volleyball-team-logos', league: "Women's College Volleyball", slugSuffix: 'womens-college-volleyball', constName: 'WOMENS_COLLEGE_VOLLEYBALL_TEAMS', apiUrl: 'https://site.api.espn.com/apis/site/v2/sports/volleyball/womens-college-volleyball/teams?limit=1000', requireLogo: true },
+  { sport: 'ufl', dir: 'ufl-team-logos', league: 'UFL', slugSuffix: 'ufl', constName: 'UFL_TEAMS', apiUrl: 'https://site.api.espn.com/apis/site/v2/sports/football/ufl/teams?limit=1000', requireLogo: true },
 ]
 
 /* ---------- PNG decoding (all standard color types & bit depths) ---------- */
@@ -262,63 +274,135 @@ async function fetchWithRetry(url, attempts = 4) {
 
 async function buildCollegeManifest(sport, source) {
   console.log(`Fetching ${source.league} standings and team feed…`)
-  const [html, apiJson] = await Promise.all([
-    fetchWithRetry(source.standingsUrl).then(buf => buf.toString('utf8')),
-    fetchWithRetry(source.apiUrl).then(buf => JSON.parse(buf.toString('utf8'))),
-  ])
-  const rankedIds = []
-  for (const match of html.matchAll(source.idPattern)) {
-    if (!rankedIds.includes(match[1])) rankedIds.push(match[1])
-  }
+  const apiBuf = await fetchWithRetry(source.apiUrl)
+  const apiJson = JSON.parse(apiBuf.toString('utf8'))
   const apiTeams = apiJson.sports[0].leagues[0].teams.map(entry => entry.team ?? entry)
   const byId = new Map(apiTeams.map(team => [String(team.id), team]))
-  const missing = rankedIds.filter(id => !byId.has(id))
-  if (missing.length) throw new Error(`${source.league}: missing API metadata for IDs ${missing.join(', ')}`)
-  if (source.expected && rankedIds.length !== source.expected) {
-    throw new Error(`${source.league}: expected ${source.expected} teams, found ${rankedIds.length}`)
+
+  let rankedIds
+  if (source.apiOnly) {
+    rankedIds = apiTeams
+      .filter(team => !source.requireLogo || (team.logos && team.logos.length > 0))
+      .map(team => String(team.id))
+  } else {
+    const html = await fetchWithRetry(source.standingsUrl).then(buf => buf.toString('utf8'))
+    rankedIds = []
+    for (const match of html.matchAll(source.idPattern)) {
+      if (!rankedIds.includes(match[1])) rankedIds.push(match[1])
+    }
+    const missing = rankedIds.filter(id => !byId.has(id))
+    if (missing.length) throw new Error(`${source.league}: missing API metadata for IDs ${missing.join(', ')}`)
+    if (source.expected && rankedIds.length !== source.expected) {
+      throw new Error(`${source.league}: expected ${source.expected} teams, found ${rankedIds.length}`)
+    }
   }
 
   const dir = path.join(PUBLIC_DIR, source.dir)
   fs.mkdirSync(dir, { recursive: true })
   const usedFiles = new Set()
-  const manifest = []
+  const manifest = new Array(rankedIds.length)
   let done = 0
+  let next = 0
+  const CONCURRENCY = 12
 
-  for (let i = 0; i < rankedIds.length; i++) {
-    const id = rankedIds[i]
-    const team = byId.get(id)
-    const name = team.displayName.trim()
-    const logo = (team.logos ?? []).find(item => (item.rel ?? []).includes('default')) ?? team.logos?.[0]
-    const sourceUrl = logo?.href ?? `https://a.espncdn.com/i/teamlogos/ncaa/500/${id}.png`
-    let file = safeFilename(name)
-    if (usedFiles.has(file)) file = safeFilename(`${name} ${id}`)
-    usedFiles.add(file)
+  async function worker() {
+    while (next < rankedIds.length) {
+      const i = next++
+      const id = rankedIds[i]
+      const team = byId.get(id)
+      const name = team.displayName.trim()
+      const logo = (team.logos ?? []).find(item => (item.rel ?? []).includes('default')) ?? team.logos?.[0]
+      const sourceUrl = logo?.href ?? `https://a.espncdn.com/i/teamlogos/ncaa/500/${id}.png`
+      let file = safeFilename(name)
+      if (usedFiles.has(file)) file = safeFilename(`${name} ${id}`)
+      usedFiles.add(file)
 
-    const target = path.join(dir, file)
-    let buf
-    try {
-      buf = fs.existsSync(target) && fs.statSync(target).size > 0
-        ? fs.readFileSync(target)
-        : await fetchWithRetry(sourceUrl)
-      if (buf.readUInt32BE(0) !== 0x89504e47) throw new Error('response is not a PNG')
-      if (!fs.existsSync(target) || fs.statSync(target).size !== buf.length) fs.writeFileSync(target, buf)
-    } catch (err) {
-      throw new Error(`${source.league} logo failed for ${name} (${id}): ${err.message}`)
+      const target = path.join(dir, file)
+      let buf
+      try {
+        buf = fs.existsSync(target) && fs.statSync(target).size > 0
+          ? fs.readFileSync(target)
+          : await fetchWithRetry(sourceUrl)
+        if (buf.readUInt32BE(0) !== 0x89504e47) throw new Error('response is not a PNG')
+        if (!fs.existsSync(target) || fs.statSync(target).size !== buf.length) fs.writeFileSync(target, buf)
+      } catch (err) {
+        throw new Error(`${source.league} logo failed for ${name} (${id}): ${err.message}`)
+      }
+
+      manifest[i] = {
+        league: source.league,
+        rank: i + 1,
+        espn_id: id,
+        abbreviation: team.abbreviation ?? '',
+        name,
+        slug: slugify(name),
+        file,
+        source: sourceUrl,
+      }
+      done++
+      if (done % 100 === 0) console.log(`  ${done}/${rankedIds.length} ${source.league} logos`)
     }
-
-    manifest.push({
-      league: source.league,
-      rank: i + 1,
-      espn_id: id,
-      abbreviation: team.abbreviation ?? '',
-      name,
-      slug: slugify(name),
-      file,
-      source: sourceUrl,
-    })
-    done++
-    if (done % 25 === 0) console.log(`  ${done}/${rankedIds.length} ${source.league} logos`)
   }
+  await Promise.all(Array.from({ length: Math.min(CONCURRENCY, rankedIds.length) }, worker))
+
+  fs.writeFileSync(path.join(dir, 'teams.json'), JSON.stringify(manifest, null, 2) + '\n')
+  console.log(`Wrote ${manifest.length} ${source.league} logos + manifest to public/${source.dir}`)
+  return manifest
+}
+
+async function buildApiManifest(source) {
+  console.log(`Fetching ${source.league} team feed…`)
+  const apiJson = JSON.parse((await fetchWithRetry(source.apiUrl)).toString('utf8'))
+  const teams = apiJson.sports[0].leagues[0].teams.map(entry => entry.team ?? entry)
+    .filter(team => !source.requireLogo || (team.logos && team.logos.length > 0))
+  const dir = path.join(PUBLIC_DIR, source.dir)
+  fs.mkdirSync(dir, { recursive: true })
+  const usedFiles = new Set()
+  const manifest = new Array(teams.length)
+  let done = 0
+  let next = 0
+  const CONCURRENCY = 12
+
+  async function worker() {
+    while (next < teams.length) {
+      const i = next++
+      const team = teams[i]
+      const id = String(team.id)
+      const name = team.displayName.trim()
+      const logo = (team.logos ?? []).find(item => (item.rel ?? []).includes('default')) ?? team.logos?.[0]
+      const sourceUrl = logo?.href ?? ''
+      if (!sourceUrl) throw new Error(`${source.league}: no logo URL for ${name}`)
+      let file = safeFilename(name)
+      if (usedFiles.has(file)) file = safeFilename(`${name} ${id}`)
+      usedFiles.add(file)
+
+      const target = path.join(dir, file)
+      let buf
+      try {
+        buf = fs.existsSync(target) && fs.statSync(target).size > 0
+          ? fs.readFileSync(target)
+          : await fetchWithRetry(sourceUrl)
+        if (buf.readUInt32BE(0) !== 0x89504e47) throw new Error('response is not a PNG')
+        if (!fs.existsSync(target) || fs.statSync(target).size !== buf.length) fs.writeFileSync(target, buf)
+      } catch (err) {
+        throw new Error(`${source.league} logo failed for ${name} (${id}): ${err.message}`)
+      }
+
+      manifest[i] = {
+        league: source.league,
+        rank: i + 1,
+        espn_id: id,
+        abbreviation: team.abbreviation ?? '',
+        name,
+        slug: slugify(name),
+        file,
+        source: sourceUrl,
+      }
+      done++
+      if (done % 100 === 0) console.log(`  ${done}/${teams.length} ${source.league} logos`)
+    }
+  }
+  await Promise.all(Array.from({ length: Math.min(CONCURRENCY, teams.length) }, worker))
 
   fs.writeFileSync(path.join(dir, 'teams.json'), JSON.stringify(manifest, null, 2) + '\n')
   console.log(`Wrote ${manifest.length} ${source.league} logos + manifest to public/${source.dir}`)
@@ -378,6 +462,9 @@ async function main() {
   for (const [sport, source] of Object.entries(COLLEGE_SOURCES)) {
     manifests[sport] = await buildCollegeManifest(sport, source)
   }
+  for (const source of API_SOURCES) {
+    manifests[source.sport] = await buildApiManifest(source)
+  }
 
   const datasetDefs = [
     { sport: 'nba', constName: 'NBA_TEAMS', source: MANIFEST_SOURCES.find(item => item.sport === 'nba') },
@@ -385,6 +472,7 @@ async function main() {
     { sport: 'nhl', constName: 'NHL_TEAMS', source: MANIFEST_SOURCES.find(item => item.sport === 'nhl') },
     { sport: 'college-football', constName: 'COLLEGE_FOOTBALL_TEAMS', source: { ...COLLEGE_SOURCES['college-football'], sport: 'college-football' } },
     { sport: 'college-basketball', constName: 'COLLEGE_BASKETBALL_TEAMS', source: { ...COLLEGE_SOURCES['college-basketball'], sport: 'college-basketball' } },
+    ...API_SOURCES.map(source => ({ sport: source.sport, constName: source.constName, source: { ...source, slugSuffix: source.slugSuffix } })),
   ]
 
   const datasets = {}
@@ -396,7 +484,7 @@ async function main() {
     '// Auto-generated by scripts/build-league-team-data.js — do not edit by hand.',
     "import type { TeamColor } from './teamData'",
     '',
-    'export type LeagueTeamSport = \'nba\' | \'nfl\' | \'nhl\' | \'college-football\' | \'college-basketball\'',
+    `export type LeagueTeamSport = ${datasetDefs.map(def => `'${def.sport}'`).join(' | ')}`,
     '',
     'export interface LeagueTeam {',
     '  id: string',
@@ -414,11 +502,7 @@ async function main() {
     lines.push('')
   }
   lines.push('export const ALL_LEAGUE_TEAMS: LeagueTeam[] = [')
-  lines.push('  ...NBA_TEAMS,')
-  lines.push('  ...NFL_TEAMS,')
-  lines.push('  ...NHL_TEAMS,')
-  lines.push('  ...COLLEGE_FOOTBALL_TEAMS,')
-  lines.push('  ...COLLEGE_BASKETBALL_TEAMS,')
+  for (const def of datasetDefs) lines.push(`  ...${def.constName},`)
   lines.push(']')
   lines.push('')
   const output = lines.join('\n')

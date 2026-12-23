@@ -1063,3 +1063,130 @@ const CSS_NAMED_COLORS: Record<string, string> = {
   yellow: '#ffff00',
   yellowgreen: '#9acd32',
 }
+
+export function rgbToRgba(input: string): string {
+  const { r, g, b } = parseRgb(input)
+  return `rgba(${r}, ${g}, ${b}, 1)`
+}
+
+export function rgbaToRgb(input: string): string {
+  const { r, g, b } = parseRgba(input)
+  return `rgb(${r}, ${g}, ${b})`
+}
+
+export function hslToHsla(input: string): string {
+  const { h, s, l } = parseHsl(input)
+  return `hsla(${h.toFixed(1)}, ${s.toFixed(1)}%, ${l.toFixed(1)}%, 1)`
+}
+
+export function hslaToHsl(input: string): string {
+  const { h, s, l } = parseHsla(input)
+  return `hsl(${h.toFixed(1)}, ${s.toFixed(1)}%, ${l.toFixed(1)}%)`
+}
+
+export function rgbaToHsla(input: string): string {
+  const { r, g, b, a } = parseRgba(input)
+  const [h, s, l] = rgbToHslValues(r, g, b)
+  return `hsla(${h.toFixed(1)}, ${s.toFixed(1)}%, ${l.toFixed(1)}%, ${a.toFixed(4)})`
+}
+
+export function hslaToRgba(input: string): string {
+  const { h, s, l, a } = parseHsla(input)
+  const [r, g, b] = hslToRgbValues(h, s, l)
+  return `rgba(${r}, ${g}, ${b}, ${a.toFixed(4)})`
+}
+
+export function hslToCmyk(input: string): string {
+  const { h, s, l } = parseHsl(input)
+  const [r, g, b] = hslToRgbValues(h, s, l)
+  const [c, m, y, k] = rgbToCmykValues(r, g, b)
+  return `cmyk(${c.toFixed(1)}%, ${m.toFixed(1)}%, ${y.toFixed(1)}%, ${k.toFixed(1)}%)`
+}
+
+export function hsvToCmyk(input: string): string {
+  const { h, s, v } = parseHsv(input)
+  const [r, g, b] = hsvToRgbValues(h, s, v)
+  const [c, m, y, k] = rgbToCmykValues(r, g, b)
+  return `cmyk(${c.toFixed(1)}%, ${m.toFixed(1)}%, ${y.toFixed(1)}%, ${k.toFixed(1)}%)`
+}
+
+export function cmykToHsv(input: string): string {
+  const { c, m, y, k } = parseCmyk(input)
+  const [r, g, b] = cmykToRgbValues(c, m, y, k)
+  const [h, s, v] = rgbToHsvValues(r, g, b)
+  return `hsv(${h.toFixed(1)}, ${s.toFixed(1)}%, ${v.toFixed(1)}%)`
+}
+
+export function cmykToHsl(input: string): string {
+  const { c, m, y, k } = parseCmyk(input)
+  const [r, g, b] = cmykToRgbValues(c, m, y, k)
+  const [h, s, l] = rgbToHslValues(r, g, b)
+  return `hsl(${h.toFixed(1)}, ${s.toFixed(1)}%, ${l.toFixed(1)}%)`
+}
+
+export function hwbToCmyk(input: string): string {
+  return rgbToCmyk(hwbToRgb(input))
+}
+
+export function cmykToHwb(input: string): string {
+  return rgbToHwb(cmykToRgb(input))
+}
+
+export function hwbToHsl(input: string): string {
+  return rgbToHsl(hwbToRgb(input))
+}
+
+export function hslToHwb(input: string): string {
+  return rgbToHwb(hslToRgb(input))
+}
+
+export function labToLch(input: string): string {
+  return rgbToLch(labToRgb(input))
+}
+
+export function lchToLab(input: string): string {
+  return rgbToLab(lchToRgb(input))
+}
+
+export function oklabToOklch(input: string): string {
+  const { L, a, b } = parseOklab(input)
+  const c = Math.sqrt(a * a + b * b)
+  const h = (Math.atan2(b, a) * 180 / Math.PI + 360) % 360
+  return `oklch(${L.toFixed(4)}, ${c.toFixed(4)}, ${h.toFixed(2)})`
+}
+
+export function oklchToOklab(input: string): string {
+  const { L, c, h } = parseOklch(input)
+  const a = c * Math.cos(h * Math.PI / 180)
+  const b = c * Math.sin(h * Math.PI / 180)
+  return `oklab(${L.toFixed(4)}, ${a.toFixed(4)}, ${b.toFixed(4)})`
+}
+
+export function hexToRgb565(input: string): string {
+  const hex = parseHex(input)
+  const [r, g, b] = hexToRgbValues(hex)
+  const r5 = Math.round(r / 255 * 31)
+  const g6 = Math.round(g / 255 * 63)
+  const b5 = Math.round(b / 255 * 31)
+  const value = (r5 << 11) | (g6 << 5) | b5
+  return `0x${value.toString(16).toUpperCase().padStart(4, '0')}`
+}
+
+export function rgb565ToHex(input: string): string {
+  let s = input.trim().toLowerCase().replace(/^rgb565\s*\(/, '').replace(/\)$/, '').trim()
+  if (s.startsWith('0x')) s = s.slice(2)
+  let value: number
+  if (/^[0-9a-f]+$/.test(s)) value = parseInt(s, 16)
+  else if (/^\d+$/.test(s)) value = parseInt(s, 10)
+  else throw new Error(`Invalid RGB565 value: ${input}`)
+  if (!Number.isFinite(value) || value < 0 || value > 0xffff) {
+    throw new Error(`RGB565 must be between 0x0000 and 0xFFFF: ${input}`)
+  }
+  const r5 = (value >> 11) & 0x1f
+  const g6 = (value >> 5) & 0x3f
+  const b5 = value & 0x1f
+  const r = Math.round(r5 * 255 / 31)
+  const g = Math.round(g6 * 255 / 63)
+  const b = Math.round(b5 * 255 / 31)
+  return rgbToHexValues(r, g, b)
+}

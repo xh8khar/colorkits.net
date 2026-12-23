@@ -1,0 +1,472 @@
+[
+  {
+    "league": "Women's College Hockey",
+    "rank": 1,
+    "espn_id": "127962",
+    "abbreviation": "ASP",
+    "name": "Assumption Greyhounds",
+    "slug": "assumption-greyhounds",
+    "file": "Assumption Greyhounds.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/127962.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 2,
+    "espn_id": "132",
+    "abbreviation": "BST",
+    "name": "Bemidji State Beavers",
+    "slug": "bemidji-state-beavers",
+    "file": "Bemidji State Beavers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/132.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 3,
+    "espn_id": "103",
+    "abbreviation": "BC",
+    "name": "Boston College Eagles",
+    "slug": "boston-college-eagles",
+    "file": "Boston College Eagles.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/103.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 4,
+    "espn_id": "104",
+    "abbreviation": "BU",
+    "name": "Boston University Terriers",
+    "slug": "boston-university-terriers",
+    "file": "Boston University Terriers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/104.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 5,
+    "espn_id": "225",
+    "abbreviation": "BRWN",
+    "name": "Brown Bears",
+    "slug": "brown-bears",
+    "file": "Brown Bears.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/225.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 6,
+    "espn_id": "2137",
+    "abbreviation": "CLAR",
+    "name": "Clarkson Golden Knights",
+    "slug": "clarkson-golden-knights",
+    "file": "Clarkson Golden Knights.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2137.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 7,
+    "espn_id": "2142",
+    "abbreviation": "COLG",
+    "name": "Colgate Raiders",
+    "slug": "colgate-raiders",
+    "file": "Colgate Raiders.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2142.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 8,
+    "espn_id": "172",
+    "abbreviation": "COR",
+    "name": "Cornell Big Red",
+    "slug": "cornell-big-red",
+    "file": "Cornell Big Red.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/172.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 9,
+    "espn_id": "159",
+    "abbreviation": "DART",
+    "name": "Dartmouth Big Green",
+    "slug": "dartmouth-big-green",
+    "file": "Dartmouth Big Green.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/159.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 10,
+    "espn_id": "121934",
+    "abbreviation": "FP",
+    "name": "Franklin Pierce Ravens",
+    "slug": "franklin-pierce-ravens",
+    "file": "Franklin Pierce Ravens.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/121934.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 11,
+    "espn_id": "108",
+    "abbreviation": "HARV",
+    "name": "Harvard Crimson",
+    "slug": "harvard-crimson",
+    "file": "Harvard Crimson.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/108.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 12,
+    "espn_id": "107",
+    "abbreviation": "HC",
+    "name": "Holy Cross Crusaders",
+    "slug": "holy-cross-crusaders",
+    "file": "Holy Cross Crusaders.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/107.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 13,
+    "espn_id": "2815",
+    "abbreviation": "LIN",
+    "name": "Lindenwood Lions",
+    "slug": "lindenwood-lions",
+    "file": "Lindenwood Lions.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2815.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 14,
+    "espn_id": "2341",
+    "abbreviation": "LIU",
+    "name": "Long Island University Sharks",
+    "slug": "long-island-university-sharks",
+    "file": "Long Island University Sharks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2341.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 15,
+    "espn_id": "311",
+    "abbreviation": "ME",
+    "name": "Maine Black Bears",
+    "slug": "maine-black-bears",
+    "file": "Maine Black Bears.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/311.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 16,
+    "espn_id": "2385",
+    "abbreviation": "MERC",
+    "name": "Mercyhurst Lakers",
+    "slug": "mercyhurst-lakers",
+    "file": "Mercyhurst Lakers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2385.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 17,
+    "espn_id": "2771",
+    "abbreviation": "MRMK",
+    "name": "Merrimack Warriors",
+    "slug": "merrimack-warriors",
+    "file": "Merrimack Warriors.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2771.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 18,
+    "espn_id": "134",
+    "abbreviation": "UMD",
+    "name": "Minnesota Duluth Bulldogs",
+    "slug": "minnesota-duluth-bulldogs",
+    "file": "Minnesota Duluth Bulldogs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/134.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 19,
+    "espn_id": "135",
+    "abbreviation": "MINN",
+    "name": "Minnesota Golden Gophers",
+    "slug": "minnesota-golden-gophers",
+    "file": "Minnesota Golden Gophers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 20,
+    "espn_id": "2364",
+    "abbreviation": "MNST",
+    "name": "Minnesota State Mavericks",
+    "slug": "minnesota-state-mavericks",
+    "file": "Minnesota State Mavericks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2364.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 21,
+    "espn_id": "160",
+    "abbreviation": "UNH",
+    "name": "New Hampshire Wildcats",
+    "slug": "new-hampshire-wildcats",
+    "file": "New Hampshire Wildcats.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/160.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 22,
+    "espn_id": "315",
+    "abbreviation": "NIA",
+    "name": "Niagara Purple Eagles",
+    "slug": "niagara-purple-eagles",
+    "file": "Niagara Purple Eagles.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/315.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 23,
+    "espn_id": "155",
+    "abbreviation": "UND",
+    "name": "North Dakota Fighting Hawks",
+    "slug": "north-dakota-fighting-hawks",
+    "file": "North Dakota Fighting Hawks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/155.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 24,
+    "espn_id": "111",
+    "abbreviation": "NE",
+    "name": "Northeastern Huskies",
+    "slug": "northeastern-huskies",
+    "file": "Northeastern Huskies.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/111.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 25,
+    "espn_id": "194",
+    "abbreviation": "OSU",
+    "name": "Ohio State Buckeyes",
+    "slug": "ohio-state-buckeyes",
+    "file": "Ohio State Buckeyes.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 26,
+    "espn_id": "213",
+    "abbreviation": "PSU",
+    "name": "Penn State Nittany Lions",
+    "slug": "penn-state-nittany-lions",
+    "file": "Penn State Nittany Lions.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 27,
+    "espn_id": "430",
+    "abbreviation": "POST",
+    "name": "Post Eagles",
+    "slug": "post-eagles",
+    "file": "Post Eagles.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/430.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 28,
+    "espn_id": "163",
+    "abbreviation": "PRIN",
+    "name": "Princeton Tigers",
+    "slug": "princeton-tigers",
+    "file": "Princeton Tigers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/163.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 29,
+    "espn_id": "2507",
+    "abbreviation": "PROV",
+    "name": "Providence Friars",
+    "slug": "providence-friars",
+    "file": "Providence Friars.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2507.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 30,
+    "espn_id": "2514",
+    "abbreviation": "QUIN",
+    "name": "Quinnipiac Bobcats",
+    "slug": "quinnipiac-bobcats",
+    "file": "Quinnipiac Bobcats.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2514.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 31,
+    "espn_id": "178",
+    "abbreviation": "RIT",
+    "name": "RIT Tigers",
+    "slug": "rit-tigers",
+    "file": "RIT Tigers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/178.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 32,
+    "espn_id": "2528",
+    "abbreviation": "RPI",
+    "name": "Rensselaer Engineers",
+    "slug": "rensselaer-engineers",
+    "file": "Rensselaer Engineers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2528.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 33,
+    "espn_id": "2523",
+    "abbreviation": "RMU",
+    "name": "Robert Morris Colonials",
+    "slug": "robert-morris-colonials",
+    "file": "Robert Morris Colonials.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2523.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 34,
+    "espn_id": "2529",
+    "abbreviation": "SHU",
+    "name": "Sacred Heart Pioneers",
+    "slug": "sacred-heart-pioneers",
+    "file": "Sacred Heart Pioneers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2529.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 35,
+    "espn_id": "2830",
+    "abbreviation": "SANS",
+    "name": "Saint Anselm Hawks",
+    "slug": "saint-anselm-hawks",
+    "file": "Saint Anselm Hawks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2830.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 36,
+    "espn_id": "260",
+    "abbreviation": "STM",
+    "name": "Saint Michael's Purple Knights",
+    "slug": "saint-michaels-purple-knights",
+    "file": "Saint Michael's Purple Knights.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/260.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 37,
+    "espn_id": "2594",
+    "abbreviation": "SCSU",
+    "name": "St. Cloud State Huskies",
+    "slug": "st-cloud-state-huskies",
+    "file": "St. Cloud State Huskies.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2594.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 38,
+    "espn_id": "2779",
+    "abbreviation": "USL",
+    "name": "St. Lawrence Saints",
+    "slug": "st-lawrence-saints",
+    "file": "St. Lawrence Saints.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2779.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 39,
+    "espn_id": "127963",
+    "abbreviation": "ST.",
+    "name": "St. Michael'S College Purple Knights",
+    "slug": "st-michaels-college-purple-knights",
+    "file": "St. Michael'S College Purple Knights.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/127963.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 40,
+    "espn_id": "2900",
+    "abbreviation": "STMN",
+    "name": "St. Thomas-Minnesota Tommies",
+    "slug": "st-thomas-minnesota-tommies",
+    "file": "St. Thomas-Minnesota Tommies.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2900.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 41,
+    "espn_id": "284",
+    "abbreviation": "STO",
+    "name": "Stonehill Skyhawks",
+    "slug": "stonehill-skyhawks",
+    "file": "Stonehill Skyhawks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/284.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 42,
+    "espn_id": "183",
+    "abbreviation": "SYR",
+    "name": "Syracuse Orange",
+    "slug": "syracuse-orange",
+    "file": "Syracuse Orange.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 43,
+    "espn_id": "41",
+    "abbreviation": "CONN",
+    "name": "UConn Huskies",
+    "slug": "uconn-huskies",
+    "file": "UConn Huskies.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 44,
+    "espn_id": "2785",
+    "abbreviation": "UNNY",
+    "name": "Union Garnet Chargers",
+    "slug": "union-garnet-chargers",
+    "file": "Union Garnet Chargers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2785.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 45,
+    "espn_id": "261",
+    "abbreviation": "UVM",
+    "name": "Vermont Catamounts",
+    "slug": "vermont-catamounts",
+    "file": "Vermont Catamounts.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/261.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 46,
+    "espn_id": "275",
+    "abbreviation": "WIS",
+    "name": "Wisconsin Badgers",
+    "slug": "wisconsin-badgers",
+    "file": "Wisconsin Badgers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/275.png"
+  },
+  {
+    "league": "Women's College Hockey",
+    "rank": 47,
+    "espn_id": "43",
+    "abbreviation": "YALE",
+    "name": "Yale Bulldogs",
+    "slug": "yale-bulldogs",
+    "file": "Yale Bulldogs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/43.png"
+  }
+]

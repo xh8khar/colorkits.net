@@ -1,0 +1,4062 @@
+[
+  {
+    "league": "College Baseball",
+    "rank": 1,
+    "espn_id": "315",
+    "abbreviation": "ACU",
+    "name": "Abilene Christian Wildcats",
+    "slug": "abilene-christian-wildcats",
+    "file": "Abilene Christian Wildcats.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2000.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 2,
+    "espn_id": "155",
+    "abbreviation": "AFA",
+    "name": "Air Force Falcons",
+    "slug": "air-force-falcons",
+    "file": "Air Force Falcons.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2005.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 3,
+    "espn_id": "316",
+    "abbreviation": "AKR",
+    "name": "Akron Zips",
+    "slug": "akron-zips",
+    "file": "Akron Zips.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2006.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 4,
+    "espn_id": "317",
+    "abbreviation": "AAMU",
+    "name": "Alabama A&M Bulldogs",
+    "slug": "alabama-a-and-m-bulldogs",
+    "file": "Alabama A&M Bulldogs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2010.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 5,
+    "espn_id": "148",
+    "abbreviation": "ALA",
+    "name": "Alabama Crimson Tide",
+    "slug": "alabama-crimson-tide",
+    "file": "Alabama Crimson Tide.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 6,
+    "espn_id": "318",
+    "abbreviation": "ALST",
+    "name": "Alabama State Hornets",
+    "slug": "alabama-state-hornets",
+    "file": "Alabama State Hornets.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2011.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 7,
+    "espn_id": "260",
+    "abbreviation": "ALCN",
+    "name": "Alcorn State Braves",
+    "slug": "alcorn-state-braves",
+    "file": "Alcorn State Braves.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2016.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 8,
+    "espn_id": "821",
+    "abbreviation": "ALMA",
+    "name": "Alma Scots",
+    "slug": "alma-scots",
+    "file": "Alma Scots.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2800.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 9,
+    "espn_id": "319",
+    "abbreviation": "AMER",
+    "name": "American University Eagles",
+    "slug": "american-university-eagles",
+    "file": "American University Eagles.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/44.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 10,
+    "espn_id": "822",
+    "abbreviation": "ANDC",
+    "name": "Anderson (IN) Ravens",
+    "slug": "anderson-in-ravens",
+    "file": "Anderson (IN) Ravens.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2023.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 11,
+    "espn_id": "271",
+    "abbreviation": "APP",
+    "name": "App State Mountaineers",
+    "slug": "app-state-mountaineers",
+    "file": "App State Mountaineers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2026.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 12,
+    "espn_id": "59",
+    "abbreviation": "ASU",
+    "name": "Arizona State Sun Devils",
+    "slug": "arizona-state-sun-devils",
+    "file": "Arizona State Sun Devils.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 13,
+    "espn_id": "60",
+    "abbreviation": "ARIZ",
+    "name": "Arizona Wildcats",
+    "slug": "arizona-wildcats",
+    "file": "Arizona Wildcats.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 14,
+    "espn_id": "58",
+    "abbreviation": "ARK",
+    "name": "Arkansas Razorbacks",
+    "slug": "arkansas-razorbacks",
+    "file": "Arkansas Razorbacks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/8.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 15,
+    "espn_id": "320",
+    "abbreviation": "ARST",
+    "name": "Arkansas State Red Wolves",
+    "slug": "arkansas-state-red-wolves",
+    "file": "Arkansas State Red Wolves.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2032.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 16,
+    "espn_id": "321",
+    "abbreviation": "UAPB",
+    "name": "Arkansas-Pine Bluff Golden Lions",
+    "slug": "arkansas-pine-bluff-golden-lions",
+    "file": "Arkansas-Pine Bluff Golden Lions.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2029.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 17,
+    "espn_id": "151",
+    "abbreviation": "ARMY",
+    "name": "Army Black Knights",
+    "slug": "army-black-knights",
+    "file": "Army Black Knights.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 18,
+    "espn_id": "55",
+    "abbreviation": "AUB",
+    "name": "Auburn Tigers",
+    "slug": "auburn-tigers",
+    "file": "Auburn Tigers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 19,
+    "espn_id": "129701",
+    "abbreviation": "AUG",
+    "name": "Augustana (IL) Vikings",
+    "slug": "augustana-il-vikings",
+    "file": "Augustana (IL) Vikings.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2042.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 20,
+    "espn_id": "129702",
+    "abbreviation": "AUR",
+    "name": "Aurora Spartans",
+    "slug": "aurora-spartans",
+    "file": "Aurora Spartans.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2044.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 21,
+    "espn_id": "156",
+    "abbreviation": "APSU",
+    "name": "Austin Peay Governors",
+    "slug": "austin-peay-governors",
+    "file": "Austin Peay Governors.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2046.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 22,
+    "espn_id": "127",
+    "abbreviation": "BYU",
+    "name": "BYU Cougars",
+    "slug": "byu-cougars",
+    "file": "BYU Cougars.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 23,
+    "espn_id": "157",
+    "abbreviation": "BALL",
+    "name": "Ball State Cardinals",
+    "slug": "ball-state-cardinals",
+    "file": "Ball State Cardinals.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2050.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 24,
+    "espn_id": "121",
+    "abbreviation": "BAY",
+    "name": "Baylor Bears",
+    "slug": "baylor-bears",
+    "file": "Baylor Bears.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/239.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 25,
+    "espn_id": "1143",
+    "abbreviation": "BELL",
+    "name": "Bellarmine Knights",
+    "slug": "bellarmine-knights",
+    "file": "Bellarmine Knights.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/91.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 26,
+    "espn_id": "262",
+    "abbreviation": "BEL",
+    "name": "Belmont Bruins",
+    "slug": "belmont-bruins",
+    "file": "Belmont Bruins.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2057.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 27,
+    "espn_id": "158",
+    "abbreviation": "BCU",
+    "name": "Bethune-Cookman Wildcats",
+    "slug": "bethune-cookman-wildcats",
+    "file": "Bethune-Cookman Wildcats.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2065.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 28,
+    "espn_id": "292",
+    "abbreviation": "BING",
+    "name": "Binghamton Bearcats",
+    "slug": "binghamton-bearcats",
+    "file": "Binghamton Bearcats.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2066.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 29,
+    "espn_id": "56",
+    "abbreviation": "BSC",
+    "name": "Birmingham Southern Panthers",
+    "slug": "birmingham-southern-panthers",
+    "file": "Birmingham Southern Panthers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/3.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 30,
+    "espn_id": "322",
+    "abbreviation": "BSU",
+    "name": "Boise State Broncos",
+    "slug": "boise-state-broncos",
+    "file": "Boise State Broncos.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 31,
+    "espn_id": "1139",
+    "abbreviation": "BOIS",
+    "name": "Boise State Broncos",
+    "slug": "boise-state-broncos",
+    "file": "Boise State Broncos 1139.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 32,
+    "espn_id": "86",
+    "abbreviation": "BC",
+    "name": "Boston College Eagles",
+    "slug": "boston-college-eagles",
+    "file": "Boston College Eagles.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/103.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 33,
+    "espn_id": "323",
+    "abbreviation": "BU",
+    "name": "Boston University Terriers",
+    "slug": "boston-university-terriers",
+    "file": "Boston University Terriers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/104.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 34,
+    "espn_id": "106",
+    "abbreviation": "BGSU",
+    "name": "Bowling Green Falcons",
+    "slug": "bowling-green-falcons",
+    "file": "Bowling Green Falcons.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/189.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 35,
+    "espn_id": "324",
+    "abbreviation": "BRAD",
+    "name": "Bradley Braves",
+    "slug": "bradley-braves",
+    "file": "Bradley Braves.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/71.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 36,
+    "espn_id": "116",
+    "abbreviation": "BRWN",
+    "name": "Brown Bears",
+    "slug": "brown-bears",
+    "file": "Brown Bears.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/225.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 37,
+    "espn_id": "299",
+    "abbreviation": "BRY",
+    "name": "Bryant Bulldogs",
+    "slug": "bryant-bulldogs",
+    "file": "Bryant Bulldogs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2803.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 38,
+    "espn_id": "313",
+    "abbreviation": "BUCK",
+    "name": "Bucknell Bison",
+    "slug": "bucknell-bison",
+    "file": "Bucknell Bison.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2083.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 39,
+    "espn_id": "325",
+    "abbreviation": "BUFF",
+    "name": "Buffalo Bulls",
+    "slug": "buffalo-bulls",
+    "file": "Buffalo Bulls.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2084.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 40,
+    "espn_id": "326",
+    "abbreviation": "BUT",
+    "name": "Butler Bulldogs",
+    "slug": "butler-bulldogs",
+    "file": "Butler Bulldogs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2086.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 41,
+    "espn_id": "61",
+    "abbreviation": "CP",
+    "name": "Cal Poly Mustangs",
+    "slug": "cal-poly-mustangs",
+    "file": "Cal Poly Mustangs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/13.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 42,
+    "espn_id": "327",
+    "abbreviation": "CSUB",
+    "name": "Cal State Bakersfield Roadrunners",
+    "slug": "cal-state-bakersfield-roadrunners",
+    "file": "Cal State Bakersfield Roadrunners.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2934.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 43,
+    "espn_id": "165",
+    "abbreviation": "CSUF",
+    "name": "Cal State Fullerton Titans",
+    "slug": "cal-state-fullerton-titans",
+    "file": "Cal State Fullerton Titans.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2239.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 44,
+    "espn_id": "129760",
+    "abbreviation": "CSLA",
+    "name": "Cal State Los Angeles Golden Eagles",
+    "slug": "cal-state-los-angeles-golden-eagles",
+    "file": "Cal State Los Angeles Golden Eagles.png",
+    "source": "https://a.espncdn.com/guid/01aa35b6-c8e3-3ab4-80a6-6e84895c47a2/logos/default.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 45,
+    "espn_id": "185",
+    "abbreviation": "CSUN",
+    "name": "Cal State Northridge Matadors",
+    "slug": "cal-state-northridge-matadors",
+    "file": "Cal State Northridge Matadors.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2463.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 46,
+    "espn_id": "1105",
+    "abbreviation": "CBU",
+    "name": "California Baptist Lancers",
+    "slug": "california-baptist-lancers",
+    "file": "California Baptist Lancers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2856.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 47,
+    "espn_id": "65",
+    "abbreviation": "CAL",
+    "name": "California Golden Bears",
+    "slug": "california-golden-bears",
+    "file": "California Golden Bears.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/25.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 48,
+    "espn_id": "293",
+    "abbreviation": "CAM",
+    "name": "Campbell Fighting Camels",
+    "slug": "campbell-fighting-camels",
+    "file": "Campbell Fighting Camels.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2097.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 49,
+    "espn_id": "298",
+    "abbreviation": "CAN",
+    "name": "Canisius Golden Griffins",
+    "slug": "canisius-golden-griffins",
+    "file": "Canisius Golden Griffins.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2099.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 50,
+    "espn_id": "828",
+    "abbreviation": "CENT",
+    "name": "Centenary (LA) Gentlemen",
+    "slug": "centenary-la-gentlemen",
+    "file": "Centenary (LA) Gentlemen.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2113.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 51,
+    "espn_id": "306",
+    "abbreviation": "CARK",
+    "name": "Central Arkansas Bears",
+    "slug": "central-arkansas-bears",
+    "file": "Central Arkansas Bears.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2110.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 52,
+    "espn_id": "159",
+    "abbreviation": "CCSU",
+    "name": "Central Connecticut Blue Devils",
+    "slug": "central-connecticut-blue-devils",
+    "file": "Central Connecticut Blue Devils.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2115.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 53,
+    "espn_id": "328",
+    "abbreviation": "CMU",
+    "name": "Central Michigan Chippewas",
+    "slug": "central-michigan-chippewas",
+    "file": "Central Michigan Chippewas.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2117.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 54,
+    "espn_id": "829",
+    "abbreviation": "CMST",
+    "name": "Central Missouri Mules",
+    "slug": "central-missouri-mules",
+    "file": "Central Missouri Mules.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2118.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 55,
+    "espn_id": "118",
+    "abbreviation": "CofC",
+    "name": "Charleston Cougars",
+    "slug": "charleston-cougars",
+    "file": "Charleston Cougars.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/232.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 56,
+    "espn_id": "329",
+    "abbreviation": "CHSO",
+    "name": "Charleston Southern Buccaneers",
+    "slug": "charleston-southern-buccaneers",
+    "file": "Charleston Southern Buccaneers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2127.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 57,
+    "espn_id": "180",
+    "abbreviation": "CLT",
+    "name": "Charlotte 49ers",
+    "slug": "charlotte-49ers",
+    "file": "Charlotte 49ers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2429.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 58,
+    "espn_id": "330",
+    "abbreviation": "UTC",
+    "name": "Chattanooga Mocs",
+    "slug": "chattanooga-mocs",
+    "file": "Chattanooga Mocs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/236.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 59,
+    "espn_id": "331",
+    "abbreviation": "CHIC",
+    "name": "Chicago St Cougars",
+    "slug": "chicago-st-cougars",
+    "file": "Chicago St Cougars.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2130.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 60,
+    "espn_id": "161",
+    "abbreviation": "CIN",
+    "name": "Cincinnati Bearcats",
+    "slug": "cincinnati-bearcats",
+    "file": "Cincinnati Bearcats.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2132.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 61,
+    "espn_id": "117",
+    "abbreviation": "CLEM",
+    "name": "Clemson Tigers",
+    "slug": "clemson-tigers",
+    "file": "Clemson Tigers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/228.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 62,
+    "espn_id": "332",
+    "abbreviation": "CLEV",
+    "name": "Cleveland State Vikings",
+    "slug": "cleveland-state-vikings",
+    "file": "Cleveland State Vikings.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/325.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 63,
+    "espn_id": "146",
+    "abbreviation": "CCU",
+    "name": "Coastal Carolina Chanticleers",
+    "slug": "coastal-carolina-chanticleers",
+    "file": "Coastal Carolina Chanticleers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/324.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 64,
+    "espn_id": "1248",
+    "abbreviation": "COE",
+    "name": "Coe Kohawks",
+    "slug": "coe-kohawks",
+    "file": "Coe Kohawks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2141.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 65,
+    "espn_id": "333",
+    "abbreviation": "COLG",
+    "name": "Colgate Raiders",
+    "slug": "colgate-raiders",
+    "file": "Colgate Raiders.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2142.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 66,
+    "espn_id": "334",
+    "abbreviation": "COLO",
+    "name": "Colorado Buffaloes",
+    "slug": "colorado-buffaloes",
+    "file": "Colorado Buffaloes.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/38.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 67,
+    "espn_id": "335",
+    "abbreviation": "CSU",
+    "name": "Colorado State Rams",
+    "slug": "colorado-state-rams",
+    "file": "Colorado State Rams.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/36.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 68,
+    "espn_id": "284",
+    "abbreviation": "CLMB",
+    "name": "Columbia Lions",
+    "slug": "columbia-lions",
+    "file": "Columbia Lions.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/171.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 69,
+    "espn_id": "1067",
+    "abbreviation": "CONC",
+    "name": "Concordia St. Paul Golden Bears",
+    "slug": "concordia-st-paul-golden-bears",
+    "file": "Concordia St. Paul Golden Bears.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/3066.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 70,
+    "espn_id": "162",
+    "abbreviation": "COPP",
+    "name": "Coppin State Eagles",
+    "slug": "coppin-state-eagles",
+    "file": "Coppin State Eagles.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2154.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 71,
+    "espn_id": "928",
+    "abbreviation": "CRIA",
+    "name": "Cornell (IA) Rams",
+    "slug": "cornell-ia-rams",
+    "file": "Cornell (IA) Rams.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2155.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 72,
+    "espn_id": "336",
+    "abbreviation": "COR",
+    "name": "Cornell Big Red",
+    "slug": "cornell-big-red",
+    "file": "Cornell Big Red.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/172.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 73,
+    "espn_id": "98",
+    "abbreviation": "CREI",
+    "name": "Creighton Bluejays",
+    "slug": "creighton-bluejays",
+    "file": "Creighton Bluejays.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/156.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 74,
+    "espn_id": "263",
+    "abbreviation": "DBU",
+    "name": "Dallas Baptist Patriots",
+    "slug": "dallas-baptist-patriots",
+    "file": "Dallas Baptist Patriots.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2164.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 75,
+    "espn_id": "100",
+    "abbreviation": "DART",
+    "name": "Dartmouth Big Green",
+    "slug": "dartmouth-big-green",
+    "file": "Dartmouth Big Green.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/159.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 76,
+    "espn_id": "129820",
+    "abbreviation": "DAV",
+    "name": "Davenport Panthers",
+    "slug": "davenport-panthers",
+    "file": "Davenport Panthers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/3092.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 77,
+    "espn_id": "337",
+    "abbreviation": "DAV",
+    "name": "Davidson Wildcats",
+    "slug": "davidson-wildcats",
+    "file": "Davidson Wildcats.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2166.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 78,
+    "espn_id": "338",
+    "abbreviation": "DAY",
+    "name": "Dayton Flyers",
+    "slug": "dayton-flyers",
+    "file": "Dayton Flyers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2168.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 79,
+    "espn_id": "342",
+    "abbreviation": "DEP",
+    "name": "DePaul Blue Demons",
+    "slug": "depaul-blue-demons",
+    "file": "DePaul Blue Demons.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/305.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 80,
+    "espn_id": "1286",
+    "abbreviation": "DEP",
+    "name": "DePauw Tigers",
+    "slug": "depauw-tigers",
+    "file": "DePauw Tigers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/83.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 81,
+    "espn_id": "339",
+    "abbreviation": "DEL",
+    "name": "Delaware Blue Hens",
+    "slug": "delaware-blue-hens",
+    "file": "Delaware Blue Hens.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/48.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 82,
+    "espn_id": "340",
+    "abbreviation": "DSU",
+    "name": "Delaware State Hornets",
+    "slug": "delaware-state-hornets",
+    "file": "Delaware State Hornets.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2169.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 83,
+    "espn_id": "341",
+    "abbreviation": "DEN",
+    "name": "Denver Pioneers",
+    "slug": "denver-pioneers",
+    "file": "Denver Pioneers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2172.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 84,
+    "espn_id": "343",
+    "abbreviation": "DET",
+    "name": "Detroit Mercy Titans",
+    "slug": "detroit-mercy-titans",
+    "file": "Detroit Mercy Titans.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2174.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 85,
+    "espn_id": "344",
+    "abbreviation": "DRKE",
+    "name": "Drake Bulldogs",
+    "slug": "drake-bulldogs",
+    "file": "Drake Bulldogs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2181.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 86,
+    "espn_id": "345",
+    "abbreviation": "DREX",
+    "name": "Drexel Dragons",
+    "slug": "drexel-dragons",
+    "file": "Drexel Dragons.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2182.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 87,
+    "espn_id": "93",
+    "abbreviation": "DUKE",
+    "name": "Duke Blue Devils",
+    "slug": "duke-blue-devils",
+    "file": "Duke Blue Devils.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 88,
+    "espn_id": "346",
+    "abbreviation": "DUQ",
+    "name": "Duquesne Dukes",
+    "slug": "duquesne-dukes",
+    "file": "Duquesne Dukes.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2184.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 89,
+    "espn_id": "94",
+    "abbreviation": "ECU",
+    "name": "East Carolina Pirates",
+    "slug": "east-carolina-pirates",
+    "file": "East Carolina Pirates.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 90,
+    "espn_id": "304",
+    "abbreviation": "ETSU",
+    "name": "East Tennessee State Buccaneers",
+    "slug": "east-tennessee-state-buccaneers",
+    "file": "East Tennessee State Buccaneers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2193.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 91,
+    "espn_id": "347",
+    "abbreviation": "EIU",
+    "name": "Eastern Illinois Panthers",
+    "slug": "eastern-illinois-panthers",
+    "file": "Eastern Illinois Panthers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2197.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 92,
+    "espn_id": "348",
+    "abbreviation": "EKU",
+    "name": "Eastern Kentucky Colonels",
+    "slug": "eastern-kentucky-colonels",
+    "file": "Eastern Kentucky Colonels.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2198.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 93,
+    "espn_id": "349",
+    "abbreviation": "EMU",
+    "name": "Eastern Michigan Eagles",
+    "slug": "eastern-michigan-eagles",
+    "file": "Eastern Michigan Eagles.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2199.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 94,
+    "espn_id": "350",
+    "abbreviation": "EWU",
+    "name": "Eastern Washington Eagles",
+    "slug": "eastern-washington-eagles",
+    "file": "Eastern Washington Eagles.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/331.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 95,
+    "espn_id": "303",
+    "abbreviation": "ELON",
+    "name": "Elon Phoenix",
+    "slug": "elon-phoenix",
+    "file": "Elon Phoenix.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2210.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 96,
+    "espn_id": "830",
+    "abbreviation": "EMPO",
+    "name": "Emporia State Hornets",
+    "slug": "emporia-state-hornets",
+    "file": "Emporia State Hornets.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2214.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 97,
+    "espn_id": "149",
+    "abbreviation": "EVAN",
+    "name": "Evansville Purple Aces",
+    "slug": "evansville-purple-aces",
+    "file": "Evansville Purple Aces.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/339.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 98,
+    "espn_id": "351",
+    "abbreviation": "FAIR",
+    "name": "Fairfield Stags",
+    "slug": "fairfield-stags",
+    "file": "Fairfield Stags.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2217.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 99,
+    "espn_id": "352",
+    "abbreviation": "FDU",
+    "name": "Fairleigh Dickinson Knights",
+    "slug": "fairleigh-dickinson-knights",
+    "file": "Fairleigh Dickinson Knights.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/161.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 100,
+    "espn_id": "353",
+    "abbreviation": "FAMU",
+    "name": "Florida A&M Rattlers",
+    "slug": "florida-a-and-m-rattlers",
+    "file": "Florida A&M Rattlers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/50.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 101,
+    "espn_id": "163",
+    "abbreviation": "FAU",
+    "name": "Florida Atlantic Owls",
+    "slug": "florida-atlantic-owls",
+    "file": "Florida Atlantic Owls.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2226.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 102,
+    "espn_id": "75",
+    "abbreviation": "FLA",
+    "name": "Florida Gators",
+    "slug": "florida-gators",
+    "file": "Florida Gators.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 103,
+    "espn_id": "291",
+    "abbreviation": "FGCU",
+    "name": "Florida Gulf Coast Eagles",
+    "slug": "florida-gulf-coast-eagles",
+    "file": "Florida Gulf Coast Eagles.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/526.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 104,
+    "espn_id": "164",
+    "abbreviation": "FIU",
+    "name": "Florida International Panthers",
+    "slug": "florida-international-panthers",
+    "file": "Florida International Panthers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2229.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 105,
+    "espn_id": "72",
+    "abbreviation": "FSU",
+    "name": "Florida State Seminoles",
+    "slug": "florida-state-seminoles",
+    "file": "Florida State Seminoles.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/52.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 106,
+    "espn_id": "354",
+    "abbreviation": "FOR",
+    "name": "Fordham Rams",
+    "slug": "fordham-rams",
+    "file": "Fordham Rams.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2230.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 107,
+    "espn_id": "137",
+    "abbreviation": "FRES",
+    "name": "Fresno State Bulldogs",
+    "slug": "fresno-state-bulldogs",
+    "file": "Fresno State Bulldogs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/278.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 108,
+    "espn_id": "355",
+    "abbreviation": "FUR",
+    "name": "Furman Paladins",
+    "slug": "furman-paladins",
+    "file": "Furman Paladins.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/231.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 109,
+    "espn_id": "356",
+    "abbreviation": "GWEB",
+    "name": "Gardner-Webb Runnin' Bulldogs",
+    "slug": "gardner-webb-runnin-bulldogs",
+    "file": "Gardner-Webb Runnin' Bulldogs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2241.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 110,
+    "espn_id": "166",
+    "abbreviation": "GMU",
+    "name": "George Mason Patriots",
+    "slug": "george-mason-patriots",
+    "file": "George Mason Patriots.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2244.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 111,
+    "espn_id": "71",
+    "abbreviation": "GW",
+    "name": "George Washington Revolutionaries",
+    "slug": "george-washington-revolutionaries",
+    "file": "George Washington Revolutionaries.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/45.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 112,
+    "espn_id": "357",
+    "abbreviation": "GTWN",
+    "name": "Georgetown Hoyas",
+    "slug": "georgetown-hoyas",
+    "file": "Georgetown Hoyas.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/46.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 113,
+    "espn_id": "78",
+    "abbreviation": "UGA",
+    "name": "Georgia Bulldogs",
+    "slug": "georgia-bulldogs",
+    "file": "Georgia Bulldogs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 114,
+    "espn_id": "138",
+    "abbreviation": "GASO",
+    "name": "Georgia Southern Eagles",
+    "slug": "georgia-southern-eagles",
+    "file": "Georgia Southern Eagles.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/290.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 115,
+    "espn_id": "358",
+    "abbreviation": "GAST",
+    "name": "Georgia State Panthers",
+    "slug": "georgia-state-panthers",
+    "file": "Georgia State Panthers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2247.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 116,
+    "espn_id": "77",
+    "abbreviation": "GT",
+    "name": "Georgia Tech Yellow Jackets",
+    "slug": "georgia-tech-yellow-jackets",
+    "file": "Georgia Tech Yellow Jackets.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/59.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 117,
+    "espn_id": "287",
+    "abbreviation": "GONZ",
+    "name": "Gonzaga Bulldogs",
+    "slug": "gonzaga-bulldogs",
+    "file": "Gonzaga Bulldogs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2250.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 118,
+    "espn_id": "359",
+    "abbreviation": "GRAM",
+    "name": "Grambling Tigers",
+    "slug": "grambling-tigers",
+    "file": "Grambling Tigers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2755.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 119,
+    "espn_id": "360",
+    "abbreviation": "GCU",
+    "name": "Grand Canyon Lopes",
+    "slug": "grand-canyon-lopes",
+    "file": "Grand Canyon Lopes.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2253.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 120,
+    "espn_id": "1190",
+    "abbreviation": "GV",
+    "name": "Grand View Vikings",
+    "slug": "grand-view-vikings",
+    "file": "Grand View Vikings.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2254.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 121,
+    "espn_id": "361",
+    "abbreviation": "GB",
+    "name": "Green Bay Phoenix",
+    "slug": "green-bay-phoenix",
+    "file": "Green Bay Phoenix.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2739.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 122,
+    "espn_id": "362",
+    "abbreviation": "HAMP",
+    "name": "Hampton Pirates",
+    "slug": "hampton-pirates",
+    "file": "Hampton Pirates.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2261.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 123,
+    "espn_id": "70",
+    "abbreviation": "HART",
+    "name": "Hartford Hawks",
+    "slug": "hartford-hawks",
+    "file": "Hartford Hawks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/42.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 124,
+    "espn_id": "363",
+    "abbreviation": "HARV",
+    "name": "Harvard Crimson",
+    "slug": "harvard-crimson",
+    "file": "Harvard Crimson.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/108.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 125,
+    "espn_id": "79",
+    "abbreviation": "HAW",
+    "name": "Hawai'i Rainbow Warriors",
+    "slug": "hawaii-rainbow-warriors",
+    "file": "Hawai'i Rainbow Warriors.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/62.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 126,
+    "espn_id": "832",
+    "abbreviation": "HPAC",
+    "name": "Hawaiʻi Pacific Sea Warriors",
+    "slug": "hawai-i-pacific-sea-warriors",
+    "file": "Hawaiʻi Pacific Sea Warriors.png",
+    "source": "https://a.espncdn.com/guid/cf8e81e2-4cc5-310a-838f-c046b0d505b7/logos/default.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 127,
+    "espn_id": "364",
+    "abbreviation": "HP",
+    "name": "High Point Panthers",
+    "slug": "high-point-panthers",
+    "file": "High Point Panthers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2272.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 128,
+    "espn_id": "365",
+    "abbreviation": "HOF",
+    "name": "Hofstra Pride",
+    "slug": "hofstra-pride",
+    "file": "Hofstra Pride.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2275.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 129,
+    "espn_id": "366",
+    "abbreviation": "HC",
+    "name": "Holy Cross Crusaders",
+    "slug": "holy-cross-crusaders",
+    "file": "Holy Cross Crusaders.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/107.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 130,
+    "espn_id": "367",
+    "abbreviation": "HBU",
+    "name": "Houston Christian Huskies",
+    "slug": "houston-christian-huskies",
+    "file": "Houston Christian Huskies.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2277.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 131,
+    "espn_id": "124",
+    "abbreviation": "HOU",
+    "name": "Houston Cougars",
+    "slug": "houston-cougars",
+    "file": "Houston Cougars.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 132,
+    "espn_id": "368",
+    "abbreviation": "HOW",
+    "name": "Howard Bison",
+    "slug": "howard-bison",
+    "file": "Howard Bison.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/47.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 133,
+    "espn_id": "375",
+    "abbreviation": "IUPU",
+    "name": "IU Indianapolis Jaguars",
+    "slug": "iu-indianapolis-jaguars",
+    "file": "IU Indianapolis Jaguars.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/85.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 134,
+    "espn_id": "370",
+    "abbreviation": "IDST",
+    "name": "Idaho State Bengals",
+    "slug": "idaho-state-bengals",
+    "file": "Idaho State Bengals.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/304.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 135,
+    "espn_id": "369",
+    "abbreviation": "IDHO",
+    "name": "Idaho Vandals",
+    "slug": "idaho-vandals",
+    "file": "Idaho Vandals.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/70.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 136,
+    "espn_id": "153",
+    "abbreviation": "ILL",
+    "name": "Illinois Fighting Illini",
+    "slug": "illinois-fighting-illini",
+    "file": "Illinois Fighting Illini.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 137,
+    "espn_id": "288",
+    "abbreviation": "ILST",
+    "name": "Illinois State Redbirds",
+    "slug": "illinois-state-redbirds",
+    "file": "Illinois State Redbirds.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2287.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 138,
+    "espn_id": "371",
+    "abbreviation": "IW",
+    "name": "Incarnate Word Cardinals",
+    "slug": "incarnate-word-cardinals",
+    "file": "Incarnate Word Cardinals.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2916.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 139,
+    "espn_id": "294",
+    "abbreviation": "IU",
+    "name": "Indiana Hoosiers",
+    "slug": "indiana-hoosiers",
+    "file": "Indiana Hoosiers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 140,
+    "espn_id": "308",
+    "abbreviation": "ISA",
+    "name": "Indiana State Sycamores",
+    "slug": "indiana-state-sycamores",
+    "file": "Indiana State Sycamores.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/282.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 141,
+    "espn_id": "372",
+    "abbreviation": "IONA",
+    "name": "Iona Gaels",
+    "slug": "iona-gaels",
+    "file": "Iona Gaels.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/314.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 142,
+    "espn_id": "167",
+    "abbreviation": "IOWA",
+    "name": "Iowa Hawkeyes",
+    "slug": "iowa-hawkeyes",
+    "file": "Iowa Hawkeyes.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 143,
+    "espn_id": "373",
+    "abbreviation": "ISU",
+    "name": "Iowa State Cyclones",
+    "slug": "iowa-state-cyclones",
+    "file": "Iowa State Cyclones.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/66.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 144,
+    "espn_id": "285",
+    "abbreviation": "JACS",
+    "name": "Jackson State Tigers",
+    "slug": "jackson-state-tigers",
+    "file": "Jackson State Tigers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2296.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 145,
+    "espn_id": "139",
+    "abbreviation": "JAX",
+    "name": "Jacksonville Dolphins",
+    "slug": "jacksonville-dolphins",
+    "file": "Jacksonville Dolphins.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/294.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 146,
+    "espn_id": "73",
+    "abbreviation": "JVST",
+    "name": "Jacksonville State Gamecocks",
+    "slug": "jacksonville-state-gamecocks",
+    "file": "Jacksonville State Gamecocks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/55.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 147,
+    "espn_id": "129",
+    "abbreviation": "JMU",
+    "name": "James Madison Dukes",
+    "slug": "james-madison-dukes",
+    "file": "James Madison Dukes.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/256.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 148,
+    "espn_id": "451",
+    "abbreviation": "KC",
+    "name": "Kansas City Roos",
+    "slug": "kansas-city-roos",
+    "file": "Kansas City Roos.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/140.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 149,
+    "espn_id": "168",
+    "abbreviation": "KU",
+    "name": "Kansas Jayhawks",
+    "slug": "kansas-jayhawks",
+    "file": "Kansas Jayhawks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2305.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 150,
+    "espn_id": "264",
+    "abbreviation": "KSU",
+    "name": "Kansas State Wildcats",
+    "slug": "kansas-state-wildcats",
+    "file": "Kansas State Wildcats.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2306.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 151,
+    "espn_id": "307",
+    "abbreviation": "KSU",
+    "name": "Kennesaw State Owls",
+    "slug": "kennesaw-state-owls",
+    "file": "Kennesaw State Owls.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/338.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 152,
+    "espn_id": "169",
+    "abbreviation": "KENT",
+    "name": "Kent State Golden Flashes",
+    "slug": "kent-state-golden-flashes",
+    "file": "Kent State Golden Flashes.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2309.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 153,
+    "espn_id": "82",
+    "abbreviation": "UK",
+    "name": "Kentucky Wildcats",
+    "slug": "kentucky-wildcats",
+    "file": "Kentucky Wildcats.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 154,
+    "espn_id": "184",
+    "abbreviation": "UNO",
+    "name": "LSU New Orleans Privateers",
+    "slug": "lsu-new-orleans-privateers",
+    "file": "LSU New Orleans Privateers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2443.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 155,
+    "espn_id": "85",
+    "abbreviation": "LSU",
+    "name": "LSU Tigers",
+    "slug": "lsu-tigers",
+    "file": "LSU Tigers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 156,
+    "espn_id": "376",
+    "abbreviation": "LAS",
+    "name": "La Salle Explorers",
+    "slug": "la-salle-explorers",
+    "file": "La Salle Explorers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2325.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 157,
+    "espn_id": "145",
+    "abbreviation": "LAF",
+    "name": "Lafayette Leopards",
+    "slug": "lafayette-leopards",
+    "file": "Lafayette Leopards.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/322.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 158,
+    "espn_id": "170",
+    "abbreviation": "LAM",
+    "name": "Lamar Cardinals",
+    "slug": "lamar-cardinals",
+    "file": "Lamar Cardinals.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2320.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 159,
+    "espn_id": "171",
+    "abbreviation": "LEM",
+    "name": "Le Moyne Dolphins",
+    "slug": "le-moyne-dolphins",
+    "file": "Le Moyne Dolphins.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2330.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 160,
+    "espn_id": "377",
+    "abbreviation": "LEH",
+    "name": "Lehigh Mountain Hawks",
+    "slug": "lehigh-mountain-hawks",
+    "file": "Lehigh Mountain Hawks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2329.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 161,
+    "espn_id": "833",
+    "abbreviation": "LENR",
+    "name": "Lenoir Rhyne Bears",
+    "slug": "lenoir-rhyne-bears",
+    "file": "Lenoir Rhyne Bears.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2331.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 162,
+    "espn_id": "172",
+    "abbreviation": "LIB",
+    "name": "Liberty Flames",
+    "slug": "liberty-flames",
+    "file": "Liberty Flames.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2335.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 163,
+    "espn_id": "926",
+    "abbreviation": "LIN",
+    "name": "Lindenwood Lions",
+    "slug": "lindenwood-lions",
+    "file": "Lindenwood Lions.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2815.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 164,
+    "espn_id": "1247",
+    "abbreviation": "LIN",
+    "name": "Linfield Wildcats",
+    "slug": "linfield-wildcats",
+    "file": "Linfield Wildcats.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/203.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 165,
+    "espn_id": "378",
+    "abbreviation": "LIP",
+    "name": "Lipscomb Bisons",
+    "slug": "lipscomb-bisons",
+    "file": "Lipscomb Bisons.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/288.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 166,
+    "espn_id": "261",
+    "abbreviation": "UALR",
+    "name": "Little Rock Trojans",
+    "slug": "little-rock-trojans",
+    "file": "Little Rock Trojans.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2031.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 167,
+    "espn_id": "141",
+    "abbreviation": "LBSU",
+    "name": "Long Beach State Beach",
+    "slug": "long-beach-state-beach",
+    "file": "Long Beach State Beach.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/299.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 168,
+    "espn_id": "379",
+    "abbreviation": "LIU",
+    "name": "Long Island University Sharks",
+    "slug": "long-island-university-sharks",
+    "file": "Long Island University Sharks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2341.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 169,
+    "espn_id": "380",
+    "abbreviation": "LONG",
+    "name": "Longwood Lancers",
+    "slug": "longwood-lancers",
+    "file": "Longwood Lancers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2344.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 170,
+    "espn_id": "1189",
+    "abbreviation": "",
+    "name": "Loras Duhawks",
+    "slug": "loras-duhawks",
+    "file": "Loras Duhawks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/263.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 171,
+    "espn_id": "144",
+    "abbreviation": "UL",
+    "name": "Louisiana Ragin' Cajuns",
+    "slug": "louisiana-ragin-cajuns",
+    "file": "Louisiana Ragin' Cajuns.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/309.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 172,
+    "espn_id": "173",
+    "abbreviation": "LT",
+    "name": "Louisiana Tech Bulldogs",
+    "slug": "louisiana-tech-bulldogs",
+    "file": "Louisiana Tech Bulldogs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2348.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 173,
+    "espn_id": "83",
+    "abbreviation": "LOU",
+    "name": "Louisville Cardinals",
+    "slug": "louisville-cardinals",
+    "file": "Louisville Cardinals.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 174,
+    "espn_id": "381",
+    "abbreviation": "LUC",
+    "name": "Loyola Chicago Ramblers",
+    "slug": "loyola-chicago-ramblers",
+    "file": "Loyola Chicago Ramblers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2350.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 175,
+    "espn_id": "382",
+    "abbreviation": "L-MD",
+    "name": "Loyola Maryland Greyhounds",
+    "slug": "loyola-maryland-greyhounds",
+    "file": "Loyola Maryland Greyhounds.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2352.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 176,
+    "espn_id": "174",
+    "abbreviation": "LMU",
+    "name": "Loyola Marymount Lions",
+    "slug": "loyola-marymount-lions",
+    "file": "Loyola Marymount Lions.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2351.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 177,
+    "espn_id": "259",
+    "abbreviation": "ME",
+    "name": "Maine Black Bears",
+    "slug": "maine-black-bears",
+    "file": "Maine Black Bears.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/311.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 178,
+    "espn_id": "265",
+    "abbreviation": "MAN",
+    "name": "Manhattan Jaspers",
+    "slug": "manhattan-jaspers",
+    "file": "Manhattan Jaspers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2363.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 179,
+    "espn_id": "175",
+    "abbreviation": "MRST",
+    "name": "Marist Red Foxes",
+    "slug": "marist-red-foxes",
+    "file": "Marist Red Foxes.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2368.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 180,
+    "espn_id": "383",
+    "abbreviation": "MARQ",
+    "name": "Marquette Golden Eagles",
+    "slug": "marquette-golden-eagles",
+    "file": "Marquette Golden Eagles.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/269.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 181,
+    "espn_id": "384",
+    "abbreviation": "MRSH",
+    "name": "Marshall Thundering Herd",
+    "slug": "marshall-thundering-herd",
+    "file": "Marshall Thundering Herd.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/276.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 182,
+    "espn_id": "385",
+    "abbreviation": "UMES",
+    "name": "Maryland Eastern Shore Hawks",
+    "slug": "maryland-eastern-shore-hawks",
+    "file": "Maryland Eastern Shore Hawks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2379.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 183,
+    "espn_id": "87",
+    "abbreviation": "MD",
+    "name": "Maryland Terrapins",
+    "slug": "maryland-terrapins",
+    "file": "Maryland Terrapins.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/120.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 184,
+    "espn_id": "386",
+    "abbreviation": "MASS",
+    "name": "Massachusetts Minutemen",
+    "slug": "massachusetts-minutemen",
+    "file": "Massachusetts Minutemen.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/113.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 185,
+    "espn_id": "387",
+    "abbreviation": "MCN",
+    "name": "McNeese Cowboys",
+    "slug": "mcneese-cowboys",
+    "file": "McNeese Cowboys.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2377.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 186,
+    "espn_id": "119",
+    "abbreviation": "MEM",
+    "name": "Memphis Tigers",
+    "slug": "memphis-tigers",
+    "file": "Memphis Tigers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 187,
+    "espn_id": "295",
+    "abbreviation": "MERC",
+    "name": "Mercer Bears",
+    "slug": "mercer-bears",
+    "file": "Mercer Bears.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2382.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 188,
+    "espn_id": "129698",
+    "abbreviation": "MER",
+    "name": "Mercyhurst Lakers",
+    "slug": "mercyhurst-lakers",
+    "file": "Mercyhurst Lakers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2385.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 189,
+    "espn_id": "1148",
+    "abbreviation": "MRMK",
+    "name": "Merrimack Warriors",
+    "slug": "merrimack-warriors",
+    "file": "Merrimack Warriors.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2771.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 190,
+    "espn_id": "107",
+    "abbreviation": "M-OH",
+    "name": "Miami (OH) RedHawks",
+    "slug": "miami-oh-redhawks",
+    "file": "Miami (OH) RedHawks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/193.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 191,
+    "espn_id": "176",
+    "abbreviation": "MIA",
+    "name": "Miami Hurricanes",
+    "slug": "miami-hurricanes",
+    "file": "Miami Hurricanes.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 192,
+    "espn_id": "88",
+    "abbreviation": "MSU",
+    "name": "Michigan State Spartans",
+    "slug": "michigan-state-spartans",
+    "file": "Michigan State Spartans.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 193,
+    "espn_id": "89",
+    "abbreviation": "MICH",
+    "name": "Michigan Wolverines",
+    "slug": "michigan-wolverines",
+    "file": "Michigan Wolverines.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 194,
+    "espn_id": "177",
+    "abbreviation": "MTSU",
+    "name": "Middle Tennessee Blue Raiders",
+    "slug": "middle-tennessee-blue-raiders",
+    "file": "Middle Tennessee Blue Raiders.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2393.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 195,
+    "espn_id": "135",
+    "abbreviation": "MILW",
+    "name": "Milwaukee Panthers",
+    "slug": "milwaukee-panthers",
+    "file": "Milwaukee Panthers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/270.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 196,
+    "espn_id": "90",
+    "abbreviation": "MINN",
+    "name": "Minnesota Golden Gophers",
+    "slug": "minnesota-golden-gophers",
+    "file": "Minnesota Golden Gophers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 197,
+    "espn_id": "150",
+    "abbreviation": "MSST",
+    "name": "Mississippi State Bulldogs",
+    "slug": "mississippi-state-bulldogs",
+    "file": "Mississippi State Bulldogs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/344.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 198,
+    "espn_id": "388",
+    "abbreviation": "MVSU",
+    "name": "Mississippi Valley State Delta Devils",
+    "slug": "mississippi-valley-state-delta-devils",
+    "file": "Mississippi Valley State Delta Devils.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2400.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 199,
+    "espn_id": "197",
+    "abbreviation": "MOST",
+    "name": "Missouri State Bears",
+    "slug": "missouri-state-bears",
+    "file": "Missouri State Bears.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2623.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 200,
+    "espn_id": "91",
+    "abbreviation": "MIZZ",
+    "name": "Missouri Tigers",
+    "slug": "missouri-tigers",
+    "file": "Missouri Tigers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 201,
+    "espn_id": "178",
+    "abbreviation": "MONM",
+    "name": "Monmouth Hawks",
+    "slug": "monmouth-hawks",
+    "file": "Monmouth Hawks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2405.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 202,
+    "espn_id": "389",
+    "abbreviation": "MONT",
+    "name": "Montana Grizzlies",
+    "slug": "montana-grizzlies",
+    "file": "Montana Grizzlies.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/149.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 203,
+    "espn_id": "390",
+    "abbreviation": "MTST",
+    "name": "Montana State Bobcats",
+    "slug": "montana-state-bobcats",
+    "file": "Montana State Bobcats.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/147.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 204,
+    "espn_id": "391",
+    "abbreviation": "MORE",
+    "name": "Morehead State Eagles",
+    "slug": "morehead-state-eagles",
+    "file": "Morehead State Eagles.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2413.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 205,
+    "espn_id": "392",
+    "abbreviation": "MORG",
+    "name": "Morgan State Bears",
+    "slug": "morgan-state-bears",
+    "file": "Morgan State Bears.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2415.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 206,
+    "espn_id": "393",
+    "abbreviation": "MSM",
+    "name": "Mount St. Mary's Mountaineers",
+    "slug": "mount-st-marys-mountaineers",
+    "file": "Mount St. Mary's Mountaineers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/116.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 207,
+    "espn_id": "394",
+    "abbreviation": "MUR",
+    "name": "Murray State Racers",
+    "slug": "murray-state-racers",
+    "file": "Murray State Racers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/93.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 208,
+    "espn_id": "95",
+    "abbreviation": "NCST",
+    "name": "NC State Wolfpack",
+    "slug": "nc-state-wolfpack",
+    "file": "NC State Wolfpack.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/152.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 209,
+    "espn_id": "395",
+    "abbreviation": "NJIT",
+    "name": "NJIT Highlanders",
+    "slug": "njit-highlanders",
+    "file": "NJIT Highlanders.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2885.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 210,
+    "espn_id": "179",
+    "abbreviation": "NAVY",
+    "name": "Navy Midshipmen",
+    "slug": "navy-midshipmen",
+    "file": "Navy Midshipmen.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2426.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 211,
+    "espn_id": "99",
+    "abbreviation": "NEB",
+    "name": "Nebraska Cornhuskers",
+    "slug": "nebraska-cornhuskers",
+    "file": "Nebraska Cornhuskers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 212,
+    "espn_id": "849",
+    "abbreviation": "NBKE",
+    "name": "Nebraska Kearney Lopers",
+    "slug": "nebraska-kearney-lopers",
+    "file": "Nebraska Kearney Lopers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2438.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 213,
+    "espn_id": "183",
+    "abbreviation": "NEV",
+    "name": "Nevada Wolf Pack",
+    "slug": "nevada-wolf-pack",
+    "file": "Nevada Wolf Pack.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2440.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 214,
+    "espn_id": "397",
+    "abbreviation": "UNH",
+    "name": "New Hampshire Wildcats",
+    "slug": "new-hampshire-wildcats",
+    "file": "New Hampshire Wildcats.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/160.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 215,
+    "espn_id": "129706",
+    "abbreviation": "NHVN",
+    "name": "New Haven Chargers",
+    "slug": "new-haven-chargers",
+    "file": "New Haven Chargers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2441.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 216,
+    "espn_id": "104",
+    "abbreviation": "UNM",
+    "name": "New Mexico Lobos",
+    "slug": "new-mexico-lobos",
+    "file": "New Mexico Lobos.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/167.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 217,
+    "espn_id": "103",
+    "abbreviation": "NMSU",
+    "name": "New Mexico State Aggies",
+    "slug": "new-mexico-state-aggies",
+    "file": "New Mexico State Aggies.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/166.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 218,
+    "espn_id": "398",
+    "abbreviation": "NIAG",
+    "name": "Niagara Purple Eagles",
+    "slug": "niagara-purple-eagles",
+    "file": "Niagara Purple Eagles.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/315.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 219,
+    "espn_id": "399",
+    "abbreviation": "NICH",
+    "name": "Nicholls Colonels",
+    "slug": "nicholls-colonels",
+    "file": "Nicholls Colonels.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2447.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 220,
+    "espn_id": "400",
+    "abbreviation": "NORF",
+    "name": "Norfolk State Spartans",
+    "slug": "norfolk-state-spartans",
+    "file": "Norfolk State Spartans.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2450.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 221,
+    "espn_id": "1103",
+    "abbreviation": "UNA",
+    "name": "North Alabama Lions",
+    "slug": "north-alabama-lions",
+    "file": "North Alabama Lions.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2453.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 222,
+    "espn_id": "401",
+    "abbreviation": "NCAT",
+    "name": "North Carolina A&T Aggies",
+    "slug": "north-carolina-a-and-t-aggies",
+    "file": "North Carolina A&T Aggies.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2448.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 223,
+    "espn_id": "402",
+    "abbreviation": "NCCU",
+    "name": "North Carolina Central Eagles",
+    "slug": "north-carolina-central-eagles",
+    "file": "North Carolina Central Eagles.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2428.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 224,
+    "espn_id": "96",
+    "abbreviation": "UNC",
+    "name": "North Carolina Tar Heels",
+    "slug": "north-carolina-tar-heels",
+    "file": "North Carolina Tar Heels.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 225,
+    "espn_id": "403",
+    "abbreviation": "UND",
+    "name": "North Dakota Fighting Hawks",
+    "slug": "north-dakota-fighting-hawks",
+    "file": "North Dakota Fighting Hawks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/155.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 226,
+    "espn_id": "310",
+    "abbreviation": "NDST",
+    "name": "North Dakota State Bison",
+    "slug": "north-dakota-state-bison",
+    "file": "North Dakota State Bison.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2449.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 227,
+    "espn_id": "296",
+    "abbreviation": "NFLA",
+    "name": "North Florida Ospreys",
+    "slug": "north-florida-ospreys",
+    "file": "North Florida Ospreys.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2454.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 228,
+    "espn_id": "404",
+    "abbreviation": "UNT",
+    "name": "North Texas Mean Green",
+    "slug": "north-texas-mean-green",
+    "file": "North Texas Mean Green.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/249.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 229,
+    "espn_id": "405",
+    "abbreviation": "NE",
+    "name": "Northeastern Huskies",
+    "slug": "northeastern-huskies",
+    "file": "Northeastern Huskies.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/111.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 230,
+    "espn_id": "406",
+    "abbreviation": "NAU",
+    "name": "Northern Arizona Lumberjacks",
+    "slug": "northern-arizona-lumberjacks",
+    "file": "Northern Arizona Lumberjacks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2464.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 231,
+    "espn_id": "407",
+    "abbreviation": "UNCO",
+    "name": "Northern Colorado Bears",
+    "slug": "northern-colorado-bears",
+    "file": "Northern Colorado Bears.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2458.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 232,
+    "espn_id": "408",
+    "abbreviation": "NIU",
+    "name": "Northern Illinois Huskies",
+    "slug": "northern-illinois-huskies",
+    "file": "Northern Illinois Huskies.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2459.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 233,
+    "espn_id": "409",
+    "abbreviation": "UNI",
+    "name": "Northern Iowa Panthers",
+    "slug": "northern-iowa-panthers",
+    "file": "Northern Iowa Panthers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2460.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 234,
+    "espn_id": "410",
+    "abbreviation": "NKU",
+    "name": "Northern Kentucky Norse",
+    "slug": "northern-kentucky-norse",
+    "file": "Northern Kentucky Norse.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/94.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 235,
+    "espn_id": "186",
+    "abbreviation": "NWST",
+    "name": "Northwestern State Demons",
+    "slug": "northwestern-state-demons",
+    "file": "Northwestern State Demons.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2466.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 236,
+    "espn_id": "411",
+    "abbreviation": "NU",
+    "name": "Northwestern Wildcats",
+    "slug": "northwestern-wildcats",
+    "file": "Northwestern Wildcats.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/77.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 237,
+    "espn_id": "81",
+    "abbreviation": "ND",
+    "name": "Notre Dame Fighting Irish",
+    "slug": "notre-dame-fighting-irish",
+    "file": "Notre Dame Fighting Irish.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 238,
+    "espn_id": "412",
+    "abbreviation": "OAK",
+    "name": "Oakland Golden Grizzlies",
+    "slug": "oakland-golden-grizzlies",
+    "file": "Oakland Golden Grizzlies.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2473.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 239,
+    "espn_id": "109",
+    "abbreviation": "OHIO",
+    "name": "Ohio Bobcats",
+    "slug": "ohio-bobcats",
+    "file": "Ohio Bobcats.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/195.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 240,
+    "espn_id": "108",
+    "abbreviation": "OSU",
+    "name": "Ohio State Buckeyes",
+    "slug": "ohio-state-buckeyes",
+    "file": "Ohio State Buckeyes.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 241,
+    "espn_id": "112",
+    "abbreviation": "OU",
+    "name": "Oklahoma Sooners",
+    "slug": "oklahoma-sooners",
+    "file": "Oklahoma Sooners.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 242,
+    "espn_id": "110",
+    "abbreviation": "OKST",
+    "name": "Oklahoma State Cowboys",
+    "slug": "oklahoma-state-cowboys",
+    "file": "Oklahoma State Cowboys.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/197.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 243,
+    "espn_id": "140",
+    "abbreviation": "ODU",
+    "name": "Old Dominion Monarchs",
+    "slug": "old-dominion-monarchs",
+    "file": "Old Dominion Monarchs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/295.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 244,
+    "espn_id": "92",
+    "abbreviation": "MISS",
+    "name": "Ole Miss Rebels",
+    "slug": "ole-miss-rebels",
+    "file": "Ole Miss Rebels.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 245,
+    "espn_id": "396",
+    "abbreviation": "OMA",
+    "name": "Omaha Mavericks",
+    "slug": "omaha-mavericks",
+    "file": "Omaha Mavericks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2437.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 246,
+    "espn_id": "111",
+    "abbreviation": "ORU",
+    "name": "Oral Roberts Golden Eagles",
+    "slug": "oral-roberts-golden-eagles",
+    "file": "Oral Roberts Golden Eagles.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/198.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 247,
+    "espn_id": "273",
+    "abbreviation": "ORE",
+    "name": "Oregon Ducks",
+    "slug": "oregon-ducks",
+    "file": "Oregon Ducks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 248,
+    "espn_id": "113",
+    "abbreviation": "ORST",
+    "name": "Oregon State Beavers",
+    "slug": "oregon-state-beavers",
+    "file": "Oregon State Beavers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/204.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 249,
+    "espn_id": "129700",
+    "abbreviation": "PAC",
+    "name": "Pacific Lutheran Lutes",
+    "slug": "pacific-lutheran-lutes",
+    "file": "Pacific Lutheran Lutes.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2486.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 250,
+    "espn_id": "413",
+    "abbreviation": "PAC",
+    "name": "Pacific Tigers",
+    "slug": "pacific-tigers",
+    "file": "Pacific Tigers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/279.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 251,
+    "espn_id": "414",
+    "abbreviation": "PSU",
+    "name": "Penn State Nittany Lions",
+    "slug": "penn-state-nittany-lions",
+    "file": "Penn State Nittany Lions.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 252,
+    "espn_id": "415",
+    "abbreviation": "PENN",
+    "name": "Pennsylvania Quakers",
+    "slug": "pennsylvania-quakers",
+    "file": "Pennsylvania Quakers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/219.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 253,
+    "espn_id": "187",
+    "abbreviation": "PEPP",
+    "name": "Pepperdine Waves",
+    "slug": "pepperdine-waves",
+    "file": "Pepperdine Waves.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2492.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 254,
+    "espn_id": "115",
+    "abbreviation": "PITT",
+    "name": "Pittsburgh Panthers",
+    "slug": "pittsburgh-panthers",
+    "file": "Pittsburgh Panthers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 255,
+    "espn_id": "416",
+    "abbreviation": "PORT",
+    "name": "Portland Pilots",
+    "slug": "portland-pilots",
+    "file": "Portland Pilots.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2501.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 256,
+    "espn_id": "417",
+    "abbreviation": "PRST",
+    "name": "Portland State Vikings",
+    "slug": "portland-state-vikings",
+    "file": "Portland State Vikings.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2502.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 257,
+    "espn_id": "188",
+    "abbreviation": "PV",
+    "name": "Prairie View A&M Panthers",
+    "slug": "prairie-view-a-and-m-panthers",
+    "file": "Prairie View A&M Panthers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2504.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 258,
+    "espn_id": "418",
+    "abbreviation": "PRES",
+    "name": "Presbyterian Blue Hose",
+    "slug": "presbyterian-blue-hose",
+    "file": "Presbyterian Blue Hose.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2506.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 259,
+    "espn_id": "101",
+    "abbreviation": "PRIN",
+    "name": "Princeton Tigers",
+    "slug": "princeton-tigers",
+    "file": "Princeton Tigers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/163.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 260,
+    "espn_id": "419",
+    "abbreviation": "PROV",
+    "name": "Providence Friars",
+    "slug": "providence-friars",
+    "file": "Providence Friars.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2507.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 261,
+    "espn_id": "189",
+    "abbreviation": "PUR",
+    "name": "Purdue Boilermakers",
+    "slug": "purdue-boilermakers",
+    "file": "Purdue Boilermakers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2509.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 262,
+    "espn_id": "374",
+    "abbreviation": "PFW",
+    "name": "Purdue Fort Wayne Mastodons",
+    "slug": "purdue-fort-wayne-mastodons",
+    "file": "Purdue Fort Wayne Mastodons.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2870.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 263,
+    "espn_id": "1238",
+    "abbreviation": "QUOC",
+    "name": "Queens University Royals",
+    "slug": "queens-university-royals",
+    "file": "Queens University Royals.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2511.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 264,
+    "espn_id": "420",
+    "abbreviation": "QUIN",
+    "name": "Quinnipiac Bobcats",
+    "slug": "quinnipiac-bobcats",
+    "file": "Quinnipiac Bobcats.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2514.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 265,
+    "espn_id": "421",
+    "abbreviation": "RAD",
+    "name": "Radford Highlanders",
+    "slug": "radford-highlanders",
+    "file": "Radford Highlanders.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2515.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 266,
+    "espn_id": "422",
+    "abbreviation": "URI",
+    "name": "Rhode Island Rams",
+    "slug": "rhode-island-rams",
+    "file": "Rhode Island Rams.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/227.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 267,
+    "espn_id": "122",
+    "abbreviation": "RICE",
+    "name": "Rice Owls",
+    "slug": "rice-owls",
+    "file": "Rice Owls.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/242.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 268,
+    "espn_id": "130",
+    "abbreviation": "RICH",
+    "name": "Richmond Spiders",
+    "slug": "richmond-spiders",
+    "file": "Richmond Spiders.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/257.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 269,
+    "espn_id": "423",
+    "abbreviation": "RID",
+    "name": "Rider Broncs",
+    "slug": "rider-broncs",
+    "file": "Rider Broncs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2520.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 270,
+    "espn_id": "424",
+    "abbreviation": "RMU",
+    "name": "Robert Morris Colonials",
+    "slug": "robert-morris-colonials",
+    "file": "Robert Morris Colonials.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2523.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 271,
+    "espn_id": "1191",
+    "abbreviation": "ROO",
+    "name": "Roosevelt Lakers",
+    "slug": "roosevelt-lakers",
+    "file": "Roosevelt Lakers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/3163.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 272,
+    "espn_id": "102",
+    "abbreviation": "RUTG",
+    "name": "Rutgers Scarlet Knights",
+    "slug": "rutgers-scarlet-knights",
+    "file": "Rutgers Scarlet Knights.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/164.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 273,
+    "espn_id": "309",
+    "abbreviation": "SELA",
+    "name": "SE Louisiana Lions",
+    "slug": "se-louisiana-lions",
+    "file": "SE Louisiana Lions.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2545.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 274,
+    "espn_id": "429",
+    "abbreviation": "SIUE",
+    "name": "SIU Edwardsville Cougars",
+    "slug": "siu-edwardsville-cougars",
+    "file": "SIU Edwardsville Cougars.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2565.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 275,
+    "espn_id": "433",
+    "abbreviation": "SMU",
+    "name": "SMU Mustangs",
+    "slug": "smu-mustangs",
+    "file": "SMU Mustangs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2567.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 276,
+    "espn_id": "314",
+    "abbreviation": "SAC",
+    "name": "Sacramento State Hornets",
+    "slug": "sacramento-state-hornets",
+    "file": "Sacramento State Hornets.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/16.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 277,
+    "espn_id": "266",
+    "abbreviation": "SHU",
+    "name": "Sacred Heart Pioneers",
+    "slug": "sacred-heart-pioneers",
+    "file": "Sacred Heart Pioneers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2529.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 278,
+    "espn_id": "436",
+    "abbreviation": "SFPA",
+    "name": "Saint Francis Red Flash",
+    "slug": "saint-francis-red-flash",
+    "file": "Saint Francis Red Flash.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2598.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 279,
+    "espn_id": "425",
+    "abbreviation": "JOES",
+    "name": "Saint Joseph's Hawks",
+    "slug": "saint-josephs-hawks",
+    "file": "Saint Joseph's Hawks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2603.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 280,
+    "espn_id": "300",
+    "abbreviation": "SLU",
+    "name": "Saint Louis Billikens",
+    "slug": "saint-louis-billikens",
+    "file": "Saint Louis Billikens.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/139.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 281,
+    "espn_id": "844",
+    "abbreviation": "STMT",
+    "name": "Saint Martin's Saints",
+    "slug": "saint-martins-saints",
+    "file": "Saint Martin's Saints.png",
+    "source": "https://a.espncdn.com/guid/08d18faa-f47d-3616-a74e-4dd0c338c6c2/logos/default.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 282,
+    "espn_id": "426",
+    "abbreviation": "SMC",
+    "name": "Saint Mary's Gaels",
+    "slug": "saint-marys-gaels",
+    "file": "Saint Mary's Gaels.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2608.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 283,
+    "espn_id": "437",
+    "abbreviation": "SPU",
+    "name": "Saint Peter's Peacocks",
+    "slug": "saint-peters-peacocks",
+    "file": "Saint Peter's Peacocks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2612.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 284,
+    "espn_id": "841",
+    "abbreviation": "SALB",
+    "name": "Salisbury Sea Gulls",
+    "slug": "salisbury-sea-gulls",
+    "file": "Salisbury Sea Gulls.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2532.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 285,
+    "espn_id": "190",
+    "abbreviation": "SHSU",
+    "name": "Sam Houston Bearkats",
+    "slug": "sam-houston-bearkats",
+    "file": "Sam Houston Bearkats.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2534.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 286,
+    "espn_id": "274",
+    "abbreviation": "SAM",
+    "name": "Samford Bulldogs",
+    "slug": "samford-bulldogs",
+    "file": "Samford Bulldogs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2535.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 287,
+    "espn_id": "62",
+    "abbreviation": "SDSU",
+    "name": "San Diego State Aztecs",
+    "slug": "san-diego-state-aztecs",
+    "file": "San Diego State Aztecs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 288,
+    "espn_id": "143",
+    "abbreviation": "USD",
+    "name": "San Diego Toreros",
+    "slug": "san-diego-toreros",
+    "file": "San Diego Toreros.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/301.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 289,
+    "espn_id": "267",
+    "abbreviation": "SF",
+    "name": "San Francisco Dons",
+    "slug": "san-francisco-dons",
+    "file": "San Francisco Dons.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2539.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 290,
+    "espn_id": "63",
+    "abbreviation": "SJSU",
+    "name": "San José State Spartans",
+    "slug": "san-jose-state-spartans",
+    "file": "San José State Spartans.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/23.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 291,
+    "espn_id": "427",
+    "abbreviation": "SCU",
+    "name": "Santa Clara Broncos",
+    "slug": "santa-clara-broncos",
+    "file": "Santa Clara Broncos.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2541.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 292,
+    "espn_id": "286",
+    "abbreviation": "SAVS",
+    "name": "Savannah State Tigers",
+    "slug": "savannah-state-tigers",
+    "file": "Savannah State Tigers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2542.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 293,
+    "espn_id": "428",
+    "abbreviation": "SEA",
+    "name": "Seattle U Redhawks",
+    "slug": "seattle-u-redhawks",
+    "file": "Seattle U Redhawks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2547.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 294,
+    "espn_id": "268",
+    "abbreviation": "HALL",
+    "name": "Seton Hall Pirates",
+    "slug": "seton-hall-pirates",
+    "file": "Seton Hall Pirates.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2550.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 295,
+    "espn_id": "311",
+    "abbreviation": "SU",
+    "name": "Siena Saints",
+    "slug": "siena-saints",
+    "file": "Siena Saints.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2561.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 296,
+    "espn_id": "57",
+    "abbreviation": "S ALA",
+    "name": "South Alabama Jaguars",
+    "slug": "south-alabama-jaguars",
+    "file": "South Alabama Jaguars.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/6.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 297,
+    "espn_id": "193",
+    "abbreviation": "SC",
+    "name": "South Carolina Gamecocks",
+    "slug": "south-carolina-gamecocks",
+    "file": "South Carolina Gamecocks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 298,
+    "espn_id": "430",
+    "abbreviation": "SCST",
+    "name": "South Carolina State Bulldogs",
+    "slug": "south-carolina-state-bulldogs",
+    "file": "South Carolina State Bulldogs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2569.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 299,
+    "espn_id": "453",
+    "abbreviation": "SCUP",
+    "name": "South Carolina Upstate Spartans",
+    "slug": "south-carolina-upstate-spartans",
+    "file": "South Carolina Upstate Spartans.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2908.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 300,
+    "espn_id": "431",
+    "abbreviation": "SDAK",
+    "name": "South Dakota Coyotes",
+    "slug": "south-dakota-coyotes",
+    "file": "South Dakota Coyotes.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/233.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 301,
+    "espn_id": "301",
+    "abbreviation": "SDST",
+    "name": "South Dakota State Jackrabbits",
+    "slug": "south-dakota-state-jackrabbits",
+    "file": "South Dakota State Jackrabbits.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2571.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 302,
+    "espn_id": "76",
+    "abbreviation": "USF",
+    "name": "South Florida Bulls",
+    "slug": "south-florida-bulls",
+    "file": "South Florida Bulls.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/58.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 303,
+    "espn_id": "191",
+    "abbreviation": "SEMO",
+    "name": "Southeast Missouri State Redhawks",
+    "slug": "southeast-missouri-state-redhawks",
+    "file": "Southeast Missouri State Redhawks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2546.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 304,
+    "espn_id": "432",
+    "abbreviation": "SIU",
+    "name": "Southern Illinois Salukis",
+    "slug": "southern-illinois-salukis",
+    "file": "Southern Illinois Salukis.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/79.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 305,
+    "espn_id": "1246",
+    "abbreviation": "USI",
+    "name": "Southern Indiana Screaming Eagles",
+    "slug": "southern-indiana-screaming-eagles",
+    "file": "Southern Indiana Screaming Eagles.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/88.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 306,
+    "espn_id": "194",
+    "abbreviation": "SOU",
+    "name": "Southern Jaguars",
+    "slug": "southern-jaguars",
+    "file": "Southern Jaguars.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2582.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 307,
+    "espn_id": "192",
+    "abbreviation": "USM",
+    "name": "Southern Miss Golden Eagles",
+    "slug": "southern-miss-golden-eagles",
+    "file": "Southern Miss Golden Eagles.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2572.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 308,
+    "espn_id": "434",
+    "abbreviation": "SUU",
+    "name": "Southern Utah Thunderbirds",
+    "slug": "southern-utah-thunderbirds",
+    "file": "Southern Utah Thunderbirds.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/253.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 309,
+    "espn_id": "129762",
+    "abbreviation": "USW",
+    "name": "Southwest Mustangs",
+    "slug": "southwest-mustangs",
+    "file": "Southwest Mustangs.png",
+    "source": "https://a.espncdn.com/guid/f5a7a74a-886e-3a9c-84ee-db2aa22b9c13/logos/default.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 310,
+    "espn_id": "842",
+    "abbreviation": "SWOS",
+    "name": "Southwestern Oklahoma State Bulldogs",
+    "slug": "southwestern-oklahoma-state-bulldogs",
+    "file": "Southwestern Oklahoma State Bulldogs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2927.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 311,
+    "espn_id": "105",
+    "abbreviation": "SBON",
+    "name": "St. Bonaventure Bonnies",
+    "slug": "st-bonaventure-bonnies",
+    "file": "St. Bonaventure Bonnies.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/179.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 312,
+    "espn_id": "435",
+    "abbreviation": "SFBK",
+    "name": "St. Francis (BKN) Terriers",
+    "slug": "st-francis-bkn-terriers",
+    "file": "St. Francis (BKN) Terriers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2597.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 313,
+    "espn_id": "195",
+    "abbreviation": "SJU",
+    "name": "St. John's Red Storm",
+    "slug": "st-johns-red-storm",
+    "file": "St. John's Red Storm.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2599.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 314,
+    "espn_id": "1287",
+    "abbreviation": "ST.",
+    "name": "St. Olaf Oles",
+    "slug": "st-olaf-oles",
+    "file": "St. Olaf Oles.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/133.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 315,
+    "espn_id": "850",
+    "abbreviation": "STMN",
+    "name": "St. Thomas Tommies",
+    "slug": "st-thomas-tommies",
+    "file": "St. Thomas Tommies.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2900.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 316,
+    "espn_id": "64",
+    "abbreviation": "STAN",
+    "name": "Stanford Cardinal",
+    "slug": "stanford-cardinal",
+    "file": "Stanford Cardinal.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/24.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 317,
+    "espn_id": "438",
+    "abbreviation": "SFA",
+    "name": "Stephen F. Austin Lumberjacks",
+    "slug": "stephen-f-austin-lumberjacks",
+    "file": "Stephen F. Austin Lumberjacks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2617.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 318,
+    "espn_id": "74",
+    "abbreviation": "STET",
+    "name": "Stetson Hatters",
+    "slug": "stetson-hatters",
+    "file": "Stetson Hatters.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/56.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 319,
+    "espn_id": "1245",
+    "abbreviation": "STO",
+    "name": "Stonehill Skyhawks",
+    "slug": "stonehill-skyhawks",
+    "file": "Stonehill Skyhawks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/284.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 320,
+    "espn_id": "196",
+    "abbreviation": "STBK",
+    "name": "Stony Brook Seawolves",
+    "slug": "stony-brook-seawolves",
+    "file": "Stony Brook Seawolves.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2619.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 321,
+    "espn_id": "439",
+    "abbreviation": "SYR",
+    "name": "Syracuse Orange",
+    "slug": "syracuse-orange",
+    "file": "Syracuse Orange.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 322,
+    "espn_id": "198",
+    "abbreviation": "TCU",
+    "name": "TCU Horned Frogs",
+    "slug": "tcu-horned-frogs",
+    "file": "TCU Horned Frogs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2628.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 323,
+    "espn_id": "1145",
+    "abbreviation": "TaSt",
+    "name": "Tarleton State Texans",
+    "slug": "tarleton-state-texans",
+    "file": "Tarleton State Texans.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2627.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 324,
+    "espn_id": "114",
+    "abbreviation": "TEM",
+    "name": "Temple Owls",
+    "slug": "temple-owls",
+    "file": "Temple Owls.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/218.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 325,
+    "espn_id": "440",
+    "abbreviation": "TNST",
+    "name": "Tennessee State Tigers",
+    "slug": "tennessee-state-tigers",
+    "file": "Tennessee State Tigers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2634.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 326,
+    "espn_id": "441",
+    "abbreviation": "TNTC",
+    "name": "Tennessee Tech Golden Eagles",
+    "slug": "tennessee-tech-golden-eagles",
+    "file": "Tennessee Tech Golden Eagles.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2635.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 327,
+    "espn_id": "199",
+    "abbreviation": "TENN",
+    "name": "Tennessee Volunteers",
+    "slug": "tennessee-volunteers",
+    "file": "Tennessee Volunteers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 328,
+    "espn_id": "123",
+    "abbreviation": "TA&M",
+    "name": "Texas A&M Aggies",
+    "slug": "texas-a-and-m-aggies",
+    "file": "Texas A&M Aggies.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/245.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 329,
+    "espn_id": "443",
+    "abbreviation": "AMCC",
+    "name": "Texas A&M-Corpus Christi Islanders",
+    "slug": "texas-a-and-m-corpus-christi-islanders",
+    "file": "Texas A&M-Corpus Christi Islanders.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/357.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 330,
+    "espn_id": "126",
+    "abbreviation": "TEX",
+    "name": "Texas Longhorns",
+    "slug": "texas-longhorns",
+    "file": "Texas Longhorns.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 331,
+    "espn_id": "846",
+    "abbreviation": "TXLU",
+    "name": "Texas Lutheran Bulldogs",
+    "slug": "texas-lutheran-bulldogs",
+    "file": "Texas Lutheran Bulldogs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2639.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 332,
+    "espn_id": "200",
+    "abbreviation": "TXSO",
+    "name": "Texas Southern Tigers",
+    "slug": "texas-southern-tigers",
+    "file": "Texas Southern Tigers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2640.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 333,
+    "espn_id": "147",
+    "abbreviation": "TXST",
+    "name": "Texas State Bobcats",
+    "slug": "texas-state-bobcats",
+    "file": "Texas State Bobcats.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/326.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 334,
+    "espn_id": "201",
+    "abbreviation": "TTU",
+    "name": "Texas Tech Red Raiders",
+    "slug": "texas-tech-red-raiders",
+    "file": "Texas Tech Red Raiders.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 335,
+    "espn_id": "444",
+    "abbreviation": "UTPA",
+    "name": "Texas-Pan American Broncs",
+    "slug": "texas-pan-american-broncs",
+    "file": "Texas-Pan American Broncs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/292.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 336,
+    "espn_id": "202",
+    "abbreviation": "CIT",
+    "name": "The Citadel Bulldogs",
+    "slug": "the-citadel-bulldogs",
+    "file": "The Citadel Bulldogs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2643.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 337,
+    "espn_id": "445",
+    "abbreviation": "TOL",
+    "name": "Toledo Rockets",
+    "slug": "toledo-rockets",
+    "file": "Toledo Rockets.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2649.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 338,
+    "espn_id": "305",
+    "abbreviation": "TOWU",
+    "name": "Towson Tigers",
+    "slug": "towson-tigers",
+    "file": "Towson Tigers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/119.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 339,
+    "espn_id": "269",
+    "abbreviation": "TROY",
+    "name": "Troy Trojans",
+    "slug": "troy-trojans",
+    "file": "Troy Trojans.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2653.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 340,
+    "espn_id": "924",
+    "abbreviation": "TRST",
+    "name": "Truman State Bulldogs",
+    "slug": "truman-state-bulldogs",
+    "file": "Truman State Bulldogs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2654.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 341,
+    "espn_id": "203",
+    "abbreviation": "TULN",
+    "name": "Tulane Green Wave",
+    "slug": "tulane-green-wave",
+    "file": "Tulane Green Wave.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2655.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 342,
+    "espn_id": "446",
+    "abbreviation": "TLSA",
+    "name": "Tulsa Golden Hurricane",
+    "slug": "tulsa-golden-hurricane",
+    "file": "Tulsa Golden Hurricane.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/202.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 343,
+    "espn_id": "447",
+    "abbreviation": "UAB",
+    "name": "UAB Blazers",
+    "slug": "uab-blazers",
+    "file": "UAB Blazers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/5.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 344,
+    "espn_id": "154",
+    "abbreviation": "ALB",
+    "name": "UAlbany Great Danes",
+    "slug": "ualbany-great-danes",
+    "file": "UAlbany Great Danes.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/399.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 345,
+    "espn_id": "448",
+    "abbreviation": "UCD",
+    "name": "UC Davis Aggies",
+    "slug": "uc-davis-aggies",
+    "file": "UC Davis Aggies.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/302.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 346,
+    "espn_id": "142",
+    "abbreviation": "UCI",
+    "name": "UC Irvine Anteaters",
+    "slug": "uc-irvine-anteaters",
+    "file": "UC Irvine Anteaters.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/300.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 347,
+    "espn_id": "67",
+    "abbreviation": "UCRV",
+    "name": "UC Riverside Highlanders",
+    "slug": "uc-riverside-highlanders",
+    "file": "UC Riverside Highlanders.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/27.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 348,
+    "espn_id": "1147",
+    "abbreviation": "UCSD",
+    "name": "UC San Diego Tritons",
+    "slug": "uc-san-diego-tritons",
+    "file": "UC San Diego Tritons.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/28.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 349,
+    "espn_id": "290",
+    "abbreviation": "UCSB",
+    "name": "UC Santa Barbara Gauchos",
+    "slug": "uc-santa-barbara-gauchos",
+    "file": "UC Santa Barbara Gauchos.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2540.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 350,
+    "espn_id": "160",
+    "abbreviation": "UCF",
+    "name": "UCF Knights",
+    "slug": "ucf-knights",
+    "file": "UCF Knights.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2116.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 351,
+    "espn_id": "66",
+    "abbreviation": "UCLA",
+    "name": "UCLA Bruins",
+    "slug": "ucla-bruins",
+    "file": "UCLA Bruins.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 352,
+    "espn_id": "69",
+    "abbreviation": "CONN",
+    "name": "UConn Huskies",
+    "slug": "uconn-huskies",
+    "file": "UConn Huskies.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 353,
+    "espn_id": "80",
+    "abbreviation": "UIC",
+    "name": "UIC Flames",
+    "slug": "uic-flames",
+    "file": "UIC Flames.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/82.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 354,
+    "espn_id": "272",
+    "abbreviation": "ULM",
+    "name": "UL Monroe Warhawks",
+    "slug": "ul-monroe-warhawks",
+    "file": "UL Monroe Warhawks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2433.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 355,
+    "espn_id": "450",
+    "abbreviation": "UMBC",
+    "name": "UMBC Retrievers",
+    "slug": "umbc-retrievers",
+    "file": "UMBC Retrievers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2378.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 356,
+    "espn_id": "449",
+    "abbreviation": "UML",
+    "name": "UMass Lowell River Hawks",
+    "slug": "umass-lowell-river-hawks",
+    "file": "UMass Lowell River Hawks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2349.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 357,
+    "espn_id": "452",
+    "abbreviation": "UNCA",
+    "name": "UNC Asheville Bulldogs",
+    "slug": "unc-asheville-bulldogs",
+    "file": "UNC Asheville Bulldogs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2427.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 358,
+    "espn_id": "181",
+    "abbreviation": "UNCG",
+    "name": "UNC Greensboro Spartans",
+    "slug": "unc-greensboro-spartans",
+    "file": "UNC Greensboro Spartans.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2430.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 359,
+    "espn_id": "152",
+    "abbreviation": "UNCW",
+    "name": "UNC Wilmington Seahawks",
+    "slug": "unc-wilmington-seahawks",
+    "file": "UNC Wilmington Seahawks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/350.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 360,
+    "espn_id": "182",
+    "abbreviation": "UNLV",
+    "name": "UNLV Rebels",
+    "slug": "unlv-rebels",
+    "file": "UNLV Rebels.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2439.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 361,
+    "espn_id": "68",
+    "abbreviation": "USC",
+    "name": "USC Trojans",
+    "slug": "usc-trojans",
+    "file": "USC Trojans.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 362,
+    "espn_id": "125",
+    "abbreviation": "UTA",
+    "name": "UT Arlington Mavericks",
+    "slug": "ut-arlington-mavericks",
+    "file": "UT Arlington Mavericks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/250.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 363,
+    "espn_id": "442",
+    "abbreviation": "UTM",
+    "name": "UT Martin Skyhawks",
+    "slug": "ut-martin-skyhawks",
+    "file": "UT Martin Skyhawks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2630.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 364,
+    "espn_id": "932",
+    "abbreviation": "RGV",
+    "name": "UT Rio Grande Valley Vaqueros",
+    "slug": "ut-rio-grande-valley-vaqueros",
+    "file": "UT Rio Grande Valley Vaqueros.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/292.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 365,
+    "espn_id": "456",
+    "abbreviation": "UTEP",
+    "name": "UTEP Miners",
+    "slug": "utep-miners",
+    "file": "UTEP Miners.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2638.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 366,
+    "espn_id": "297",
+    "abbreviation": "UTSA",
+    "name": "UTSA Roadrunners",
+    "slug": "utsa-roadrunners",
+    "file": "UTSA Roadrunners.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 367,
+    "espn_id": "1239",
+    "abbreviation": "UPP",
+    "name": "Upper Iowa Peacocks",
+    "slug": "upper-iowa-peacocks",
+    "file": "Upper Iowa Peacocks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/389.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 368,
+    "espn_id": "454",
+    "abbreviation": "USU",
+    "name": "Utah State Aggies",
+    "slug": "utah-state-aggies",
+    "file": "Utah State Aggies.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/328.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 369,
+    "espn_id": "1146",
+    "abbreviation": "UTU",
+    "name": "Utah Tech Trailblazers",
+    "slug": "utah-tech-trailblazers",
+    "file": "Utah Tech Trailblazers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/3101.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 370,
+    "espn_id": "128",
+    "abbreviation": "UTAH",
+    "name": "Utah Utes",
+    "slug": "utah-utes",
+    "file": "Utah Utes.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 371,
+    "espn_id": "455",
+    "abbreviation": "UVU",
+    "name": "Utah Valley Wolverines",
+    "slug": "utah-valley-wolverines",
+    "file": "Utah Valley Wolverines.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/3084.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 372,
+    "espn_id": "204",
+    "abbreviation": "VCU",
+    "name": "VCU Rams",
+    "slug": "vcu-rams",
+    "file": "VCU Rams.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2670.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 373,
+    "espn_id": "459",
+    "abbreviation": "VMI",
+    "name": "VMI Keydets",
+    "slug": "vmi-keydets",
+    "file": "VMI Keydets.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2678.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 374,
+    "espn_id": "851",
+    "abbreviation": "VALD",
+    "name": "Valdosta State Blazers",
+    "slug": "valdosta-state-blazers",
+    "file": "Valdosta State Blazers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2673.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 375,
+    "espn_id": "302",
+    "abbreviation": "VALP",
+    "name": "Valparaiso Beacons",
+    "slug": "valparaiso-beacons",
+    "file": "Valparaiso Beacons.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2674.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 376,
+    "espn_id": "120",
+    "abbreviation": "VAN",
+    "name": "Vanderbilt Commodores",
+    "slug": "vanderbilt-commodores",
+    "file": "Vanderbilt Commodores.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/238.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 377,
+    "espn_id": "457",
+    "abbreviation": "UVM",
+    "name": "Vermont Catamounts",
+    "slug": "vermont-catamounts",
+    "file": "Vermont Catamounts.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/261.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 378,
+    "espn_id": "458",
+    "abbreviation": "VILL",
+    "name": "Villanova Wildcats",
+    "slug": "villanova-wildcats",
+    "file": "Villanova Wildcats.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/222.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 379,
+    "espn_id": "131",
+    "abbreviation": "UVA",
+    "name": "Virginia Cavaliers",
+    "slug": "virginia-cavaliers",
+    "file": "Virginia Cavaliers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 380,
+    "espn_id": "132",
+    "abbreviation": "VT",
+    "name": "Virginia Tech Hokies",
+    "slug": "virginia-tech-hokies",
+    "file": "Virginia Tech Hokies.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 381,
+    "espn_id": "460",
+    "abbreviation": "WAG",
+    "name": "Wagner Seahawks",
+    "slug": "wagner-seahawks",
+    "file": "Wagner Seahawks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2681.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 382,
+    "espn_id": "97",
+    "abbreviation": "WAKE",
+    "name": "Wake Forest Demon Deacons",
+    "slug": "wake-forest-demon-deacons",
+    "file": "Wake Forest Demon Deacons.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 383,
+    "espn_id": "129756",
+    "abbreviation": "WTBG",
+    "name": "Wartburg Knights",
+    "slug": "wartburg-knights",
+    "file": "Wartburg Knights.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2685.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 384,
+    "espn_id": "129773",
+    "abbreviation": "WSBN",
+    "name": "Washburn Ichabods",
+    "slug": "washburn-ichabods",
+    "file": "Washburn Ichabods.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2687.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 385,
+    "espn_id": "133",
+    "abbreviation": "WASH",
+    "name": "Washington Huskies",
+    "slug": "washington-huskies",
+    "file": "Washington Huskies.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 386,
+    "espn_id": "134",
+    "abbreviation": "WSU",
+    "name": "Washington State Cougars",
+    "slug": "washington-state-cougars",
+    "file": "Washington State Cougars.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/265.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 387,
+    "espn_id": "852",
+    "abbreviation": "WNST",
+    "name": "Wayne State (NE) Wildcats",
+    "slug": "wayne-state-ne-wildcats",
+    "file": "Wayne State (NE) Wildcats.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2844.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 388,
+    "espn_id": "461",
+    "abbreviation": "WEB",
+    "name": "Weber State Wildcats",
+    "slug": "weber-state-wildcats",
+    "file": "Weber State Wildcats.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2692.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 389,
+    "espn_id": "129816",
+    "abbreviation": "UWF",
+    "name": "West Florida Argonauts",
+    "slug": "west-florida-argonauts",
+    "file": "West Florida Argonauts.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2697.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 390,
+    "espn_id": "129699",
+    "abbreviation": "WES",
+    "name": "West Georgia Wolves",
+    "slug": "west-georgia-wolves",
+    "file": "West Georgia Wolves.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2698.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 391,
+    "espn_id": "136",
+    "abbreviation": "WVU",
+    "name": "West Virginia Mountaineers",
+    "slug": "west-virginia-mountaineers",
+    "file": "West Virginia Mountaineers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 392,
+    "espn_id": "205",
+    "abbreviation": "WCU",
+    "name": "Western Carolina Catamounts",
+    "slug": "western-carolina-catamounts",
+    "file": "Western Carolina Catamounts.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2717.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 393,
+    "espn_id": "462",
+    "abbreviation": "WIU",
+    "name": "Western Illinois Leathernecks",
+    "slug": "western-illinois-leathernecks",
+    "file": "Western Illinois Leathernecks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2710.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 394,
+    "espn_id": "84",
+    "abbreviation": "WKU",
+    "name": "Western Kentucky Hilltoppers",
+    "slug": "western-kentucky-hilltoppers",
+    "file": "Western Kentucky Hilltoppers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/98.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 395,
+    "espn_id": "463",
+    "abbreviation": "WMU",
+    "name": "Western Michigan Broncos",
+    "slug": "western-michigan-broncos",
+    "file": "Western Michigan Broncos.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2711.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 396,
+    "espn_id": "206",
+    "abbreviation": "WICH",
+    "name": "Wichita State Shockers",
+    "slug": "wichita-state-shockers",
+    "file": "Wichita State Shockers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2724.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 397,
+    "espn_id": "289",
+    "abbreviation": "WMMY",
+    "name": "William & Mary Tribe",
+    "slug": "william-and-mary-tribe",
+    "file": "William & Mary Tribe.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2729.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 398,
+    "espn_id": "207",
+    "abbreviation": "WIN",
+    "name": "Winthrop Eagles",
+    "slug": "winthrop-eagles",
+    "file": "Winthrop Eagles.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2737.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 399,
+    "espn_id": "464",
+    "abbreviation": "WISC",
+    "name": "Wisconsin Badgers",
+    "slug": "wisconsin-badgers",
+    "file": "Wisconsin Badgers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/275.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 400,
+    "espn_id": "129763",
+    "abbreviation": "UWP",
+    "name": "Wisconsin Platteville Pioneers",
+    "slug": "wisconsin-platteville-pioneers",
+    "file": "Wisconsin Platteville Pioneers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/272.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 401,
+    "espn_id": "208",
+    "abbreviation": "WOF",
+    "name": "Wofford Terriers",
+    "slug": "wofford-terriers",
+    "file": "Wofford Terriers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2747.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 402,
+    "espn_id": "270",
+    "abbreviation": "WRST",
+    "name": "Wright State Raiders",
+    "slug": "wright-state-raiders",
+    "file": "Wright State Raiders.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2750.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 403,
+    "espn_id": "465",
+    "abbreviation": "WYO",
+    "name": "Wyoming Cowboys",
+    "slug": "wyoming-cowboys",
+    "file": "Wyoming Cowboys.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2751.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 404,
+    "espn_id": "312",
+    "abbreviation": "XU",
+    "name": "Xavier Musketeers",
+    "slug": "xavier-musketeers",
+    "file": "Xavier Musketeers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2752.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 405,
+    "espn_id": "466",
+    "abbreviation": "YALE",
+    "name": "Yale Bulldogs",
+    "slug": "yale-bulldogs",
+    "file": "Yale Bulldogs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/43.png"
+  },
+  {
+    "league": "College Baseball",
+    "rank": 406,
+    "espn_id": "209",
+    "abbreviation": "YSU",
+    "name": "Youngstown State Penguins",
+    "slug": "youngstown-state-penguins",
+    "file": "Youngstown State Penguins.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2754.png"
+  }
+]

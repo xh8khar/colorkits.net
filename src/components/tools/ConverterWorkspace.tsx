@@ -3,6 +3,7 @@
 import { useCallback, useMemo, useState } from 'react'
 import { useToast } from '@/components/ui/Toast'
 import { Button } from '@/components/ui/Button'
+import ColorPanelPicker from './ColorPanelPicker'
 import {
   colorFormatDetector,
   cssColorConverter,
@@ -58,6 +59,7 @@ interface ConverterWorkspaceProps {
   exampleInput?: string
   colorPreview?: string
   bidirectional?: boolean
+  toolId?: string
 }
 
 function normalizeHex(value: string): string | null {
@@ -105,6 +107,7 @@ export default function ConverterWorkspace({
   exampleInput,
   colorPreview,
   bidirectional,
+  toolId,
 }: ConverterWorkspaceProps) {
   const { addToast } = useToast()
   const [input, setInput] = useState(exampleInput ?? colorPreview ?? '')
@@ -254,30 +257,55 @@ export default function ConverterWorkspace({
             spellCheck={false}
             className="w-full flex-1 min-h-[180px] p-4 font-mono text-base sm:text-lg bg-transparent text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 resize-y focus:outline-none"
           />
-          <div className="border-t border-slate-200 dark:border-slate-700 p-3">
-            <div className="flex items-center gap-3">
-              <div
-                className="h-14 w-14 shrink-0 rounded-xl border border-black/10 dark:border-white/10 shadow-inner"
-                style={{ backgroundColor: baseHex ?? colorPreview ?? 'transparent' }}
-              />
-              <div className="min-w-0 flex-1">
-                <div className="flex items-center justify-between gap-2">
-                  <span className="text-[10px] font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500">Live Preview</span>
-                  {previewText && (
-                    <button
-                      onClick={() => handleCopy(previewText, 'preview')}
-                      className="text-[11px] font-medium text-rose-500 hover:text-rose-600 dark:hover:text-rose-400 cursor-pointer"
-                    >
-                      {copiedKey === 'preview' ? 'Copied' : 'Copy'}
-                    </button>
+          <div className="border-t border-slate-200 dark:border-slate-700 p-4 space-y-4">
+            <div className="flex items-center justify-between gap-3">
+              <span className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500">
+                <span className="h-1.5 w-1.5 rounded-full bg-rose-500" />
+                Live Preview
+              </span>
+              {previewText && (
+                <button
+                  onClick={() => handleCopy(previewText, 'preview')}
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1.5 text-[11px] font-semibold text-slate-600 dark:text-slate-300 hover:border-rose-300 dark:hover:border-rose-700 hover:text-rose-600 dark:hover:text-rose-400 transition-colors cursor-pointer"
+                >
+                  {copiedKey === 'preview' ? (
+                    <>
+                      <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M5 13l4 4L19 7" /></svg>
+                      Copied
+                    </>
+                  ) : (
+                    <>
+                      <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" /></svg>
+                      Copy value
+                    </>
                   )}
-                </div>
-                <div className="mt-0.5 font-mono text-sm font-semibold text-slate-800 dark:text-slate-100 truncate">
-                  {previewText || 'Enter a color to preview'}
-                </div>
-                <div className="mt-1 h-2 w-full rounded-full border border-black/5 dark:border-white/10" style={{ backgroundColor: previewColor }} />
-              </div>
+                </button>
+              )}
             </div>
+
+            <div
+              className={`relative h-28 sm:h-32 overflow-hidden rounded-2xl border border-black/10 dark:border-white/10 shadow-inner transition-colors duration-200 ${previewText ? '' : 'checkerboard'}`}
+              style={previewText ? { backgroundColor: previewColor } : undefined}
+            >
+              {previewText ? (
+                <div className="absolute inset-x-0 bottom-0 flex items-center justify-between gap-3 bg-black/40 px-3.5 py-2.5 text-white backdrop-blur-md">
+                  <span className="min-w-0 truncate font-mono text-xs sm:text-sm font-semibold tracking-tight">
+                    {previewText}
+                  </span>
+                  <span className="shrink-0 rounded-full bg-white/15 px-2 py-0.5 font-mono text-[10px] font-semibold uppercase tracking-wider text-white/90">
+                    {baseHex ?? 'preview'}
+                  </span>
+                </div>
+              ) : (
+                <div className="absolute inset-0 flex items-center justify-center px-4 text-center">
+                  <span className="rounded-full bg-white/85 dark:bg-slate-900/85 px-3 py-1.5 text-xs font-medium text-slate-500 dark:text-slate-400 shadow-sm backdrop-blur">
+                    Type a color or pick one below to preview it here
+                  </span>
+                </div>
+              )}
+            </div>
+
+            <ColorPanelPicker toolId={toolId} onSelect={value => { setInput(value); setCopiedKey('') }} />
           </div>
         </section>
 

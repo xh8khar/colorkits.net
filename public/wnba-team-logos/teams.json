@@ -1,0 +1,152 @@
+[
+  {
+    "league": "WNBA",
+    "rank": 1,
+    "espn_id": "20",
+    "abbreviation": "ATL",
+    "name": "Atlanta Dream",
+    "slug": "atlanta-dream",
+    "file": "Atlanta Dream.png",
+    "source": "https://a.espncdn.com/i/teamlogos/wnba/500/atl.png"
+  },
+  {
+    "league": "WNBA",
+    "rank": 2,
+    "espn_id": "19",
+    "abbreviation": "CHI",
+    "name": "Chicago Sky",
+    "slug": "chicago-sky",
+    "file": "Chicago Sky.png",
+    "source": "https://a.espncdn.com/i/teamlogos/wnba/500/chi.png"
+  },
+  {
+    "league": "WNBA",
+    "rank": 3,
+    "espn_id": "3",
+    "abbreviation": "DAL",
+    "name": "Dallas Wings",
+    "slug": "dallas-wings",
+    "file": "Dallas Wings.png",
+    "source": "https://a.espncdn.com/i/teamlogos/wnba/500/dal.png"
+  },
+  {
+    "league": "WNBA",
+    "rank": 4,
+    "espn_id": "129689",
+    "abbreviation": "GS",
+    "name": "Golden State Valkyries",
+    "slug": "golden-state-valkyries",
+    "file": "Golden State Valkyries.png",
+    "source": "https://a.espncdn.com/i/teamlogos/wnba/500/gs.png"
+  },
+  {
+    "league": "WNBA",
+    "rank": 5,
+    "espn_id": "4",
+    "abbreviation": "HOU",
+    "name": "Houston Comets",
+    "slug": "houston-comets",
+    "file": "Houston Comets.png",
+    "source": "https://a.espncdn.com/i/teamlogos/wnba/500/hou.png"
+  },
+  {
+    "league": "WNBA",
+    "rank": 6,
+    "espn_id": "5",
+    "abbreviation": "IND",
+    "name": "Indiana Fever",
+    "slug": "indiana-fever",
+    "file": "Indiana Fever.png",
+    "source": "https://a.espncdn.com/i/teamlogos/wnba/500/ind.png"
+  },
+  {
+    "league": "WNBA",
+    "rank": 7,
+    "espn_id": "17",
+    "abbreviation": "LV",
+    "name": "Las Vegas Aces",
+    "slug": "las-vegas-aces",
+    "file": "Las Vegas Aces.png",
+    "source": "https://a.espncdn.com/i/teamlogos/wnba/500/lv.png"
+  },
+  {
+    "league": "WNBA",
+    "rank": 8,
+    "espn_id": "6",
+    "abbreviation": "LA",
+    "name": "Los Angeles Sparks",
+    "slug": "los-angeles-sparks",
+    "file": "Los Angeles Sparks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/wnba/500/la.png"
+  },
+  {
+    "league": "WNBA",
+    "rank": 9,
+    "espn_id": "8",
+    "abbreviation": "MIN",
+    "name": "Minnesota Lynx",
+    "slug": "minnesota-lynx",
+    "file": "Minnesota Lynx.png",
+    "source": "https://a.espncdn.com/i/teamlogos/wnba/500/min.png"
+  },
+  {
+    "league": "WNBA",
+    "rank": 10,
+    "espn_id": "9",
+    "abbreviation": "NY",
+    "name": "New York Liberty",
+    "slug": "new-york-liberty",
+    "file": "New York Liberty.png",
+    "source": "https://a.espncdn.com/i/teamlogos/wnba/500/ny.png"
+  },
+  {
+    "league": "WNBA",
+    "rank": 11,
+    "espn_id": "11",
+    "abbreviation": "PHX",
+    "name": "Phoenix Mercury",
+    "slug": "phoenix-mercury",
+    "file": "Phoenix Mercury.png",
+    "source": "https://a.espncdn.com/i/teamlogos/wnba/500/phx.png"
+  },
+  {
+    "league": "WNBA",
+    "rank": 12,
+    "espn_id": "132052",
+    "abbreviation": "POR",
+    "name": "Portland Fire",
+    "slug": "portland-fire",
+    "file": "Portland Fire.png",
+    "source": "https://a.espncdn.com/i/teamlogos/wnba/500/por.png"
+  },
+  {
+    "league": "WNBA",
+    "rank": 13,
+    "espn_id": "14",
+    "abbreviation": "SEA",
+    "name": "Seattle Storm",
+    "slug": "seattle-storm",
+    "file": "Seattle Storm.png",
+    "source": "https://a.espncdn.com/i/teamlogos/wnba/500/sea.png"
+  },
+  {
+    "league": "WNBA",
+    "rank": 14,
+    "espn_id": "131935",
+    "abbreviation": "TOR",
+    "name": "Toronto Tempo",
+    "slug": "toronto-tempo",
+    "file": "Toronto Tempo.png",
+    "source": "https://a.espncdn.com/i/teamlogos/wnba/500/tor.png"
+  },
+  {
+    "league": "WNBA",
+    "rank": 15,
+    "espn_id": "16",
+    "abbreviation": "WSH",
+    "name": "Washington Mystics",
+    "slug": "washington-mystics",
+    "file": "Washington Mystics.png",
+    "source": "https://a.espncdn.com/i/teamlogos/wnba/500/wsh.png"
+  }
+]

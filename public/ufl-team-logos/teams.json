@@ -1,0 +1,82 @@
+[
+  {
+    "league": "UFL",
+    "rank": 1,
+    "espn_id": "126073",
+    "abbreviation": "BHAM",
+    "name": "Birmingham Stallions",
+    "slug": "birmingham-stallions",
+    "file": "Birmingham Stallions.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ufl/500/bham.png"
+  },
+  {
+    "league": "UFL",
+    "rank": 2,
+    "espn_id": "132261",
+    "abbreviation": "CLB",
+    "name": "Columbus Aviators",
+    "slug": "columbus-aviators",
+    "file": "Columbus Aviators.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ufl/500/clb.png"
+  },
+  {
+    "league": "UFL",
+    "rank": 3,
+    "espn_id": "112646",
+    "abbreviation": "DC",
+    "name": "DC DEFENDERS",
+    "slug": "dc-defenders",
+    "file": "DC DEFENDERS.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ufl/500/dc.png"
+  },
+  {
+    "league": "UFL",
+    "rank": 4,
+    "espn_id": "112647",
+    "abbreviation": "DAL",
+    "name": "Dallas Renegades",
+    "slug": "dallas-renegades",
+    "file": "Dallas Renegades.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ufl/500/dal.png"
+  },
+  {
+    "league": "UFL",
+    "rank": 5,
+    "espn_id": "126075",
+    "abbreviation": "HOU",
+    "name": "Houston Gamblers",
+    "slug": "houston-gamblers",
+    "file": "Houston Gamblers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ufl/500/hou.png"
+  },
+  {
+    "league": "UFL",
+    "rank": 6,
+    "espn_id": "132262",
+    "abbreviation": "LOU",
+    "name": "Louisville Kings",
+    "slug": "louisville-kings",
+    "file": "Louisville Kings.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ufl/500/lou.png"
+  },
+  {
+    "league": "UFL",
+    "rank": 7,
+    "espn_id": "132263",
+    "abbreviation": "ORL",
+    "name": "Orlando Storm",
+    "slug": "orlando-storm",
+    "file": "Orlando Storm.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ufl/500/orl.png"
+  },
+  {
+    "league": "UFL",
+    "rank": 8,
+    "espn_id": "112651",
+    "abbreviation": "STL",
+    "name": "St. Louis Battlehawks",
+    "slug": "st-louis-battlehawks",
+    "file": "St. Louis Battlehawks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ufl/500/stl.png"
+  }
+]

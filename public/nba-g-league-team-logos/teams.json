@@ -1,0 +1,322 @@
+[
+  {
+    "league": "NBA G League",
+    "rank": 1,
+    "espn_id": "2",
+    "abbreviation": "AUS",
+    "name": "Austin Spurs",
+    "slug": "austin-spurs",
+    "file": "Austin Spurs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/nba-development/500/aus.png"
+  },
+  {
+    "league": "NBA G League",
+    "rank": 2,
+    "espn_id": "4",
+    "abbreviation": "CAP",
+    "name": "Capital City Go-Go",
+    "slug": "capital-city-go-go",
+    "file": "Capital City Go-Go.png",
+    "source": "https://a.espncdn.com/i/teamlogos/nba-development/500/cap.png"
+  },
+  {
+    "league": "NBA G League",
+    "rank": 3,
+    "espn_id": "3",
+    "abbreviation": "CLC",
+    "name": "Cleveland Charge",
+    "slug": "cleveland-charge",
+    "file": "Cleveland Charge.png",
+    "source": "https://a.espncdn.com/i/teamlogos/nba-development/500/clc.png"
+  },
+  {
+    "league": "NBA G League",
+    "rank": 4,
+    "espn_id": "22",
+    "abbreviation": "CVL",
+    "name": "Coachella Valley Lakers",
+    "slug": "coachella-valley-lakers",
+    "file": "Coachella Valley Lakers.png",
+    "source": "https://a.espncdn.com/guid/ed81f2d5-eaa5-343d-5b76-c685a731f733/logos/default.png"
+  },
+  {
+    "league": "NBA G League",
+    "rank": 5,
+    "espn_id": "28",
+    "abbreviation": "CPS",
+    "name": "College Park Skyhawks",
+    "slug": "college-park-skyhawks",
+    "file": "College Park Skyhawks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/nba-development/500/cps.png"
+  },
+  {
+    "league": "NBA G League",
+    "rank": 6,
+    "espn_id": "5",
+    "abbreviation": "DEL",
+    "name": "Delaware Blue Coats",
+    "slug": "delaware-blue-coats",
+    "file": "Delaware Blue Coats.png",
+    "source": "https://a.espncdn.com/i/teamlogos/nba-development/500/del.png"
+  },
+  {
+    "league": "NBA G League",
+    "rank": 7,
+    "espn_id": "123432",
+    "abbreviation": "GLI",
+    "name": "G League Ignite",
+    "slug": "g-league-ignite",
+    "file": "G League Ignite.png",
+    "source": "https://a.espncdn.com/i/teamlogos/nba-development/500/gli.png"
+  },
+  {
+    "league": "NBA G League",
+    "rank": 8,
+    "espn_id": "8",
+    "abbreviation": "GRD",
+    "name": "Grand Rapids Gold",
+    "slug": "grand-rapids-gold",
+    "file": "Grand Rapids Gold.png",
+    "source": "https://a.espncdn.com/i/teamlogos/nba-development/500/grd.png"
+  },
+  {
+    "league": "NBA G League",
+    "rank": 9,
+    "espn_id": "9",
+    "abbreviation": "GBO",
+    "name": "Greensboro Swarm",
+    "slug": "greensboro-swarm",
+    "file": "Greensboro Swarm.png",
+    "source": "https://a.espncdn.com/i/teamlogos/nba-development/500/gbo.png"
+  },
+  {
+    "league": "NBA G League",
+    "rank": 10,
+    "espn_id": "10",
+    "abbreviation": "IWA",
+    "name": "Iowa Wolves",
+    "slug": "iowa-wolves",
+    "file": "Iowa Wolves.png",
+    "source": "https://a.espncdn.com/i/teamlogos/nba-development/500/iwa.png"
+  },
+  {
+    "league": "NBA G League",
+    "rank": 11,
+    "espn_id": "6",
+    "abbreviation": "LAK",
+    "name": "Laketown Squadron",
+    "slug": "laketown-squadron",
+    "file": "Laketown Squadron.png",
+    "source": "https://a.espncdn.com/i/teamlogos/nba-development/500/lak.png"
+  },
+  {
+    "league": "NBA G League",
+    "rank": 12,
+    "espn_id": "12",
+    "abbreviation": "LIN",
+    "name": "Long Island Nets",
+    "slug": "long-island-nets",
+    "file": "Long Island Nets.png",
+    "source": "https://a.espncdn.com/i/teamlogos/nba-development/500/lin.png"
+  },
+  {
+    "league": "NBA G League",
+    "rank": 13,
+    "espn_id": "13",
+    "abbreviation": "MNE",
+    "name": "Maine Celtics",
+    "slug": "maine-celtics",
+    "file": "Maine Celtics.png",
+    "source": "https://a.espncdn.com/i/teamlogos/nba-development/500/mne.png"
+  },
+  {
+    "league": "NBA G League",
+    "rank": 14,
+    "espn_id": "14",
+    "abbreviation": "MHU",
+    "name": "Memphis Hustle",
+    "slug": "memphis-hustle",
+    "file": "Memphis Hustle.png",
+    "source": "https://a.espncdn.com/i/teamlogos/nba-development/500/mhu.png"
+  },
+  {
+    "league": "NBA G League",
+    "rank": 15,
+    "espn_id": "124612",
+    "abbreviation": "MXC",
+    "name": "Mexico City Capitanes",
+    "slug": "mexico-city-capitanes",
+    "file": "Mexico City Capitanes.png",
+    "source": "https://a.espncdn.com/i/teamlogos/nba-development/500/mxc.png"
+  },
+  {
+    "league": "NBA G League",
+    "rank": 16,
+    "espn_id": "15",
+    "abbreviation": "MCC",
+    "name": "Motor City Cruise",
+    "slug": "motor-city-cruise",
+    "file": "Motor City Cruise.png",
+    "source": "https://a.espncdn.com/i/teamlogos/nba-development/500/mcc.png"
+  },
+  {
+    "league": "NBA G League",
+    "rank": 17,
+    "espn_id": "7",
+    "abbreviation": "NOB",
+    "name": "Noblesville Boom",
+    "slug": "noblesville-boom",
+    "file": "Noblesville Boom.png",
+    "source": "https://a.espncdn.com/guid/373d77e0-4edd-aaeb-ec83-eefc2ca511cb/logos/default.png"
+  },
+  {
+    "league": "NBA G League",
+    "rank": 18,
+    "espn_id": "16",
+    "abbreviation": "OKL",
+    "name": "Oklahoma City Blue",
+    "slug": "oklahoma-city-blue",
+    "file": "Oklahoma City Blue.png",
+    "source": "https://a.espncdn.com/i/teamlogos/nba-development/500/okl.png"
+  },
+  {
+    "league": "NBA G League",
+    "rank": 19,
+    "espn_id": "11",
+    "abbreviation": "OSC",
+    "name": "Osceola Magic",
+    "slug": "osceola-magic",
+    "file": "Osceola Magic.png",
+    "source": "https://a.espncdn.com/i/teamlogos/nba-development/500/osc.png"
+  },
+  {
+    "league": "NBA G League",
+    "rank": 20,
+    "espn_id": "17",
+    "abbreviation": "RAP",
+    "name": "Raptors 905",
+    "slug": "raptors-905",
+    "file": "Raptors 905.png",
+    "source": "https://a.espncdn.com/i/teamlogos/nba-development/500/rap.png"
+  },
+  {
+    "league": "NBA G League",
+    "rank": 21,
+    "espn_id": "18",
+    "abbreviation": "RGV",
+    "name": "Rio Grande Valley Vipers",
+    "slug": "rio-grande-valley-vipers",
+    "file": "Rio Grande Valley Vipers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/nba-development/500/rgv.png"
+  },
+  {
+    "league": "NBA G League",
+    "rank": 22,
+    "espn_id": "128019",
+    "abbreviation": "RCITY",
+    "name": "Rip City Remix",
+    "slug": "rip-city-remix",
+    "file": "Rip City Remix.png",
+    "source": "https://a.espncdn.com/i/teamlogos/nba-development/500/rcity.png"
+  },
+  {
+    "league": "NBA G League",
+    "rank": 23,
+    "espn_id": "19",
+    "abbreviation": "SLC",
+    "name": "Salt Lake City Stars",
+    "slug": "salt-lake-city-stars",
+    "file": "Salt Lake City Stars.png",
+    "source": "https://a.espncdn.com/i/teamlogos/nba-development/500/slc.png"
+  },
+  {
+    "league": "NBA G League",
+    "rank": 24,
+    "espn_id": "1",
+    "abbreviation": "SAN",
+    "name": "San Diego Clippers",
+    "slug": "san-diego-clippers",
+    "file": "San Diego Clippers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/nba-development/500/san.png"
+  },
+  {
+    "league": "NBA G League",
+    "rank": 25,
+    "espn_id": "20",
+    "abbreviation": "SCW",
+    "name": "Santa Cruz Warriors",
+    "slug": "santa-cruz-warriors",
+    "file": "Santa Cruz Warriors.png",
+    "source": "https://a.espncdn.com/i/teamlogos/nba-development/500/scw.png"
+  },
+  {
+    "league": "NBA G League",
+    "rank": 26,
+    "espn_id": "21",
+    "abbreviation": "SXF",
+    "name": "Sioux Falls Skyforce",
+    "slug": "sioux-falls-skyforce",
+    "file": "Sioux Falls Skyforce.png",
+    "source": "https://a.espncdn.com/i/teamlogos/nba-development/500/sxf.png"
+  },
+  {
+    "league": "NBA G League",
+    "rank": 27,
+    "espn_id": "23",
+    "abbreviation": "STO",
+    "name": "Stockton Kings",
+    "slug": "stockton-kings",
+    "file": "Stockton Kings.png",
+    "source": "https://a.espncdn.com/i/teamlogos/nba-development/500/sto.png"
+  },
+  {
+    "league": "NBA G League",
+    "rank": 28,
+    "espn_id": "24",
+    "abbreviation": "TEX",
+    "name": "Texas Legends",
+    "slug": "texas-legends",
+    "file": "Texas Legends.png",
+    "source": "https://a.espncdn.com/i/teamlogos/nba-development/500/tex.png"
+  },
+  {
+    "league": "NBA G League",
+    "rank": 29,
+    "espn_id": "129713",
+    "abbreviation": "VALLEY",
+    "name": "Valley Suns",
+    "slug": "valley-suns",
+    "file": "Valley Suns.png",
+    "source": "https://a.espncdn.com/i/teamlogos/nba-development/500/valley.png"
+  },
+  {
+    "league": "NBA G League",
+    "rank": 30,
+    "espn_id": "25",
+    "abbreviation": "WES",
+    "name": "Westchester Knicks",
+    "slug": "westchester-knicks",
+    "file": "Westchester Knicks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/nba-development/500/wes.png"
+  },
+  {
+    "league": "NBA G League",
+    "rank": 31,
+    "espn_id": "26",
+    "abbreviation": "WCB",
+    "name": "Windy City Bulls",
+    "slug": "windy-city-bulls",
+    "file": "Windy City Bulls.png",
+    "source": "https://a.espncdn.com/i/teamlogos/nba-development/500/wcb.png"
+  },
+  {
+    "league": "NBA G League",
+    "rank": 32,
+    "espn_id": "27",
+    "abbreviation": "WIS",
+    "name": "Wisconsin Herd",
+    "slug": "wisconsin-herd",
+    "file": "Wisconsin Herd.png",
+    "source": "https://a.espncdn.com/i/teamlogos/nba-development/500/wis.png"
+  }
+]

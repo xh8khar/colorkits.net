@@ -1,0 +1,892 @@
+[
+  {
+    "league": "Men's College Hockey",
+    "rank": 1,
+    "espn_id": "2005",
+    "abbreviation": "AF",
+    "name": "Air Force Falcons",
+    "slug": "air-force-falcons",
+    "file": "Air Force Falcons.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2005.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 2,
+    "espn_id": "1",
+    "abbreviation": "UAA",
+    "name": "Alaska Anchorage Seawolves",
+    "slug": "alaska-anchorage-seawolves",
+    "file": "Alaska Anchorage Seawolves.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/1.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 3,
+    "espn_id": "298",
+    "abbreviation": "AKFB",
+    "name": "Alaska Nanooks",
+    "slug": "alaska-nanooks",
+    "file": "Alaska Nanooks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/298.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 4,
+    "espn_id": "2022",
+    "abbreviation": "AIC",
+    "name": "American International Yellow Jackets",
+    "slug": "american-international-yellow-jackets",
+    "file": "American International Yellow Jackets.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2022.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 5,
+    "espn_id": "9",
+    "abbreviation": "ASU",
+    "name": "Arizona State Sun Devils",
+    "slug": "arizona-state-sun-devils",
+    "file": "Arizona State Sun Devils.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 6,
+    "espn_id": "12",
+    "abbreviation": "ARIZ",
+    "name": "Arizona Wildcats",
+    "slug": "arizona-wildcats",
+    "file": "Arizona Wildcats.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 7,
+    "espn_id": "349",
+    "abbreviation": "ARMY",
+    "name": "Army Black Knights",
+    "slug": "army-black-knights",
+    "file": "Army Black Knights.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 8,
+    "espn_id": "2038",
+    "abbreviation": "ASP",
+    "name": "Assumption Greyhounds",
+    "slug": "assumption-greyhounds",
+    "file": "Assumption Greyhounds.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2038.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 9,
+    "espn_id": "124",
+    "abbreviation": "AUGS",
+    "name": "Augsburg Auggies",
+    "slug": "augsburg-auggies",
+    "file": "Augsburg Auggies.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/124.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 10,
+    "espn_id": "2043",
+    "abbreviation": "AUSD",
+    "name": "Augustana (SD) Vikings",
+    "slug": "augustana-sd-vikings",
+    "file": "Augustana (SD) Vikings.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2043.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 11,
+    "espn_id": "132",
+    "abbreviation": "BST",
+    "name": "Bemidji State Beavers",
+    "slug": "bemidji-state-beavers",
+    "file": "Bemidji State Beavers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/132.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 12,
+    "espn_id": "2060",
+    "abbreviation": "BENT",
+    "name": "Bentley Falcons",
+    "slug": "bentley-falcons",
+    "file": "Bentley Falcons.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2060.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 13,
+    "espn_id": "2802",
+    "abbreviation": "BET",
+    "name": "Bethel College Minnesota Falcons",
+    "slug": "bethel-college-minnesota-falcons",
+    "file": "Bethel College Minnesota Falcons.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2802.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 14,
+    "espn_id": "103",
+    "abbreviation": "BC",
+    "name": "Boston College Eagles",
+    "slug": "boston-college-eagles",
+    "file": "Boston College Eagles.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/103.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 15,
+    "espn_id": "104",
+    "abbreviation": "BU",
+    "name": "Boston University Terriers",
+    "slug": "boston-university-terriers",
+    "file": "Boston University Terriers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/104.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 16,
+    "espn_id": "189",
+    "abbreviation": "BGSU",
+    "name": "Bowling Green Falcons",
+    "slug": "bowling-green-falcons",
+    "file": "Bowling Green Falcons.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/189.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 17,
+    "espn_id": "2781",
+    "abbreviation": "BRO",
+    "name": "Brockport Golden Eagles",
+    "slug": "brockport-golden-eagles",
+    "file": "Brockport Golden Eagles.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2781.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 18,
+    "espn_id": "225",
+    "abbreviation": "BRWN",
+    "name": "Brown Bears",
+    "slug": "brown-bears",
+    "file": "Brown Bears.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/225.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 19,
+    "espn_id": "2099",
+    "abbreviation": "CAN",
+    "name": "Canisius Golden Griffins",
+    "slug": "canisius-golden-griffins",
+    "file": "Canisius Golden Griffins.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2099.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 20,
+    "espn_id": "2137",
+    "abbreviation": "CLAR",
+    "name": "Clarkson Golden Knights",
+    "slug": "clarkson-golden-knights",
+    "file": "Clarkson Golden Knights.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2137.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 21,
+    "espn_id": "2142",
+    "abbreviation": "COLG",
+    "name": "Colgate Raiders",
+    "slug": "colgate-raiders",
+    "file": "Colgate Raiders.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2142.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 22,
+    "espn_id": "2144",
+    "abbreviation": "COLC",
+    "name": "Colorado College Tigers",
+    "slug": "colorado-college-tigers",
+    "file": "Colorado College Tigers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2144.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 23,
+    "espn_id": "2152",
+    "abbreviation": "CCMN",
+    "name": "Concordia (MN) Cobbers",
+    "slug": "concordia-mn-cobbers",
+    "file": "Concordia (MN) Cobbers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2152.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 24,
+    "espn_id": "172",
+    "abbreviation": "COR",
+    "name": "Cornell Big Red",
+    "slug": "cornell-big-red",
+    "file": "Cornell Big Red.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/172.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 25,
+    "espn_id": "159",
+    "abbreviation": "DART",
+    "name": "Dartmouth Big Green",
+    "slug": "dartmouth-big-green",
+    "file": "Dartmouth Big Green.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/159.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 26,
+    "espn_id": "2172",
+    "abbreviation": "DEN",
+    "name": "Denver Pioneers",
+    "slug": "denver-pioneers",
+    "file": "Denver Pioneers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2172.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 27,
+    "espn_id": "112334",
+    "abbreviation": "FP",
+    "name": "FRANKLIN PIERCE",
+    "slug": "franklin-pierce",
+    "file": "FRANKLIN PIERCE.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/112334.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 28,
+    "espn_id": "2217",
+    "abbreviation": "FAIR",
+    "name": "Fairfield Badgers",
+    "slug": "fairfield-badgers",
+    "file": "Fairfield Badgers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2217.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 29,
+    "espn_id": "2222",
+    "abbreviation": "FRST",
+    "name": "Ferris State Bulldogs",
+    "slug": "ferris-state-bulldogs",
+    "file": "Ferris State Bulldogs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2222.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 30,
+    "espn_id": "2224",
+    "abbreviation": "FIN",
+    "name": "Findlay Falcons",
+    "slug": "findlay-falcons",
+    "file": "Findlay Falcons.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2224.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 31,
+    "espn_id": "108",
+    "abbreviation": "HARV",
+    "name": "Harvard Crimson",
+    "slug": "harvard-crimson",
+    "file": "Harvard Crimson.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/108.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 32,
+    "espn_id": "107",
+    "abbreviation": "HC",
+    "name": "Holy Cross Crusaders",
+    "slug": "holy-cross-crusaders",
+    "file": "Holy Cross Crusaders.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/107.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 33,
+    "espn_id": "314",
+    "abbreviation": "IONA",
+    "name": "Iona Gaels",
+    "slug": "iona-gaels",
+    "file": "Iona Gaels.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/314.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 34,
+    "espn_id": "285",
+    "abbreviation": "LSS",
+    "name": "Lake Superior State Lakers",
+    "slug": "lake-superior-state-lakers",
+    "file": "Lake Superior State Lakers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/285.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 35,
+    "espn_id": "2335",
+    "abbreviation": "LIB",
+    "name": "Liberty Flames",
+    "slug": "liberty-flames",
+    "file": "Liberty Flames.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2335.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 36,
+    "espn_id": "2815",
+    "abbreviation": "LIN",
+    "name": "Lindenwood Lions",
+    "slug": "lindenwood-lions",
+    "file": "Lindenwood Lions.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2815.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 37,
+    "espn_id": "110133",
+    "abbreviation": "LIU",
+    "name": "Long Island University Sharks",
+    "slug": "long-island-university-sharks",
+    "file": "Long Island University Sharks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/110133.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 38,
+    "espn_id": "311",
+    "abbreviation": "ME",
+    "name": "Maine Black Bears",
+    "slug": "maine-black-bears",
+    "file": "Maine Black Bears.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/311.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 39,
+    "espn_id": "113",
+    "abbreviation": "MASS",
+    "name": "Massachusetts Minutemen",
+    "slug": "massachusetts-minutemen",
+    "file": "Massachusetts Minutemen.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/113.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 40,
+    "espn_id": "2385",
+    "abbreviation": "MERC",
+    "name": "Mercyhurst Lakers",
+    "slug": "mercyhurst-lakers",
+    "file": "Mercyhurst Lakers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2385.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 41,
+    "espn_id": "2771",
+    "abbreviation": "MRMK",
+    "name": "Merrimack Warriors",
+    "slug": "merrimack-warriors",
+    "file": "Merrimack Warriors.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2771.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 42,
+    "espn_id": "193",
+    "abbreviation": "M-OH",
+    "name": "Miami (OH) RedHawks",
+    "slug": "miami-oh-redhawks",
+    "file": "Miami (OH) RedHawks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/193.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 43,
+    "espn_id": "127",
+    "abbreviation": "MSU",
+    "name": "Michigan State Spartans",
+    "slug": "michigan-state-spartans",
+    "file": "Michigan State Spartans.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 44,
+    "espn_id": "2392",
+    "abbreviation": "MTU",
+    "name": "Michigan Tech Huskies",
+    "slug": "michigan-tech-huskies",
+    "file": "Michigan Tech Huskies.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2392.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 45,
+    "espn_id": "130",
+    "abbreviation": "MICH",
+    "name": "Michigan Wolverines",
+    "slug": "michigan-wolverines",
+    "file": "Michigan Wolverines.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 46,
+    "espn_id": "2394",
+    "abbreviation": "MIDB",
+    "name": "Middlebury Panthers",
+    "slug": "middlebury-panthers",
+    "file": "Middlebury Panthers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2394.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 47,
+    "espn_id": "134",
+    "abbreviation": "UMD",
+    "name": "Minnesota Duluth Bulldogs",
+    "slug": "minnesota-duluth-bulldogs",
+    "file": "Minnesota Duluth Bulldogs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/134.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 48,
+    "espn_id": "135",
+    "abbreviation": "MINN",
+    "name": "Minnesota Golden Gophers",
+    "slug": "minnesota-golden-gophers",
+    "file": "Minnesota Golden Gophers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 49,
+    "espn_id": "2364",
+    "abbreviation": "MNST",
+    "name": "Minnesota State Mavericks",
+    "slug": "minnesota-state-mavericks",
+    "file": "Minnesota State Mavericks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2364.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 50,
+    "espn_id": "160",
+    "abbreviation": "UNH",
+    "name": "New Hampshire Wildcats",
+    "slug": "new-hampshire-wildcats",
+    "file": "New Hampshire Wildcats.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/160.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 51,
+    "espn_id": "315",
+    "abbreviation": "NIA",
+    "name": "Niagara Purple Eagles",
+    "slug": "niagara-purple-eagles",
+    "file": "Niagara Purple Eagles.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/315.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 52,
+    "espn_id": "155",
+    "abbreviation": "UND",
+    "name": "North Dakota Fighting Hawks",
+    "slug": "north-dakota-fighting-hawks",
+    "file": "North Dakota Fighting Hawks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/155.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 53,
+    "espn_id": "111",
+    "abbreviation": "NE",
+    "name": "Northeastern Huskies",
+    "slug": "northeastern-huskies",
+    "file": "Northeastern Huskies.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/111.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 54,
+    "espn_id": "128",
+    "abbreviation": "NMI",
+    "name": "Northern Michigan Wildcats",
+    "slug": "northern-michigan-wildcats",
+    "file": "Northern Michigan Wildcats.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/128.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 55,
+    "espn_id": "87",
+    "abbreviation": "ND",
+    "name": "Notre Dame Fighting Irish",
+    "slug": "notre-dame-fighting-irish",
+    "file": "Notre Dame Fighting Irish.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 56,
+    "espn_id": "195",
+    "abbreviation": "OHIO",
+    "name": "Ohio Bobcats",
+    "slug": "ohio-bobcats",
+    "file": "Ohio Bobcats.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/195.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 57,
+    "espn_id": "194",
+    "abbreviation": "OSU",
+    "name": "Ohio State Buckeyes",
+    "slug": "ohio-state-buckeyes",
+    "file": "Ohio State Buckeyes.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 58,
+    "espn_id": "2437",
+    "abbreviation": "OMA",
+    "name": "Omaha Mavericks",
+    "slug": "omaha-mavericks",
+    "file": "Omaha Mavericks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2437.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 59,
+    "espn_id": "213",
+    "abbreviation": "PSU",
+    "name": "Penn State Nittany Lions",
+    "slug": "penn-state-nittany-lions",
+    "file": "Penn State Nittany Lions.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 60,
+    "espn_id": "430",
+    "abbreviation": "POST",
+    "name": "Post Eagles",
+    "slug": "post-eagles",
+    "file": "Post Eagles.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/430.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 61,
+    "espn_id": "163",
+    "abbreviation": "PRIN",
+    "name": "Princeton Tigers",
+    "slug": "princeton-tigers",
+    "file": "Princeton Tigers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/163.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 62,
+    "espn_id": "2507",
+    "abbreviation": "PROV",
+    "name": "Providence Friars",
+    "slug": "providence-friars",
+    "file": "Providence Friars.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2507.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 63,
+    "espn_id": "2514",
+    "abbreviation": "QUIN",
+    "name": "Quinnipiac Bobcats",
+    "slug": "quinnipiac-bobcats",
+    "file": "Quinnipiac Bobcats.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2514.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 64,
+    "espn_id": "178",
+    "abbreviation": "RIT",
+    "name": "RIT Tigers",
+    "slug": "rit-tigers",
+    "file": "RIT Tigers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/178.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 65,
+    "espn_id": "2528",
+    "abbreviation": "RPI",
+    "name": "Rensselaer Engineers",
+    "slug": "rensselaer-engineers",
+    "file": "Rensselaer Engineers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2528.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 66,
+    "espn_id": "2523",
+    "abbreviation": "RMU",
+    "name": "Robert Morris Colonials",
+    "slug": "robert-morris-colonials",
+    "file": "Robert Morris Colonials.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2523.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 67,
+    "espn_id": "182",
+    "abbreviation": "NYPM",
+    "name": "SUNY Potsdam SUNY-POTSDAM",
+    "slug": "suny-potsdam-suny-potsdam",
+    "file": "SUNY Potsdam SUNY-POTSDAM.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/182.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 68,
+    "espn_id": "2529",
+    "abbreviation": "SHU",
+    "name": "Sacred Heart Pioneers",
+    "slug": "sacred-heart-pioneers",
+    "file": "Sacred Heart Pioneers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2529.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 69,
+    "espn_id": "2830",
+    "abbreviation": "SANS",
+    "name": "Saint Anselm Hawks",
+    "slug": "saint-anselm-hawks",
+    "file": "Saint Anselm Hawks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2830.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 70,
+    "espn_id": "260",
+    "abbreviation": "STM",
+    "name": "Saint Michael's Purple Knights",
+    "slug": "saint-michaels-purple-knights",
+    "file": "Saint Michael's Purple Knights.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/260.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 71,
+    "espn_id": "2778",
+    "abbreviation": "SCRN",
+    "name": "Scranton Falcons",
+    "slug": "scranton-falcons",
+    "file": "Scranton Falcons.png",
+    "source": "https://a.espncdn.com/guid/334092ac-28be-3752-a489-ec96b0f5bd37/logos/default.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 72,
+    "espn_id": "2594",
+    "abbreviation": "SCSU",
+    "name": "St. Cloud State Huskies",
+    "slug": "st-cloud-state-huskies",
+    "file": "St. Cloud State Huskies.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2594.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 73,
+    "espn_id": "2779",
+    "abbreviation": "USL",
+    "name": "St. Lawrence Saints",
+    "slug": "st-lawrence-saints",
+    "file": "St. Lawrence Saints.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2779.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 74,
+    "espn_id": "127963",
+    "abbreviation": "ST.",
+    "name": "St. Michael'S College Purple Knights",
+    "slug": "st-michaels-college-purple-knights",
+    "file": "St. Michael'S College Purple Knights.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/127963.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 75,
+    "espn_id": "2900",
+    "abbreviation": "STMN",
+    "name": "St. Thomas Tommies",
+    "slug": "st-thomas-tommies",
+    "file": "St. Thomas Tommies.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2900.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 76,
+    "espn_id": "284",
+    "abbreviation": "STO",
+    "name": "Stonehill Skyhawks",
+    "slug": "stonehill-skyhawks",
+    "file": "Stonehill Skyhawks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/284.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 77,
+    "espn_id": "2651",
+    "abbreviation": "TRNE",
+    "name": "Trine Thunder",
+    "slug": "trine-thunder",
+    "file": "Trine Thunder.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2651.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 78,
+    "espn_id": "41",
+    "abbreviation": "CONN",
+    "name": "UConn Huskies",
+    "slug": "uconn-huskies",
+    "file": "UConn Huskies.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 79,
+    "espn_id": "379",
+    "abbreviation": "MDAR",
+    "name": "UMASS DARTMOUTH",
+    "slug": "umass-dartmouth",
+    "file": "UMASS DARTMOUTH.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/379.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 80,
+    "espn_id": "2349",
+    "abbreviation": "UML",
+    "name": "UMass Lowell River Hawks",
+    "slug": "umass-lowell-river-hawks",
+    "file": "UMass Lowell River Hawks.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2349.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 81,
+    "espn_id": "2785",
+    "abbreviation": "UNNY",
+    "name": "Union Garnet Chargers",
+    "slug": "union-garnet-chargers",
+    "file": "Union Garnet Chargers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2785.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 82,
+    "espn_id": "261",
+    "abbreviation": "UVM",
+    "name": "Vermont Catamounts",
+    "slug": "vermont-catamounts",
+    "file": "Vermont Catamounts.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/261.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 83,
+    "espn_id": "131",
+    "abbreviation": "WAY",
+    "name": "Wayne St. Falcons",
+    "slug": "wayne-st-falcons",
+    "file": "Wayne St. Falcons.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/131.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 84,
+    "espn_id": "2711",
+    "abbreviation": "WMU",
+    "name": "Western Michigan Broncos",
+    "slug": "western-michigan-broncos",
+    "file": "Western Michigan Broncos.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2711.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 85,
+    "espn_id": "2731",
+    "abbreviation": "WLM",
+    "name": "Williams Ephs",
+    "slug": "williams-ephs",
+    "file": "Williams Ephs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2731.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 86,
+    "espn_id": "275",
+    "abbreviation": "WIS",
+    "name": "Wisconsin Badgers",
+    "slug": "wisconsin-badgers",
+    "file": "Wisconsin Badgers.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/275.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 87,
+    "espn_id": "2738",
+    "abbreviation": "UWEC",
+    "name": "Wisconsin Eau Claire Blugolds",
+    "slug": "wisconsin-eau-claire-blugolds",
+    "file": "Wisconsin Eau Claire Blugolds.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2738.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 88,
+    "espn_id": "2744",
+    "abbreviation": "UWST",
+    "name": "Wisconsin Stout Blue Devils",
+    "slug": "wisconsin-stout-blue-devils",
+    "file": "Wisconsin Stout Blue Devils.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2744.png"
+  },
+  {
+    "league": "Men's College Hockey",
+    "rank": 89,
+    "espn_id": "43",
+    "abbreviation": "YALE",
+    "name": "Yale Bulldogs",
+    "slug": "yale-bulldogs",
+    "file": "Yale Bulldogs.png",
+    "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/43.png"
+  }
+]
