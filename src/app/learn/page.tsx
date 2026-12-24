@@ -26,41 +26,55 @@ export const metadata: Metadata = {
 
 export default function LearnPage() {
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 animate-fade-in">
-      <div className="mb-10">
-        <h1 className="text-4xl font-bold text-slate-900 dark:text-white mb-4">Learn Color Theory</h1>
-        <p className="text-lg text-slate-600 dark:text-slate-400">
-          Comprehensive tutorials and guides to master color theory from the ground up.
-        </p>
-      </div>
-      <div className="grid gap-8">
-        {learnPosts.map(post => (
-          <article key={post.slug} className="border border-slate-200 dark:border-slate-700 rounded-xl p-6 hover:border-rose-300 dark:hover:border-rose-700 transition-colors">
-            <div className="flex items-center gap-3 text-sm text-slate-500 dark:text-slate-400 mb-3">
-              <time dateTime={post.date}>{new Date(post.date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</time>
-              <span>&middot;</span>
-              <span>{post.readTime}</span>
-            </div>
-            <Link href={`/learn/${post.slug}`} className="block">
-              <h2 className="text-xl font-semibold text-slate-900 dark:text-white mb-2 hover:text-rose-600 dark:hover:text-rose-400 transition-colors">
-                {post.title}
-              </h2>
-            </Link>
-            <p className="text-slate-600 dark:text-slate-400 mb-4">{post.description}</p>
-            <div className="flex flex-wrap gap-2">
-              {post.relatedTools.slice(0, 3).map(tool => (
-                <Link
-                  key={tool.href}
-                  href={tool.href}
-                  className="text-xs px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:bg-rose-50 dark:hover:bg-rose-900/30 hover:text-rose-600 dark:hover:text-rose-400 transition-colors"
-                >
-                  {tool.name}
-                </Link>
-              ))}
-            </div>
-          </article>
-        ))}
-      </div>
+    <div className="animate-fade-in">
+      <section className="hero-mesh border-b border-[var(--border)]">
+        <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
+          <p className="inline-flex items-center gap-2 rounded-full border border-[var(--border)] bg-[var(--surface)]/80 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-rose-600 shadow-soft dark:text-rose-400">
+            <span className="h-1.5 w-1.5 rounded-full bg-rose-500" />
+            Color Academy
+          </p>
+          <h1 className="heading-display mt-5 max-w-3xl text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-5xl">
+            Learn <span className="text-gradient">color theory</span>
+          </h1>
+          <p className="mt-4 max-w-2xl text-base leading-relaxed text-slate-600 dark:text-slate-300 sm:text-lg">
+            Comprehensive tutorials and guides to master color theory from the ground up.
+          </p>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {learnPosts.map(post => (
+            <article key={post.slug} className="card-hover group flex flex-col rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-6">
+              <div className="mb-3 flex items-center gap-2.5 text-xs font-medium text-slate-500 dark:text-slate-400">
+                <time dateTime={post.date}>{new Date(post.date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</time>
+                <span className="h-1 w-1 rounded-full bg-slate-300 dark:bg-slate-600" />
+                <span>{post.readTime}</span>
+              </div>
+              <Link href={`/learn/${post.slug}`} className="block">
+                <h2 className="heading-display text-lg font-bold leading-snug text-slate-900 transition-colors group-hover:text-rose-600 dark:text-white dark:group-hover:text-rose-400">
+                  {post.title}
+                </h2>
+              </Link>
+              <p className="mt-2.5 flex-1 text-sm leading-relaxed text-slate-500 dark:text-slate-400">{post.description}</p>
+              <div className="mt-5 flex flex-wrap gap-1.5">
+                {post.relatedTools.slice(0, 3).map(tool => (
+                  <Link
+                    key={tool.href}
+                    href={tool.href}
+                    className="rounded-full border border-[var(--border)] bg-[var(--bg-secondary)] px-2.5 py-1 text-[11px] font-medium text-slate-600 transition-colors hover:border-rose-300 hover:text-rose-600 dark:text-slate-300 dark:hover:border-rose-500/40 dark:hover:text-rose-400"
+                  >
+                    {tool.name}
+                  </Link>
+                ))}
+              </div>
+              <Link href={`/learn/${post.slug}`} className="mt-5 inline-flex items-center gap-1 text-xs font-semibold text-rose-600 transition-colors hover:text-rose-700 dark:text-rose-400">
+                Read guide <span aria-hidden="true" className="transition-transform group-hover:translate-x-0.5">→</span>
+              </Link>
+            </article>
+          ))}
+        </div>
+      </section>
     </div>
   )
 }

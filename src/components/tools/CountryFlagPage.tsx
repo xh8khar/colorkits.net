@@ -19,7 +19,7 @@ export default function CountryFlagPage({ country, related }: CountryFlagPagePro
   const colorCount = country.colors.length
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 animate-fade-in">
+    <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8 lg:py-10 animate-fade-in">
       <nav aria-label="Breadcrumb" className="mb-5 text-xs text-slate-500 dark:text-slate-400">
         <ol className="flex flex-wrap items-center gap-1.5">
           <li><Link href="/" className="hover:text-rose-500 transition-colors">Home</Link></li>
@@ -27,7 +27,7 @@ export default function CountryFlagPage({ country, related }: CountryFlagPagePro
           <li><Link href="/country-flag-colors/" className="hover:text-rose-500 transition-colors">Country Flag Colors</Link></li>
           <li aria-hidden="true" className="text-slate-300 dark:text-slate-600">/</li>
           <li>
-            <span className="rounded-full bg-slate-100 dark:bg-slate-800 px-2.5 py-0.5 font-medium text-slate-700 dark:text-slate-200">
+            <span className="rounded-full bg-[var(--bg-secondary)] px-2.5 py-0.5 font-medium text-slate-700 dark:text-slate-200">
               {country.name} Flag Colors &amp; Codes
             </span>
           </li>
@@ -44,7 +44,7 @@ export default function CountryFlagPage({ country, related }: CountryFlagPagePro
         description={
           <>
             The {country.name} flag comes down to {colorCount} main color{colorCount === 1 ? '' : 's'} —{' '}
-            <strong className="font-semibold text-white">{hexList}</strong>. Below you'll find the full HEX,
+            <strong className="font-semibold text-white">{hexList}</strong>. Below you&apos;ll find the full HEX,
             RGB, HSL, HSV and CMYK values. Or skip the list and pick any pixel straight from the flag above.
           </>
         }
@@ -64,12 +64,12 @@ export default function CountryFlagPage({ country, related }: CountryFlagPagePro
             <Link
               href="/country-flag-colors/"
               prefetch={false}
-              className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-3.5 py-2 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-rose-300 dark:hover:border-rose-700 hover:text-rose-600 dark:hover:text-rose-400 transition-colors whitespace-nowrap"
+              className="inline-flex items-center gap-1.5 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-3.5 py-2 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-rose-300 dark:hover:border-rose-700 hover:text-rose-600 dark:hover:text-rose-400 transition-colors whitespace-nowrap"
             >
               ← All country flags
             </Link>
           }
-          hint={`These swatches come straight from the ${country.name} flag image above. After a shade that isn't listed? Pick any pixel and copy its HEX, RGB or HSL.`}
+          hint={`These swatches come straight from the ${country.name} flag image above. After a shade that isn&apos;t listed? Pick any pixel and copy its HEX, RGB or HSL.`}
         />
       </section>
 
@@ -106,7 +106,7 @@ export default function CountryFlagPage({ country, related }: CountryFlagPagePro
       </section>
 
       <section className="mb-12 grid grid-cols-1 lg:grid-cols-12 gap-6">
-        <div className="lg:col-span-5 rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm p-5 sm:p-6">
+        <div className="lg:col-span-5 rounded-2xl border border-[var(--border)] bg-[var(--surface)] shadow-sm p-5 sm:p-6">
           <span className="text-[11px] font-semibold uppercase tracking-wider text-indigo-500">Overview</span>
           <h2 className="mt-1 text-xl font-bold tracking-tight text-slate-900 dark:text-white">About {country.name} Flag Colors</h2>
           <div className="mt-4 space-y-3 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
@@ -125,8 +125,8 @@ export default function CountryFlagPage({ country, related }: CountryFlagPagePro
               Use these {country.name} flag color codes for web design, UI themes, branding, presentations,
               classroom projects or print work. For CSS, copy the custom properties block above and reference
               each color with{' '}
-              <code className="px-1 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-[0.85em] font-mono text-rose-600 dark:text-rose-400">var(--flag-{country.id.replace(/_/g, '-')}-…)</code>.
-              After a shade that isn't listed? Pick any pixel from the flag above, then copy the HEX, RGB or HSL
+              <code className="px-1 py-0.5 rounded bg-[var(--bg-secondary)] text-[0.85em] font-mono text-rose-600 dark:text-rose-400">var(--flag-{country.id.replace(/_/g, '-')}-…)</code>.
+              After a shade that isn&apos;t listed? Pick any pixel from the flag above, then copy the HEX, RGB or HSL
               value.
             </p>
             <p>
@@ -155,7 +155,7 @@ export default function CountryFlagPage({ country, related }: CountryFlagPagePro
             </div>
             <Link
               href="/country-flag-colors/"
-              className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-3.5 py-2 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-rose-300 dark:hover:border-rose-700 hover:text-rose-600 dark:hover:text-rose-400 transition-colors whitespace-nowrap"
+              className="inline-flex items-center gap-1.5 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-3.5 py-2 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-rose-300 dark:hover:border-rose-700 hover:text-rose-600 dark:hover:text-rose-400 transition-colors whitespace-nowrap"
             >
               View all flags →
             </Link>
@@ -166,7 +166,7 @@ export default function CountryFlagPage({ country, related }: CountryFlagPagePro
                 key={item.id}
                 href={flagCountryPath(item.id)}
                 prefetch={false}
-                className="group rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 overflow-hidden hover:border-rose-300 dark:hover:border-rose-700 hover:shadow-lg hover:-translate-y-0.5 transition-all"
+                className="group rounded-2xl border border-[var(--border)] bg-[var(--surface)] overflow-hidden hover:border-rose-300 dark:hover:border-rose-700 hover:shadow-lg hover:-translate-y-0.5 transition-all"
               >
                 <div className="aspect-[3/2] bg-gradient-to-br from-slate-50 to-slate-100 dark:from-slate-800 dark:to-slate-800/60 p-3 flex items-center justify-center overflow-hidden">
                   {/* eslint-disable-next-line @next/next/no-img-element */}

@@ -714,15 +714,27 @@ export default function ColorReferenceTool({ title, description, referenceType }
 
   return (
     <ToolContent title={title} description={description} howToUse={content.howToUse} faq={content.faq} relatedTools={content.relatedTools}>
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 animate-fade-in">
-      <div className="mb-8">
-        <h1 className="text-3xl font-bold text-slate-900 dark:text-white mb-3">{title}</h1>
-        <p className="text-slate-600 dark:text-slate-400 max-w-7xl">{description}</p>
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8 lg:py-10 animate-fade-in">
+      <div className="mb-8 flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
+        <div className="max-w-3xl">
+          <span className="inline-flex items-center gap-1.5 rounded-full border border-indigo-200 bg-indigo-50 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-indigo-600 dark:border-indigo-500/30 dark:bg-indigo-500/10 dark:text-indigo-400">
+            <span className="h-1.5 w-1.5 rounded-full bg-indigo-500" />
+            Color Reference
+          </span>
+          <h1 className="heading-display mt-3 text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-2">{title}</h1>
+          <p className="text-slate-600 dark:text-slate-400 leading-relaxed max-w-3xl">{description}</p>
+        </div>
+        <div className="flex flex-wrap gap-2 text-[11px] font-semibold">
+          <span className="inline-flex items-center gap-1.5 rounded-full border border-[var(--border)] bg-[var(--surface)] px-3 py-1.5 text-slate-600 dark:text-slate-300">
+            <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse" /> Curated library
+          </span>
+          <span className="inline-flex items-center rounded-full border border-[var(--border)] bg-[var(--surface)] px-3 py-1.5 text-slate-600 dark:text-slate-300">Click to copy</span>
+        </div>
       </div>
 
       <div className="flex flex-col sm:flex-row gap-3 mb-6">
         <div className="relative flex-1">
-          <svg className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <svg className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-500 dark:text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
           </svg>
           <input
@@ -730,10 +742,10 @@ export default function ColorReferenceTool({ title, description, referenceType }
             value={search}
             onChange={(e) => setSearch(e.target.value)}
             placeholder={`Search ${allColors.length} colors...`}
-            className="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-sm text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-rose-500/30 focus:border-rose-500 transition-all"
+            className="w-full pl-10 pr-4 py-2.5 rounded-xl border border-[var(--border)] bg-[var(--surface)] text-sm text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-rose-500/30 focus:border-rose-500 transition-all"
           />
         </div>
-        <span className="text-xs text-slate-400 dark:text-slate-500 self-center whitespace-nowrap">
+        <span className="text-xs text-slate-500 dark:text-slate-400 self-center whitespace-nowrap">
           {filtered.length} of {allColors.length}
         </span>
       </div>
@@ -745,7 +757,7 @@ export default function ColorReferenceTool({ title, description, referenceType }
             className={`px-3 py-1.5 text-xs font-medium rounded-lg transition-colors ${
               !activeCategory
                 ? 'bg-rose-500 text-white'
-                : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-700'
+                : 'bg-[var(--bg-secondary)] text-slate-600 dark:text-slate-400 hover:bg-[var(--bg-tertiary)]'
             }`}
           >
             All
@@ -757,7 +769,7 @@ export default function ColorReferenceTool({ title, description, referenceType }
               className={`px-3 py-1.5 text-xs font-medium rounded-lg transition-colors ${
                 cat === activeCategory
                   ? 'bg-rose-500 text-white'
-                  : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-700'
+                  : 'bg-[var(--bg-secondary)] text-slate-600 dark:text-slate-400 hover:bg-[var(--bg-tertiary)]'
               }`}
             >
               {cat}
@@ -771,18 +783,18 @@ export default function ColorReferenceTool({ title, description, referenceType }
           <button
             key={entry.hex + entry.name}
             onClick={() => handleCopy(entry.hex, entry.name)}
-            className="group relative flex flex-col items-center gap-1.5 p-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 hover:shadow-md hover:border-rose-300 dark:hover:border-rose-700 transition-all duration-200 text-left"
+            className="group relative flex flex-col items-center gap-1.5 p-2.5 rounded-xl border border-[var(--border)] bg-[var(--surface)] hover:shadow-md hover:border-rose-300 dark:hover:border-rose-700 transition-all duration-200 text-left"
           >
             <div
-              className="w-full h-12 rounded-lg border border-slate-100 dark:border-slate-700"
+              className="w-full h-12 rounded-lg border border-[var(--border)]"
               style={{ backgroundColor: entry.hex }}
             />
             <span className="text-[10px] font-medium text-slate-600 dark:text-slate-400 truncate w-full text-center leading-tight">
               {entry.name}
             </span>
-            <span className="text-[9px] font-mono text-slate-400 dark:text-slate-500">{entry.hex}</span>
+            <span className="text-[9px] font-mono text-slate-500 dark:text-slate-400">{entry.hex}</span>
             {isMeaning && entry.description && (
-              <span className="text-[8px] text-slate-400 dark:text-slate-500 text-center leading-tight mt-0.5 line-clamp-2">
+              <span className="text-[8px] text-slate-500 dark:text-slate-400 text-center leading-tight mt-0.5 line-clamp-2">
                 {entry.description}
               </span>
             )}
@@ -798,7 +810,7 @@ export default function ColorReferenceTool({ title, description, referenceType }
       </div>
 
       {filtered.length === 0 && (
-        <div className="text-center py-12 text-slate-400 dark:text-slate-500">
+        <div className="text-center py-12 text-slate-500 dark:text-slate-400">
           <svg className="w-12 h-12 mx-auto mb-3 text-slate-200 dark:text-slate-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
           </svg>

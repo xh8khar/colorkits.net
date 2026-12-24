@@ -67,7 +67,7 @@ export default function TeamColorExplorer({ title, description, sport = 'footbal
       faq={config.faq}
       relatedTools={config.relatedTools}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 animate-fade-in">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8 lg:py-10 animate-fade-in">
         <ReferenceHubHero
           eyebrow={`Reference · ${config.eyebrow}`}
           title={title}
@@ -82,7 +82,7 @@ export default function TeamColorExplorer({ title, description, sport = 'footbal
           media="crest"
         />
 
-        <div className="relative z-10 -mt-5 mx-2 sm:mx-6 mb-9 rounded-2xl border border-slate-200 dark:border-slate-700 bg-white/95 dark:bg-slate-900/95 backdrop-blur shadow-xl shadow-slate-900/5 p-3 sm:p-4">
+        <div className="relative z-10 -mt-5 mx-2 sm:mx-6 mb-9 rounded-2xl border border-[var(--border)] bg-[var(--surface)]/95 backdrop-blur shadow-xl shadow-slate-900/5 p-3 sm:p-4">
           <div className="flex flex-col lg:flex-row lg:items-center gap-3">
             <SearchField
               className="flex-1"
@@ -95,7 +95,7 @@ export default function TeamColorExplorer({ title, description, sport = 'footbal
               Showing <span className="font-semibold text-slate-700 dark:text-slate-200">{filtered.length.toLocaleString('en-US')}</span> of {teams.length.toLocaleString('en-US')} {itemPlural}
             </span>
           </div>
-          <div className="mt-3 pt-3 border-t border-slate-100 dark:border-slate-800">
+          <div className="mt-3 pt-3 border-t border-[var(--border)]">
             <AlphabetFilter
               names={teamNames}
               active={letter}
@@ -135,7 +135,7 @@ export default function TeamColorExplorer({ title, description, sport = 'footbal
           {hasFilters && (
             <button
               onClick={clearFilters}
-              className="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-3.5 py-2 text-xs font-semibold text-slate-600 dark:text-slate-300 hover:border-rose-300 dark:hover:border-rose-700 hover:text-rose-600 dark:hover:text-rose-400 transition-colors cursor-pointer"
+              className="rounded-xl border border-[var(--border)] bg-[var(--surface)] px-3.5 py-2 text-xs font-semibold text-slate-600 dark:text-slate-300 hover:border-rose-300 dark:hover:border-rose-700 hover:text-rose-600 dark:hover:text-rose-400 transition-colors cursor-pointer"
             >
               Clear filters
             </button>
@@ -143,7 +143,7 @@ export default function TeamColorExplorer({ title, description, sport = 'footbal
         </div>
 
         {filtered.length === 0 ? (
-          <div className="rounded-2xl border border-dashed border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 py-16 px-6 text-center">
+          <div className="rounded-2xl border border-dashed border-[var(--border-strong)] bg-[var(--surface)] py-16 px-6 text-center">
             <p className="text-sm font-semibold text-slate-700 dark:text-slate-200">No {itemPlural} match your filters</p>
             <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
               {search.trim() ? `Nothing found for “${search.trim()}”. ` : ''}Check the spelling, try another {config.itemSingular}, or clear the letter filter.
@@ -163,10 +163,10 @@ export default function TeamColorExplorer({ title, description, sport = 'footbal
                 return (
                   <div
                     key={team.id}
-                    className={`group relative rounded-2xl border bg-white dark:bg-slate-900 overflow-hidden transition-all flex flex-col ${
+                    className={`group relative rounded-2xl border bg-[var(--surface)] overflow-hidden transition-all flex flex-col ${
                       isActive
                         ? 'border-rose-400 dark:border-rose-500 ring-2 ring-rose-400/25 shadow-md'
-                        : 'border-slate-200 dark:border-slate-700 hover:border-rose-300 dark:hover:border-rose-700 hover:shadow-lg hover:-translate-y-0.5'
+                        : 'border-[var(--border)] hover:border-rose-300 dark:hover:border-rose-700 hover:shadow-lg hover:-translate-y-0.5'
                     }`}
                   >
                     <div className="relative aspect-square overflow-hidden bg-gradient-to-br from-slate-50 to-slate-100 dark:from-slate-800 dark:to-slate-800/60">
@@ -213,7 +213,7 @@ export default function TeamColorExplorer({ title, description, sport = 'footbal
                           />
                         ))}
                         {team.colors.length > 5 && (
-                          <span className="text-[10px] font-medium text-slate-400 dark:text-slate-500">+{team.colors.length - 5}</span>
+                          <span className="text-[10px] font-medium text-slate-500 dark:text-slate-400">+{team.colors.length - 5}</span>
                         )}
                         {copiedKey === `${team.colors[0]?.name} ${team.colors[0]?.hex}` && (
                           <CheckIcon className="w-3 h-3 text-emerald-500" />
@@ -223,7 +223,7 @@ export default function TeamColorExplorer({ title, description, sport = 'footbal
                     <Link
                       href={config.teamPath(team)}
                       prefetch={false}
-                      className="mt-auto flex items-center justify-between border-t border-slate-100 dark:border-slate-800 px-3 py-2 text-[11px] font-semibold text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-500/10 transition-colors"
+                      className="mt-auto flex items-center justify-between border-t border-[var(--border)] px-3 py-2 text-[11px] font-semibold text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-500/10 transition-colors"
                     >
                       Color codes <span aria-hidden="true">→</span>
                     </Link>

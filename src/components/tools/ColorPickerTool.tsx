@@ -410,7 +410,7 @@ export default function ColorPickerTool({
 
   return (
     <ToolContent title={title} description={description} howToUse={content.howToUse} faq={content.faq} relatedTools={content.relatedTools}>
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 animate-fade-in">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8 lg:py-10 animate-fade-in">
         {/* Header */}
         <div className="mb-7 flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-3xl">
@@ -418,27 +418,27 @@ export default function ColorPickerTool({
               <span className="h-1.5 w-1.5 rounded-full bg-rose-500" />
               Color Picker
             </span>
-            <h1 className="mt-3 text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white mb-2">{title}</h1>
+            <h1 className="mt-3 heading-display text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-2">{title}</h1>
             <p className="text-slate-600 dark:text-slate-400 leading-relaxed">{description}</p>
           </div>
           <div className="flex flex-wrap gap-2 text-[11px] font-medium">
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1 text-slate-600 dark:text-slate-300">
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1 text-slate-600 dark:text-slate-300">
               <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse" />
               Live preview
             </span>
-            <span className="inline-flex items-center rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1 text-slate-600 dark:text-slate-300">{primaryLabel} output</span>
-            <span className="inline-flex items-center rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1 text-slate-600 dark:text-slate-300">10 color formats</span>
+            <span className="inline-flex items-center rounded-full border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1 text-slate-600 dark:text-slate-300">{primaryLabel} output</span>
+            <span className="inline-flex items-center rounded-full border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1 text-slate-600 dark:text-slate-300">10 color formats</span>
           </div>
         </div>
 
         {/* Main workspace */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 mb-6">
           {/* Picker card */}
-          <section className="lg:col-span-7 rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm overflow-hidden flex flex-col">
-            <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 border-b border-slate-200 dark:border-slate-700 bg-slate-50/80 dark:bg-slate-800/50">
+          <section className="lg:col-span-7 rounded-2xl border border-[var(--border)] bg-[var(--surface)] shadow-sm overflow-hidden flex flex-col">
+            <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 border-b border-[var(--border)] bg-[var(--bg-secondary)]/70">
               <div className="flex items-center gap-2">
                 <span className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Interactive Color Picker</span>
-                <span className="inline-flex items-center rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2 py-0.5 text-[10px] font-semibold text-slate-500 dark:text-slate-400">Drag to pick</span>
+                <span className="inline-flex items-center rounded-full border border-[var(--border)] bg-[var(--surface)] px-2 py-0.5 text-[10px] font-semibold text-slate-500 dark:text-slate-400">Drag to pick</span>
               </div>
               <button
                 onClick={handleRandomize}
@@ -464,6 +464,14 @@ export default function ColorPickerTool({
                 aria-valuemax={100}
                 aria-valuenow={Math.round(sat)}
                 aria-valuetext={`Saturation ${Math.round(sat)}%, brightness ${Math.round(val)}%`}
+                tabIndex={0}
+                onKeyDown={e => {
+                  const step = e.shiftKey ? 10 : 2
+                  if (e.key === 'ArrowLeft') { e.preventDefault(); setSat(v => Math.max(0, v - step)) }
+                  else if (e.key === 'ArrowRight') { e.preventDefault(); setSat(v => Math.min(100, v + step)) }
+                  else if (e.key === 'ArrowUp') { e.preventDefault(); setVal(v => Math.min(100, v + step)) }
+                  else if (e.key === 'ArrowDown') { e.preventDefault(); setVal(v => Math.max(0, v - step)) }
+                }}
                 className="relative w-full aspect-[16/10] min-h-[220px] rounded-xl cursor-crosshair select-none touch-none overflow-hidden border border-black/10 dark:border-white/10 shadow-inner"
                 style={{
                   background: panelBg,
@@ -497,6 +505,15 @@ export default function ColorPickerTool({
                     aria-valuemin={0}
                     aria-valuemax={360}
                     aria-valuenow={Math.round(hue)}
+                    aria-valuetext={`${Math.round(hue)} degrees`}
+                    tabIndex={0}
+                    onKeyDown={e => {
+                      const step = e.shiftKey ? 10 : 1
+                      if (e.key === 'ArrowLeft' || e.key === 'ArrowDown') { e.preventDefault(); setHue(v => (v - step + 360) % 360) }
+                      else if (e.key === 'ArrowRight' || e.key === 'ArrowUp') { e.preventDefault(); setHue(v => (v + step) % 360) }
+                      else if (e.key === 'Home') { e.preventDefault(); setHue(0) }
+                      else if (e.key === 'End') { e.preventDefault(); setHue(360) }
+                    }}
                     className="relative w-full h-6 rounded-full cursor-pointer select-none touch-none ring-1 ring-black/10 dark:ring-white/10"
                     style={{ background: hueSliderBg }}
                   >
@@ -524,6 +541,15 @@ export default function ColorPickerTool({
                       aria-valuemin={0}
                       aria-valuemax={100}
                       aria-valuenow={Math.round(alpha * 100)}
+                      aria-valuetext={`${Math.round(alpha * 100)} percent opacity`}
+                      tabIndex={0}
+                      onKeyDown={e => {
+                        const step = e.shiftKey ? 0.1 : 0.02
+                        if (e.key === 'ArrowLeft' || e.key === 'ArrowDown') { e.preventDefault(); setAlpha(v => Math.max(0, Math.round((v - step) * 100) / 100)) }
+                        else if (e.key === 'ArrowRight' || e.key === 'ArrowUp') { e.preventDefault(); setAlpha(v => Math.min(1, Math.round((v + step) * 100) / 100)) }
+                        else if (e.key === 'Home') { e.preventDefault(); setAlpha(0) }
+                        else if (e.key === 'End') { e.preventDefault(); setAlpha(1) }
+                      }}
                       className="relative w-full h-6 rounded-full cursor-pointer select-none touch-none overflow-hidden ring-1 ring-black/10 dark:ring-white/10"
                       style={{
                         background: `${alphaBg}, ${alphaGradientBg}`,
@@ -539,11 +565,11 @@ export default function ColorPickerTool({
                   </div>
                 )}
 
-                <div className="rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-800/40 p-3">
+                <div className="rounded-xl border border-[var(--border)] bg-[var(--bg-secondary)]/60 p-3">
                   <div className="flex items-center gap-3">
                     <div className="h-10 w-10 shrink-0 rounded-lg border border-black/10 dark:border-white/10 shadow-inner" style={{ backgroundColor: hex, opacity: alpha }} />
                     <div className="flex-1 min-w-0">
-                      <label className="block text-[10px] font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-1">{primaryLabel} Value</label>
+                      <label className="block text-[10px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1">{primaryLabel} Value</label>
                       <input
                         type="text"
                         value={primaryInput}
@@ -551,12 +577,12 @@ export default function ColorPickerTool({
                         onBlur={() => setPrimaryDraft(null)}
                         aria-label={`${primaryLabel} value`}
                         spellCheck={false}
-                        className="w-full px-3 py-2 text-sm font-mono rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-200 focus:outline-none focus:ring-2 focus:ring-rose-500/40 focus:border-rose-400 transition"
+                        className="w-full px-3 py-2 text-sm font-mono rounded-lg border border-[var(--border)] bg-[var(--surface)] text-slate-800 dark:text-slate-200 focus:outline-none focus:ring-2 focus:ring-rose-500/40 focus:border-rose-400 transition"
                       />
                     </div>
                     <button
                       onClick={() => handleCopy(primaryInput, primaryLabel)}
-                      className="self-end mb-0.5 p-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-500 hover:text-rose-500 hover:border-rose-300 dark:hover:border-rose-700 transition-colors cursor-pointer"
+                      className="self-end mb-0.5 p-2 rounded-lg border border-[var(--border)] bg-[var(--surface)] text-slate-500 hover:text-rose-500 hover:border-rose-300 dark:hover:border-rose-700 transition-colors cursor-pointer"
                       title={`Copy ${primaryLabel}`}
                       aria-label={`Copy ${primaryLabel}`}
                     >
@@ -571,8 +597,8 @@ export default function ColorPickerTool({
           </section>
 
           {/* Preview + actions card */}
-          <section className="lg:col-span-5 rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm overflow-hidden flex flex-col">
-            <div className="flex items-center justify-between px-4 py-3 border-b border-slate-200 dark:border-slate-700 bg-slate-50/80 dark:bg-slate-800/50">
+          <section className="lg:col-span-5 rounded-2xl border border-[var(--border)] bg-[var(--surface)] shadow-sm overflow-hidden flex flex-col">
+            <div className="flex items-center justify-between px-4 py-3 border-b border-[var(--border)] bg-[var(--bg-secondary)]/70">
               <span className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Live Preview</span>
               <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 dark:bg-emerald-500/10 px-2 py-0.5 text-[10px] font-semibold text-emerald-600 dark:text-emerald-400">
                 <span className="h-1 w-1 rounded-full bg-emerald-500" /> Live
@@ -694,7 +720,7 @@ export default function ColorPickerTool({
               )}
 
               {modeNotes[mode] && (
-                <p className="text-xs leading-relaxed text-slate-500 dark:text-slate-400 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-800/40 p-3">
+                <p className="text-xs leading-relaxed text-slate-500 dark:text-slate-400 rounded-xl border border-[var(--border)] bg-[var(--bg-secondary)]/60 p-3">
                   {modeNotes[mode]}
                 </p>
               )}
@@ -702,23 +728,23 @@ export default function ColorPickerTool({
               <div className="mt-auto grid grid-cols-3 gap-2">
                 <button
                   onClick={() => handleCopy(formatStrings.hex, 'HEX')}
-                  className="rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-800/40 px-2.5 py-2 text-left hover:border-rose-300 dark:hover:border-rose-700 transition-colors cursor-pointer"
+                  className="rounded-lg border border-[var(--border)] bg-[var(--bg-secondary)]/60 px-2.5 py-2 text-left hover:border-rose-300 dark:hover:border-rose-700 transition-colors cursor-pointer"
                 >
-                  <span className="block text-[10px] font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500">HEX</span>
+                  <span className="block text-[10px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">HEX</span>
                   <span className="block mt-0.5 truncate font-mono text-[11px] text-slate-700 dark:text-slate-200">{formatStrings.hex}</span>
                 </button>
                 <button
                   onClick={() => handleCopy(formatStrings.hsl, 'HSL')}
-                  className="rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-800/40 px-2.5 py-2 text-left hover:border-rose-300 dark:hover:border-rose-700 transition-colors cursor-pointer"
+                  className="rounded-lg border border-[var(--border)] bg-[var(--bg-secondary)]/60 px-2.5 py-2 text-left hover:border-rose-300 dark:hover:border-rose-700 transition-colors cursor-pointer"
                 >
-                  <span className="block text-[10px] font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500">HSL</span>
+                  <span className="block text-[10px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">HSL</span>
                   <span className="block mt-0.5 truncate font-mono text-[11px] text-slate-700 dark:text-slate-200">{formatStrings.hsl}</span>
                 </button>
                 <button
                   onClick={() => handleCopy(formatStrings.cmyk, 'CMYK')}
-                  className="rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-800/40 px-2.5 py-2 text-left hover:border-rose-300 dark:hover:border-rose-700 transition-colors cursor-pointer"
+                  className="rounded-lg border border-[var(--border)] bg-[var(--bg-secondary)]/60 px-2.5 py-2 text-left hover:border-rose-300 dark:hover:border-rose-700 transition-colors cursor-pointer"
                 >
-                  <span className="block text-[10px] font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500">CMYK</span>
+                  <span className="block text-[10px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">CMYK</span>
                   <span className="block mt-0.5 truncate font-mono text-[11px] text-slate-700 dark:text-slate-200">{formatStrings.cmyk}</span>
                 </button>
               </div>
@@ -728,8 +754,8 @@ export default function ColorPickerTool({
 
         {/* Image picker source */}
         {mode === 'image' && (
-          <section className="rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm overflow-hidden mb-6">
-            <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 border-b border-slate-200 dark:border-slate-700 bg-slate-50/80 dark:bg-slate-800/50">
+          <section className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] shadow-sm overflow-hidden mb-6">
+            <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 border-b border-[var(--border)] bg-[var(--bg-secondary)]/70">
               <div>
                 <h2 className="text-sm font-bold text-slate-900 dark:text-white">Image Color Picker</h2>
                 <p className="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">Upload an image, then click any pixel to pick its color.</p>
@@ -737,7 +763,7 @@ export default function ColorPickerTool({
               {imageSrc && (
                 <button
                   onClick={() => { setImageSrc(null); if (fileRef.current) fileRef.current.value = '' }}
-                  className="rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-1.5 text-xs font-medium text-slate-600 dark:text-slate-300 hover:text-rose-500 hover:border-rose-300 dark:hover:border-rose-700 transition-colors cursor-pointer"
+                  className="rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 py-1.5 text-xs font-medium text-slate-600 dark:text-slate-300 hover:text-rose-500 hover:border-rose-300 dark:hover:border-rose-700 transition-colors cursor-pointer"
                 >
                   Remove image
                 </button>
@@ -745,7 +771,7 @@ export default function ColorPickerTool({
             </div>
             <div className="p-4">
               {imageSrc ? (
-                <div className="rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-100 dark:bg-slate-800 p-3 flex items-center justify-center">
+                <div className="rounded-xl border border-[var(--border)] bg-[var(--bg-secondary)] p-3 flex items-center justify-center">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     ref={imageElRef}
@@ -758,9 +784,9 @@ export default function ColorPickerTool({
               ) : (
                 <button
                   onClick={() => fileRef.current?.click()}
-                  className="w-full rounded-xl border-2 border-dashed border-slate-300 dark:border-slate-600 bg-slate-50/70 dark:bg-slate-800/30 px-6 py-12 text-center hover:border-rose-400 dark:hover:border-rose-600 hover:bg-rose-50/40 dark:hover:bg-rose-500/5 transition-colors cursor-pointer group"
+                  className="w-full rounded-xl border-2 border-dashed border-[var(--border-strong)] bg-[var(--bg-secondary)]/50 px-6 py-12 text-center hover:border-rose-400 dark:hover:border-rose-600 hover:bg-rose-50/40 dark:hover:bg-rose-500/5 transition-colors cursor-pointer group"
                 >
-                  <svg className="w-10 h-10 mx-auto mb-3 text-slate-400 dark:text-slate-500 group-hover:text-rose-500 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <svg className="w-10 h-10 mx-auto mb-3 text-slate-500 dark:text-slate-400 group-hover:text-rose-500 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
                   </svg>
                   <p className="text-sm font-semibold text-slate-700 dark:text-slate-200">Click to upload an image</p>
@@ -773,8 +799,8 @@ export default function ColorPickerTool({
 
         {/* Gradient or multi-color builder */}
         {(mode === 'gradient' || mode === 'multi') && (
-          <section className="rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm overflow-hidden mb-6">
-            <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 border-b border-slate-200 dark:border-slate-700 bg-slate-50/80 dark:bg-slate-800/50">
+          <section className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] shadow-sm overflow-hidden mb-6">
+            <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 border-b border-[var(--border)] bg-[var(--bg-secondary)]/70">
               <div>
                 <h2 className="text-sm font-bold text-slate-900 dark:text-white">{mode === 'gradient' ? 'Gradient Builder' : 'Multi-Color Palette'}</h2>
                 <p className="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">
@@ -804,29 +830,29 @@ export default function ColorPickerTool({
                   />
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                     {gradientStops.map((stop, i) => (
-                      <div key={i} className="flex items-center gap-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-800/40 p-2.5">
+                      <div key={i} className="flex items-center gap-2.5 rounded-xl border border-[var(--border)] bg-[var(--bg-secondary)]/60 p-2.5">
                         <input
                           type="color"
                           value={stop}
                           onChange={e => updateGradientStop(i, e.target.value)}
                           aria-label={`Gradient stop ${i + 1} color`}
-                          className="w-10 h-10 rounded-lg border border-slate-300 dark:border-slate-600 cursor-pointer bg-transparent shrink-0"
+                          className="w-10 h-10 rounded-lg border border-[var(--border-strong)] cursor-pointer bg-transparent shrink-0"
                         />
                         <div className="flex-1 min-w-0">
-                          <span className="block text-[10px] font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500">Stop {i + 1}</span>
+                          <span className="block text-[10px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Stop {i + 1}</span>
                           <input
                             type="text"
                             value={stop}
                             onChange={e => updateGradientStop(i, e.target.value)}
                             aria-label={`Gradient stop ${i + 1} value`}
                             spellCheck={false}
-                            className="mt-0.5 w-full px-2 py-1 text-xs font-mono rounded-md border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-200 focus:outline-none focus:ring-1 focus:ring-rose-500"
+                            className="mt-0.5 w-full px-2 py-1 text-xs font-mono rounded-md border border-[var(--border)] bg-[var(--surface)] text-slate-800 dark:text-slate-200 focus:outline-none focus:ring-1 focus:ring-rose-500"
                           />
                         </div>
                         <button
                           onClick={() => removeGradientStop(i)}
                           disabled={gradientStops.length <= 2}
-                          className="p-1.5 rounded-lg text-slate-400 hover:text-red-500 hover:bg-red-50 dark:hover:bg-red-900/20 disabled:opacity-30 disabled:pointer-events-none transition-colors cursor-pointer"
+                          className="p-1.5 rounded-lg text-slate-500 dark:text-slate-400 hover:text-red-500 hover:bg-red-50 dark:hover:bg-red-900/20 disabled:opacity-30 disabled:pointer-events-none transition-colors cursor-pointer"
                           title="Remove stop"
                           aria-label={`Remove gradient stop ${i + 1}`}
                         >
@@ -869,7 +895,7 @@ export default function ColorPickerTool({
                         <span className="text-[10px] font-mono text-slate-500 dark:text-slate-400 truncate">{colorValue}</span>
                         <button
                           onClick={() => handleCopy(colorValue, `Color ${i + 1}`)}
-                          className="text-slate-400 hover:text-rose-500 transition-colors cursor-pointer shrink-0"
+                          className="text-slate-500 dark:text-slate-400 hover:text-rose-500 transition-colors cursor-pointer shrink-0"
                           title={`Copy ${colorValue}`}
                           aria-label={`Copy ${colorValue}`}
                         >
@@ -891,9 +917,9 @@ export default function ColorPickerTool({
                     </div>
                   ))}
                   {multiColors.length === 0 && (
-                    <div className="col-span-full rounded-xl border-2 border-dashed border-slate-300 dark:border-slate-600 bg-slate-50/70 dark:bg-slate-800/30 px-6 py-10 text-center">
+                    <div className="col-span-full rounded-xl border-2 border-dashed border-[var(--border-strong)] bg-[var(--bg-secondary)]/50 px-6 py-10 text-center">
                       <p className="text-sm font-medium text-slate-600 dark:text-slate-300">No colors saved yet</p>
-                      <p className="text-xs text-slate-400 dark:text-slate-500 mt-1">Pick a color above, then click “Add Current Color” to build your palette.</p>
+                      <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">Pick a color above, then click “Add Current Color” to build your palette.</p>
                     </div>
                   )}
                 </div>
@@ -903,8 +929,8 @@ export default function ColorPickerTool({
         )}
 
         {/* Harmonies */}
-        <section className="rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm overflow-hidden mb-6">
-          <div className="px-4 py-3 border-b border-slate-200 dark:border-slate-700 bg-slate-50/80 dark:bg-slate-800/50">
+        <section className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] shadow-sm overflow-hidden mb-6">
+          <div className="px-4 py-3 border-b border-[var(--border)] bg-[var(--bg-secondary)]/70">
             <h2 className="text-sm font-bold text-slate-900 dark:text-white">Color Harmonies</h2>
             <p className="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">Click a swatch to apply its hue to the picker — or copy its HEX value.</p>
           </div>
@@ -926,7 +952,7 @@ export default function ColorPickerTool({
                     setHue(newHue)
                     addToast(`Applied ${harmony.label} hue`, 'info')
                   }}
-                  className="group rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50/60 dark:bg-slate-800/40 overflow-hidden cursor-pointer hover:border-rose-300 dark:hover:border-rose-700 hover:shadow-sm transition-all"
+                  className="group rounded-xl border border-[var(--border)] bg-[var(--bg-secondary)]/60 overflow-hidden cursor-pointer hover:border-rose-300 dark:hover:border-rose-700 hover:shadow-sm transition-all"
                 >
                   <div className="h-20 sm:h-24 w-full border-b border-black/5 dark:border-white/10" style={{ backgroundColor: hHex }} />
                   <div className="flex items-center justify-between gap-2 px-3 py-2.5">
@@ -939,7 +965,7 @@ export default function ColorPickerTool({
                         e.stopPropagation()
                         handleCopy(hHex, harmony.label)
                       }}
-                      className="p-1.5 rounded-lg text-slate-400 hover:text-rose-500 hover:bg-white dark:hover:bg-slate-900 transition-colors cursor-pointer shrink-0"
+                      className="p-1.5 rounded-lg text-slate-500 dark:text-slate-400 hover:text-rose-500 hover:bg-white dark:hover:bg-slate-900 transition-colors cursor-pointer shrink-0"
                       title={`Copy ${hHex}`}
                       aria-label={`Copy ${harmony.label} color`}
                     >
@@ -955,15 +981,15 @@ export default function ColorPickerTool({
         </section>
 
         {/* All color values */}
-        <section className="rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm overflow-hidden">
-          <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 border-b border-slate-200 dark:border-slate-700 bg-slate-50/80 dark:bg-slate-800/50">
+        <section className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] shadow-sm overflow-hidden">
+          <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 border-b border-[var(--border)] bg-[var(--bg-secondary)]/70">
             <div>
               <h2 className="text-sm font-bold text-slate-900 dark:text-white">All Color Values</h2>
               <p className="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">Every representation updates live — click any card to copy its value.</p>
             </div>
             <button
               onClick={() => handleCopy(allFormatEntries.map(f => `${f.label}: ${formatStrings[f.key]}`).join('\n'), 'All formats')}
-              className="rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-rose-300 dark:hover:border-rose-700 hover:text-rose-600 dark:hover:text-rose-400 transition-colors cursor-pointer"
+              className="rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-rose-300 dark:hover:border-rose-700 hover:text-rose-600 dark:hover:text-rose-400 transition-colors cursor-pointer"
             >
               Copy All
             </button>
@@ -980,11 +1006,11 @@ export default function ColorPickerTool({
                   className={`group text-left rounded-xl border px-3 py-2.5 transition-all cursor-pointer ${
                     isActive
                       ? 'border-rose-300 dark:border-rose-700 bg-rose-50/70 dark:bg-rose-500/10'
-                      : 'border-slate-200 dark:border-slate-700 bg-slate-50/60 dark:bg-slate-800/40 hover:border-rose-300 dark:hover:border-rose-700 hover:bg-white dark:hover:bg-slate-800'
+                      : 'border-[var(--border)] bg-[var(--bg-secondary)]/60 hover:border-rose-300 dark:hover:border-rose-700 hover:bg-white dark:hover:bg-slate-800'
                   }`}
                 >
                   <div className="flex items-center justify-between gap-2">
-                    <span className={`text-[10px] font-semibold uppercase tracking-wider ${isActive ? 'text-rose-500 dark:text-rose-400' : 'text-slate-400 dark:text-slate-500'}`}>{fmt.label}</span>
+                    <span className={`text-[10px] font-semibold uppercase tracking-wider ${isActive ? 'text-rose-500 dark:text-rose-400' : 'text-slate-500 dark:text-slate-400'}`}>{fmt.label}</span>
                     <span className="text-[10px] font-medium text-rose-500 opacity-0 group-hover:opacity-100 transition-opacity">{isActive ? 'Active · Copy' : 'Copy'}</span>
                   </div>
                   <div className="mt-0.5 font-mono text-xs text-slate-800 dark:text-slate-100 break-all">{value}</div>
@@ -993,7 +1019,7 @@ export default function ColorPickerTool({
             })}
           </div>
           <div className="px-4 pb-4">
-            <div className="flex flex-col sm:flex-row sm:items-center gap-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-800/40 p-3">
+            <div className="flex flex-col sm:flex-row sm:items-center gap-3 rounded-xl border border-[var(--border)] bg-[var(--bg-secondary)]/60 p-3">
               <div className="flex items-center gap-2 shrink-0">
                 <span className="text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Alpha</span>
                 <span className="text-xs font-mono font-semibold text-slate-700 dark:text-slate-200">{Math.round(alpha * 100)}%</span>
@@ -1007,7 +1033,7 @@ export default function ColorPickerTool({
                   value={alpha}
                   aria-label="Alpha channel percentage"
                   onChange={e => setAlpha(Number(e.target.value))}
-                  className="flex-1 h-1.5 rounded-full appearance-none bg-slate-200 dark:bg-slate-700 cursor-pointer accent-rose-500"
+                  className="flex-1 h-1.5 rounded-full appearance-none bg-[var(--bg-tertiary)] cursor-pointer accent-rose-500"
                 />
               ) : (
                 <p className="text-xs text-slate-500 dark:text-slate-400">Opaque (100%) — open an RGBA, HSLA, or Alpha picker to adjust transparency.</p>

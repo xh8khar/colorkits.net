@@ -26,7 +26,7 @@ export default function TeamColorPage({ team, related, sport = 'football', pageN
   const colorCount = team.colors.length
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 animate-fade-in">
+    <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8 lg:py-10 animate-fade-in">
       <nav aria-label="Breadcrumb" className="mb-5 text-xs text-slate-500 dark:text-slate-400">
         <ol className="flex flex-wrap items-center gap-1.5">
           <li><Link href="/" className="hover:text-rose-500 transition-colors">Home</Link></li>
@@ -34,7 +34,7 @@ export default function TeamColorPage({ team, related, sport = 'football', pageN
           <li><Link href={hubHref} className="hover:text-rose-500 transition-colors">{hubLabel}</Link></li>
           <li aria-hidden="true" className="text-slate-300 dark:text-slate-600">/</li>
           <li>
-            <span className="rounded-full bg-slate-100 dark:bg-slate-800 px-2.5 py-0.5 font-medium text-slate-700 dark:text-slate-200">
+            <span className="rounded-full bg-[var(--bg-secondary)] px-2.5 py-0.5 font-medium text-slate-700 dark:text-slate-200">
               {pageName}
             </span>
           </li>
@@ -50,7 +50,7 @@ export default function TeamColorPage({ team, related, sport = 'football', pageN
         cssVars={cssVars}
         description={
           <>
-            Here's the quick version: the {team.name} {media} uses {colorCount} main color{colorCount === 1 ? '' : 's'} —{' '}
+            Here&apos;s the quick version: the {team.name} {media} uses {colorCount} main color{colorCount === 1 ? '' : 's'} —{' '}
             <strong className="font-semibold text-white">{hexList}</strong>. Scroll down for the full HEX, RGB,
             HSL, HSV and CMYK numbers, or click around the {media} above to pick any pixel yourself.
           </>
@@ -71,7 +71,7 @@ export default function TeamColorPage({ team, related, sport = 'football', pageN
             <Link
               href={hubHref}
               prefetch={false}
-              className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-3.5 py-2 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-rose-300 dark:hover:border-rose-700 hover:text-rose-600 dark:hover:text-rose-400 transition-colors whitespace-nowrap"
+              className="inline-flex items-center gap-1.5 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-3.5 py-2 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-rose-300 dark:hover:border-rose-700 hover:text-rose-600 dark:hover:text-rose-400 transition-colors whitespace-nowrap"
             >
               ← {config.viewAllLabel}
             </Link>
@@ -113,7 +113,7 @@ export default function TeamColorPage({ team, related, sport = 'football', pageN
       </section>
 
       <section className="mb-12 grid grid-cols-1 lg:grid-cols-12 gap-6">
-        <div className="lg:col-span-5 rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm p-5 sm:p-6">
+        <div className="lg:col-span-5 rounded-2xl border border-[var(--border)] bg-[var(--surface)] shadow-sm p-5 sm:p-6">
           <span className="text-[11px] font-semibold uppercase tracking-wider text-rose-500">Overview</span>
           <h2 className="mt-1 text-xl font-bold tracking-tight text-slate-900 dark:text-white">About {team.name} Colors</h2>
           <div className="mt-4 space-y-3 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
@@ -131,8 +131,8 @@ export default function TeamColorPage({ team, related, sport = 'football', pageN
             <p>
               Use them for {sport === 'company' ? 'branding, web design, UI themes, slide decks or print work' : 'fan projects, web design, UI themes, matchday graphics, slides or print work'}. For CSS, paste the custom
               properties block above and reference each color with{' '}
-              <code className="px-1 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-[0.85em] font-mono text-rose-600 dark:text-rose-400">var({teamCssPrefix(team, cssNamespace)}-…)</code>.
-              If you're after a shade that isn't in the list, just pick it from the {media} above and copy the
+              <code className="px-1 py-0.5 rounded bg-[var(--bg-secondary)] text-[0.85em] font-mono text-rose-600 dark:text-rose-400">var({teamCssPrefix(team, cssNamespace)}-…)</code>.
+              If you&apos;re after a shade that isn&apos;t in the list, just pick it from the {media} above and copy the
               HEX, RGB or HSL value.
             </p>
             <p>
@@ -161,7 +161,7 @@ export default function TeamColorPage({ team, related, sport = 'football', pageN
             </div>
             <Link
               href={hubHref}
-              className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-3.5 py-2 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-rose-300 dark:hover:border-rose-700 hover:text-rose-600 dark:hover:text-rose-400 transition-colors whitespace-nowrap"
+              className="inline-flex items-center gap-1.5 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-3.5 py-2 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-rose-300 dark:hover:border-rose-700 hover:text-rose-600 dark:hover:text-rose-400 transition-colors whitespace-nowrap"
             >
               {relatedHubLabel} →
             </Link>
@@ -172,7 +172,7 @@ export default function TeamColorPage({ team, related, sport = 'football', pageN
                 key={item.id}
                 href={config.teamPath(item)}
                 prefetch={false}
-                className="group rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 overflow-hidden hover:border-rose-300 dark:hover:border-rose-700 hover:shadow-lg hover:-translate-y-0.5 transition-all"
+                className="group rounded-2xl border border-[var(--border)] bg-[var(--surface)] overflow-hidden hover:border-rose-300 dark:hover:border-rose-700 hover:shadow-lg hover:-translate-y-0.5 transition-all"
               >
                 <div className="aspect-square bg-gradient-to-br from-slate-50 to-slate-100 dark:from-slate-800 dark:to-slate-800/60 p-4 flex items-center justify-center overflow-hidden">
                   {/* eslint-disable-next-line @next/next/no-img-element */}

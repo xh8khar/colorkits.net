@@ -26,7 +26,7 @@ function apcaScore(hexFg: string, hexBg: string): number {
   const fl = 0.2126 * ((fr / 255) ** 2.4) + 0.7152 * ((fg / 255) ** 2.4) + 0.0722 * ((fb / 255) ** 2.4)
   const bl = 0.2126 * ((br / 255) ** 2.4) + 0.7152 * ((bg / 255) ** 2.4) + 0.0722 * ((bb / 255) ** 2.4)
   const contrast = (Math.max(fl, bl) + 0.05) / (Math.min(fl, bl) + 0.05)
-  let score = (Math.pow(contrast, 0.6) * 100 - 22) * (fl > bl ? 1 : -1)
+  const score = (Math.pow(contrast, 0.6) * 100 - 22) * (fl > bl ? 1 : -1)
   return Math.round(score * 100) / 100
 }
 
@@ -115,12 +115,12 @@ export default function ContrastCheckerTool({ title, description, checkerType }:
     <ToolContent title={title} description={description} howToUse={content.howToUse} faq={content.faq} relatedTools={content.relatedTools}>
       <div className="animate-fade-in">
       <div className="mb-8">
-        <h1 className="text-3xl font-bold text-slate-900 dark:text-white mb-3">{title}</h1>
+        <h1 className="heading-display text-3xl font-extrabold text-slate-900 dark:text-white mb-3">{title}</h1>
         <p className="text-slate-600 dark:text-slate-400 max-w-7xl">{description}</p>
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
-        <div className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-5">
+        <div className="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-5">
           <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Foreground Color</label>
           <div className="flex items-center gap-3">
             <div className="relative">
@@ -130,20 +130,20 @@ export default function ContrastCheckerTool({ title, description, checkerType }:
                 onChange={e => { setFgColor(e.target.value); setFgInput(e.target.value) }}
                 className="absolute inset-0 w-full h-full opacity-0 cursor-pointer"
               />
-              <div className="w-10 h-10 rounded-lg border-2 border-slate-200 dark:border-slate-600 shadow-sm" style={{ backgroundColor: fgColor }} />
+              <div className="w-10 h-10 rounded-lg border-2 border-[var(--border)] shadow-sm" style={{ backgroundColor: fgColor }} />
             </div>
             <input
               type="text"
               value={fgInput}
               onChange={e => handleFgChange(e.target.value)}
               placeholder="#1e293b"
-              className="flex-1 px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-sm font-mono focus:outline-none focus:ring-2 focus:ring-rose-500"
+              className="flex-1 px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--surface)] text-slate-900 dark:text-white text-sm font-mono focus:outline-none focus:ring-2 focus:ring-rose-500"
             />
           </div>
           <div className="mt-2 text-xs text-slate-500 dark:text-slate-400 font-mono">{snapshot.fgRgb}</div>
         </div>
 
-        <div className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-5">
+        <div className="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-5">
           <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Background Color</label>
           <div className="flex items-center gap-3">
             <div className="relative">
@@ -153,14 +153,14 @@ export default function ContrastCheckerTool({ title, description, checkerType }:
                 onChange={e => { setBgColor(e.target.value); setBgInput(e.target.value) }}
                 className="absolute inset-0 w-full h-full opacity-0 cursor-pointer"
               />
-              <div className="w-10 h-10 rounded-lg border-2 border-slate-200 dark:border-slate-600 shadow-sm" style={{ backgroundColor: bgColor }} />
+              <div className="w-10 h-10 rounded-lg border-2 border-[var(--border)] shadow-sm" style={{ backgroundColor: bgColor }} />
             </div>
             <input
               type="text"
               value={bgInput}
               onChange={e => handleBgChange(e.target.value)}
               placeholder="#ffffff"
-              className="flex-1 px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-sm font-mono focus:outline-none focus:ring-2 focus:ring-rose-500"
+              className="flex-1 px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--surface)] text-slate-900 dark:text-white text-sm font-mono focus:outline-none focus:ring-2 focus:ring-rose-500"
             />
           </div>
           <div className="mt-2 text-xs text-slate-500 dark:text-slate-400 font-mono">{snapshot.bgRgb}</div>
@@ -183,9 +183,9 @@ export default function ContrastCheckerTool({ title, description, checkerType }:
       )}
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
-        <div className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-5">
+        <div className="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-5">
           <h3 className="text-sm font-semibold text-slate-700 dark:text-slate-300 mb-4">Contrast Ratio</h3>
-          <div className="text-5xl font-bold text-slate-900 dark:text-white mb-2">{snapshot.ratio.toFixed(2)}<span className="text-2xl text-slate-400 dark:text-slate-500 font-normal">:1</span></div>
+          <div className="text-5xl font-bold text-slate-900 dark:text-white mb-2">{snapshot.ratio.toFixed(2)}<span className="text-2xl text-slate-500 dark:text-slate-400 font-normal">:1</span></div>
           <div className="flex flex-wrap gap-2 mb-4">
             {showWCAG && (
               <>
@@ -214,7 +214,7 @@ export default function ContrastCheckerTool({ title, description, checkerType }:
           )}
         </div>
 
-        <div className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-5">
+        <div className="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-5">
           <h3 className="text-sm font-semibold text-slate-700 dark:text-slate-300 mb-4">Visual Preview</h3>
           <div className="rounded-lg p-6 space-y-4" style={{ backgroundColor: bgColor }}>
             <p className="text-2xl font-bold" style={{ color: fgColor }}>Sample Text</p>
@@ -225,7 +225,7 @@ export default function ContrastCheckerTool({ title, description, checkerType }:
         </div>
       </div>
 
-      <div className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-5 mb-6">
+      <div className="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-5 mb-6">
         <h3 className="text-sm font-semibold text-slate-700 dark:text-slate-300 mb-4">Color Blindness Simulation</h3>
         <div className="flex flex-wrap gap-2 mb-4">
           {['Normal', 'Protanopia', 'Deuteranopia', 'Tritanopia', 'Monochrome'].map(type => (
@@ -235,7 +235,7 @@ export default function ContrastCheckerTool({ title, description, checkerType }:
               className={`px-3 py-1.5 text-xs font-medium rounded-lg border transition-all ${
                 activeBlindness === type
                   ? 'bg-rose-500 text-white border-rose-500'
-                  : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-400 border-slate-200 dark:border-slate-700 hover:border-rose-300 dark:hover:border-rose-700'
+                  : 'bg-[var(--surface)] text-slate-600 dark:text-slate-400 border-[var(--border)] hover:border-rose-300 dark:hover:border-rose-700'
               }`}
             >
               {type}
@@ -247,7 +247,7 @@ export default function ContrastCheckerTool({ title, description, checkerType }:
             {simulatedColors.map(sim => (
               <div key={sim.type} className="text-center">
                 <div className="text-xs font-medium text-slate-500 dark:text-slate-400 mb-1 capitalize">{sim.type}</div>
-                <div className="h-12 rounded-lg border border-slate-200 dark:border-slate-700" style={{ backgroundColor: sim.bg }}>
+                <div className="h-12 rounded-lg border border-[var(--border)]" style={{ backgroundColor: sim.bg }}>
                   <div className="h-full flex items-center justify-center">
                     <span className="text-xs font-bold px-2" style={{ color: sim.fg }}>Aa</span>
                   </div>
@@ -257,27 +257,27 @@ export default function ContrastCheckerTool({ title, description, checkerType }:
           </div>
         )}
         {!activeBlindness && (
-          <p className="text-sm text-slate-400 dark:text-slate-500">Click a vision type above to preview color blindness simulation.</p>
+          <p className="text-sm text-slate-500 dark:text-slate-400">Click a vision type above to preview color blindness simulation.</p>
         )}
       </div>
 
-      <div className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-5">
+      <div className="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-5">
         <h3 className="text-sm font-semibold text-slate-700 dark:text-slate-300 mb-4">Luminance Details</h3>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
             <span className="text-xs text-slate-500 dark:text-slate-400">Foreground</span>
             <div className="flex items-center gap-2 mt-1">
-              <div className="w-6 h-6 rounded border border-slate-200 dark:border-slate-700" style={{ backgroundColor: fgColor }} />
+              <div className="w-6 h-6 rounded border border-[var(--border)]" style={{ backgroundColor: fgColor }} />
               <span className="text-sm font-mono text-slate-700 dark:text-slate-300">{fgColor}</span>
-              <span className="text-sm text-slate-400">L={snapshot.lFg.toFixed(4)}</span>
+              <span className="text-sm text-slate-500 dark:text-slate-400">L={snapshot.lFg.toFixed(4)}</span>
             </div>
           </div>
           <div>
             <span className="text-xs text-slate-500 dark:text-slate-400">Background</span>
             <div className="flex items-center gap-2 mt-1">
-              <div className="w-6 h-6 rounded border border-slate-200 dark:border-slate-700" style={{ backgroundColor: bgColor }} />
+              <div className="w-6 h-6 rounded border border-[var(--border)]" style={{ backgroundColor: bgColor }} />
               <span className="text-sm font-mono text-slate-700 dark:text-slate-300">{bgColor}</span>
-              <span className="text-sm text-slate-400">L={snapshot.lBg.toFixed(4)}</span>
+              <span className="text-sm text-slate-500 dark:text-slate-400">L={snapshot.lBg.toFixed(4)}</span>
             </div>
           </div>
         </div>

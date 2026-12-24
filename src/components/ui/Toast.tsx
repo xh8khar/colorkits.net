@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useState, createContext, useContext, useCallback, type ReactNode } from 'react'
+import { useState, createContext, useContext, useCallback, type ReactNode } from 'react'
 import type { Toast } from '@/types'
 
 const ToastContext = createContext<{ addToast: (message: string, type?: Toast['type']) => void }>({
@@ -23,24 +23,31 @@ export function ToastProvider({ children }: { children: ReactNode }) {
     }, 2500)
   }, [])
 
+  const tone =
+    'flex items-center gap-2.5 px-4 py-3 rounded-2xl border border-[var(--border)] bg-[var(--surface)] text-sm font-medium text-slate-800 dark:text-slate-100 shadow-lift'
+
   return (
     <ToastContext.Provider value={{ addToast }}>
       {children}
-      <div className="fixed bottom-4 right-4 z-[100] flex flex-col gap-2">
+      <div className="fixed bottom-4 right-4 z-[100] flex flex-col gap-2" aria-live="polite">
         {toasts.map(t => (
           <div
             key={t.id}
-            className={`flex items-center gap-2 px-4 py-3 rounded-lg shadow-lg text-sm font-medium text-white ${
-              t.type === 'success' ? 'bg-emerald-500' : t.type === 'error' ? 'bg-red-500' : 'bg-blue-500'
-            } ${t.leaving ? 'animate-toastOut' : 'animate-toastIn'}`}
+            className={`${tone} ${t.leaving ? 'animate-toastOut' : 'animate-toastIn'}`}
           >
-            {t.type === 'success' ? (
-              <svg className="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" /></svg>
-            ) : t.type === 'error' ? (
-              <svg className="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" /></svg>
-            ) : (
-              <svg className="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
-            )}
+            <span
+              className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-lg text-white ${
+                t.type === 'success' ? 'bg-emerald-500' : t.type === 'error' ? 'bg-red-500' : 'bg-blue-500'
+              }`}
+            >
+              {t.type === 'success' ? (
+                <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M5 13l4 4L19 7" /></svg>
+              ) : t.type === 'error' ? (
+                <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M6 18L18 6M6 6l12 12" /></svg>
+              ) : (
+                <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M12 8v5m0 3h.01" /></svg>
+              )}
+            </span>
             {t.message}
           </div>
         ))}

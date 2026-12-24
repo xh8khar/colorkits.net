@@ -1,6 +1,5 @@
 'use client'
 import ColorConverterTool from '@/components/tools/ColorConverterTool'
-import { colorFormatDetector } from '@/lib/converters'
 
 const example = '#ff0044'
 

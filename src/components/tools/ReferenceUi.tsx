@@ -63,7 +63,7 @@ export function SearchField({ value, onChange, placeholder, ariaLabel, className
 }) {
   return (
     <div className={`relative ${className}`}>
-      <svg className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400 dark:text-slate-500 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <svg className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-500 dark:text-slate-400 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
       </svg>
       <input
@@ -72,13 +72,13 @@ export function SearchField({ value, onChange, placeholder, ariaLabel, className
         onChange={e => onChange(e.target.value)}
         placeholder={placeholder}
         aria-label={ariaLabel}
-        className="w-full pl-10 pr-9 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-sm text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 shadow-sm focus:outline-none focus:ring-2 focus:ring-rose-500/30 focus:border-rose-400 dark:focus:border-rose-500 transition"
+        className="w-full pl-10 pr-9 py-2.5 rounded-xl border border-[var(--border)] bg-[var(--surface)] text-sm text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 shadow-sm focus:outline-none focus:ring-2 focus:ring-rose-500/30 focus:border-rose-400 dark:focus:border-rose-500 transition"
       />
       {value && (
         <button
           onClick={() => onChange('')}
           aria-label="Clear search"
-          className="absolute right-2.5 top-1/2 -translate-y-1/2 rounded-md p-1 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer"
+          className="absolute right-2.5 top-1/2 -translate-y-1/2 rounded-md p-1 text-slate-500 dark:text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 hover:bg-[var(--bg-secondary)] transition-colors cursor-pointer"
         >
           <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
@@ -118,11 +118,11 @@ export function AlphabetFilter({ names, active, onChange }: {
             className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1 text-[11px] font-semibold transition-colors cursor-pointer ${
               isActive
                 ? 'border-rose-500 bg-rose-500 text-white shadow-sm'
-                : 'border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:border-rose-300 dark:hover:border-rose-700 hover:text-rose-600 dark:hover:text-rose-400'
+                : 'border-[var(--border)] bg-[var(--surface)] text-slate-600 dark:text-slate-300 hover:border-rose-300 dark:hover:border-rose-700 hover:text-rose-600 dark:hover:text-rose-400'
             }`}
           >
             <span>{key === 'ALL' ? 'All' : key}</span>
-            <span className={`text-[9px] font-medium tabular-nums ${isActive ? 'text-rose-100' : 'text-slate-400 dark:text-slate-500'}`}>{count}</span>
+            <span className={`text-[9px] font-medium tabular-nums ${isActive ? 'text-rose-100' : 'text-slate-500 dark:text-slate-400'}`}>{count}</span>
           </button>
         )
       })}
@@ -139,7 +139,7 @@ export function ColorCodeCard({ name, hex, rows }: {
   const fg = readableText(hex)
 
   return (
-    <article className="group rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm overflow-hidden hover:shadow-md hover:border-slate-300 dark:hover:border-slate-600 transition-all">
+    <article className="group rounded-2xl border border-[var(--border)] bg-[var(--surface)] shadow-sm overflow-hidden hover:shadow-md hover:border-[var(--border-strong)] transition-all">
       <div className="relative h-28 sm:h-32 p-4 flex flex-col justify-between" style={{ backgroundColor: hex, color: fg }}>
         <div className="flex items-start justify-between gap-2">
           <span className="text-[11px] font-semibold uppercase tracking-wider opacity-80">{name}</span>
@@ -155,8 +155,8 @@ export function ColorCodeCard({ name, hex, rows }: {
       </div>
       <div className="p-1.5">
         {rows.map(row => (
-          <div key={row.label} className="flex items-center gap-2 rounded-lg px-2.5 py-2 hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
-            <span className="w-10 shrink-0 text-[10px] font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500">{row.label}</span>
+          <div key={row.label} className="flex items-center gap-2 rounded-lg px-2.5 py-2 hover:bg-[var(--bg-secondary)]/60 transition-colors">
+            <span className="w-10 shrink-0 text-[10px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">{row.label}</span>
             <span className="flex-1 min-w-0 truncate text-xs font-mono text-slate-700 dark:text-slate-200">{row.value}</span>
             <button
               onClick={() => copy(row.value, `${name} ${row.label}`)}
@@ -165,7 +165,7 @@ export function ColorCodeCard({ name, hex, rows }: {
               className={`shrink-0 rounded-md p-1.5 transition-colors cursor-pointer ${
                 copiedKey === `${name} ${row.label}`
                   ? 'text-emerald-500'
-                  : 'text-slate-400 hover:text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-500/10'
+                  : 'text-slate-500 dark:text-slate-400 hover:text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-500/10'
               }`}
             >
               {copiedKey === `${name} ${row.label}` ? <CheckIcon className="w-3.5 h-3.5" /> : <CopyIcon className="w-3.5 h-3.5" />}
@@ -185,15 +185,15 @@ export function CodeBlock({ title, filename, language, code }: {
 }) {
   const { copy, copiedKey } = useCopyValue()
   return (
-    <section className="rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm overflow-hidden">
-      <div className="flex flex-wrap items-center justify-between gap-2 px-4 sm:px-5 py-3 border-b border-slate-200 dark:border-slate-700 bg-slate-50/80 dark:bg-slate-800/50">
+    <section className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] shadow-sm overflow-hidden">
+      <div className="flex flex-wrap items-center justify-between gap-2 px-4 sm:px-5 py-3 border-b border-[var(--border)] bg-[var(--bg-secondary)]/70">
         <div>
           <h2 className="text-sm font-bold text-slate-900 dark:text-white">{title}</h2>
           {filename && <p className="text-[11px] font-mono text-slate-500 dark:text-slate-400 mt-0.5">{filename}</p>}
         </div>
         <div className="flex items-center gap-2">
           {language && (
-            <span className="rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">{language}</span>
+            <span className="rounded-full border border-[var(--border)] bg-[var(--surface)] px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">{language}</span>
           )}
           <Button size="sm" variant="secondary" onClick={() => copy(code, `${title} CSS`)} icon={copiedKey === `${title} CSS` ? <CheckIcon /> : <CopyIcon />}>
             {copiedKey === `${title} CSS` ? 'Copied' : 'Copy'}
@@ -209,10 +209,10 @@ export function FaqAccordion({ items }: { items: { q: string; a: string }[] }) {
   return (
     <div className="space-y-2.5">
       {items.map((item, i) => (
-        <details key={item.q} open={i === 0} className="group rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 overflow-hidden open:border-rose-200 dark:open:border-rose-500/30 transition-colors">
+        <details key={item.q} open={i === 0} className="group rounded-xl border border-[var(--border)] bg-[var(--surface)] overflow-hidden open:border-rose-200 dark:open:border-rose-500/30 transition-colors">
           <summary className="w-full flex items-center justify-between gap-3 px-4 py-3.5 text-left cursor-pointer list-none [&::-webkit-details-marker]:hidden">
             <span className="text-sm font-semibold text-slate-800 dark:text-slate-100">{item.q}</span>
-            <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-slate-200 dark:border-slate-700 text-slate-400 transition-all group-open:rotate-180 group-open:border-rose-500 group-open:bg-rose-500 group-open:text-white">
+            <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-[var(--border)] text-slate-500 dark:text-slate-400 transition-all group-open:rotate-180 group-open:border-rose-500 group-open:bg-rose-500 group-open:text-white">
               <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M19 9l-7 7-7-7" />
               </svg>
@@ -266,7 +266,7 @@ export function ReferenceHubHero({ eyebrow, title, description, accent = 'rose',
             {stats.map(stat => (
               <div key={stat.label}>
                 <div className="text-2xl font-bold tracking-tight text-white">{stat.value}</div>
-                <div className="mt-0.5 text-[11px] font-semibold uppercase tracking-wider text-slate-400">{stat.label}</div>
+                <div className="mt-0.5 text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">{stat.label}</div>
               </div>
             ))}
           </div>
@@ -284,6 +284,8 @@ export function ReferenceHubHero({ eyebrow, title, description, accent = 'rose',
                   alt={image.alt}
                   loading="lazy"
                   decoding="async"
+                  width={160}
+                  height={160}
                   className="w-full h-full object-contain"
                 />
               </div>
@@ -348,7 +350,7 @@ export function DetailHero({ eyebrow, title, description, colors, hexList, cssVa
         {colors.length > 0 && (
           <div className="mt-8">
             <div className="flex items-center justify-between mb-2">
-              <span className="text-[11px] font-semibold uppercase tracking-wider text-slate-400">Palette — click any color to copy its HEX</span>
+              <span className="text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Palette — click any color to copy its HEX</span>
             </div>
             <div className="flex flex-wrap gap-2">
               {colors.map(color => {

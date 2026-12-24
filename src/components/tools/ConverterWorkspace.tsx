@@ -99,6 +99,10 @@ function inputToBaseHex(input: string): string | null {
   }
 }
 
+const cardClass = 'rounded-3xl border border-[var(--border)] bg-[var(--surface)] shadow-soft overflow-hidden flex flex-col'
+const cardHeadClass = 'flex flex-wrap items-center justify-between gap-2 px-4 sm:px-5 py-3 border-b border-[var(--border)] bg-[var(--bg-secondary)]/70'
+const eyebrowClass = 'text-[11px] font-semibold uppercase tracking-[0.14em] text-slate-500 dark:text-slate-400'
+
 export default function ConverterWorkspace({
   title,
   description,
@@ -195,54 +199,52 @@ export default function ConverterWorkspace({
     : baseHex ?? (conversion.output && /^rgba?\(/i.test(conversion.output) ? inputToBaseHex(conversion.output) : null)
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 animate-fade-in">
+    <div className="mx-auto max-w-7xl px-4 py-8 animate-fade-in sm:px-6 lg:px-8 lg:py-10">
       {/* Header */}
-      <div className="mb-7 flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
+      <div className="mb-8 flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
         <div className="max-w-3xl">
-          <span className="inline-flex items-center gap-1.5 rounded-full border border-rose-200 bg-rose-50 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-rose-600 dark:border-rose-500/30 dark:bg-rose-500/10 dark:text-rose-400">
+          <span className="inline-flex items-center gap-1.5 rounded-full border border-rose-200 bg-rose-50 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-rose-600 dark:border-rose-500/30 dark:bg-rose-500/10 dark:text-rose-400">
             <span className="h-1.5 w-1.5 rounded-full bg-rose-500" />
             Color Converter
           </span>
-          <h1 className="mt-3 text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white mb-2">{title}</h1>
-          <p className="text-slate-600 dark:text-slate-400 leading-relaxed">{description}</p>
+          <h1 className="heading-display mt-3 text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-4xl">{title}</h1>
+          <p className="mt-2.5 leading-relaxed text-slate-600 dark:text-slate-400">{description}</p>
         </div>
-        <div className="flex flex-wrap gap-2 text-[11px] font-medium">
-          <span className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1 text-slate-600 dark:text-slate-300">
+        <div className="flex flex-wrap gap-2 text-[11px] font-semibold">
+          <span className="inline-flex items-center gap-1.5 rounded-full border border-[var(--border)] bg-[var(--surface)] px-3 py-1.5 text-slate-600 dark:text-slate-300">
             <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse" /> Live conversion
           </span>
-          <span className="inline-flex items-center rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1 text-slate-600 dark:text-slate-300">10 color formats</span>
-          <span className="inline-flex items-center rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1 text-slate-600 dark:text-slate-300">One-click copy</span>
+          <span className="inline-flex items-center rounded-full border border-[var(--border)] bg-[var(--surface)] px-3 py-1.5 text-slate-600 dark:text-slate-300">10 color formats</span>
+          <span className="inline-flex items-center rounded-full border border-[var(--border)] bg-[var(--surface)] px-3 py-1.5 text-slate-600 dark:text-slate-300">One-click copy</span>
         </div>
       </div>
 
       {/* Main workspace */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 mb-6">
+      <div className="mb-6 grid grid-cols-1 gap-4 lg:grid-cols-12">
         {/* Input card */}
-        <section className="lg:col-span-7 rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm overflow-hidden flex flex-col">
-          <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 border-b border-slate-200 dark:border-slate-700 bg-slate-50/80 dark:bg-slate-800/50">
+        <section className={`${cardClass} lg:col-span-7`}>
+          <div className={cardHeadClass}>
             <div className="flex items-center gap-2">
-              <span className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Input Color</span>
-              {formatLabel ? (
-                <span className={`inline-flex items-center rounded-full border px-2 py-0.5 text-[10px] font-semibold ${formatBadgeClass}`}>
-                  {formatLabel}
-                </span>
-              ) : (
-                <span className={`inline-flex items-center rounded-full border px-2 py-0.5 text-[10px] font-semibold ${formatBadgeClass}`}>Auto-detect</span>
-              )}
+              <span className={eyebrowClass}>Input Color</span>
+              <span className={`inline-flex items-center rounded-full border px-2 py-0.5 text-[10px] font-semibold ${formatBadgeClass}`}>
+                {formatLabel || 'Auto-detect'}
+              </span>
             </div>
             <div className="flex items-center gap-1">
               {exampleInput && (
                 <button
+                  type="button"
                   onClick={() => { setInput(exampleInput); setCopiedKey('') }}
-                  className="rounded-lg px-2.5 py-1.5 text-xs font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-200/70 dark:hover:bg-slate-700 transition-colors cursor-pointer"
+                  className="cursor-pointer rounded-lg px-2.5 py-1.5 text-xs font-medium text-slate-600 transition-colors hover:bg-[var(--bg-tertiary)] dark:text-slate-300"
                 >
                   Load Example
                 </button>
               )}
               {input && (
                 <button
+                  type="button"
                   onClick={handleClear}
-                  className="rounded-lg px-2.5 py-1.5 text-xs font-medium text-slate-500 dark:text-slate-400 hover:bg-slate-200/70 dark:hover:bg-slate-700 hover:text-slate-700 dark:hover:text-slate-200 transition-colors cursor-pointer"
+                  className="cursor-pointer rounded-lg px-2.5 py-1.5 text-xs font-medium text-slate-500 transition-colors hover:bg-[var(--bg-tertiary)] hover:text-slate-700 dark:text-slate-400 dark:hover:text-slate-200"
                 >
                   Clear
                 </button>
@@ -255,27 +257,28 @@ export default function ConverterWorkspace({
             placeholder="Paste a HEX, RGB, HSL, CMYK, HWB, LAB or named color..."
             aria-label="Color input"
             spellCheck={false}
-            className="w-full flex-1 min-h-[180px] p-4 font-mono text-base sm:text-lg bg-transparent text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 resize-y focus:outline-none"
+            className="min-h-[170px] w-full flex-1 resize-y bg-transparent p-4 font-mono text-base text-slate-900 outline-none placeholder:text-slate-400 sm:text-lg dark:text-white dark:placeholder:text-slate-500"
           />
-          <div className="border-t border-slate-200 dark:border-slate-700 p-4 space-y-4">
+          <div className="space-y-4 border-t border-[var(--border)] p-4 sm:p-5">
             <div className="flex items-center justify-between gap-3">
-              <span className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500">
+              <span className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-slate-500 dark:text-slate-400">
                 <span className="h-1.5 w-1.5 rounded-full bg-rose-500" />
                 Live Preview
               </span>
               {previewText && (
                 <button
+                  type="button"
                   onClick={() => handleCopy(previewText, 'preview')}
-                  className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1.5 text-[11px] font-semibold text-slate-600 dark:text-slate-300 hover:border-rose-300 dark:hover:border-rose-700 hover:text-rose-600 dark:hover:text-rose-400 transition-colors cursor-pointer"
+                  className="inline-flex cursor-pointer items-center gap-1.5 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1.5 text-[11px] font-semibold text-slate-600 transition-colors hover:border-rose-300 hover:text-rose-600 dark:text-slate-300 dark:hover:border-rose-700 dark:hover:text-rose-400"
                 >
                   {copiedKey === 'preview' ? (
                     <>
-                      <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M5 13l4 4L19 7" /></svg>
+                      <svg className="h-3 w-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M5 13l4 4L19 7" /></svg>
                       Copied
                     </>
                   ) : (
                     <>
-                      <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" /></svg>
+                      <svg className="h-3 w-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" /></svg>
                       Copy value
                     </>
                   )}
@@ -284,21 +287,19 @@ export default function ConverterWorkspace({
             </div>
 
             <div
-              className={`relative h-28 sm:h-32 overflow-hidden rounded-2xl border border-black/10 dark:border-white/10 shadow-inner transition-colors duration-200 ${previewText ? '' : 'checkerboard'}`}
+              className={`relative h-28 overflow-hidden rounded-2xl border border-black/10 shadow-inner transition-colors duration-200 sm:h-32 dark:border-white/10 ${previewText ? '' : 'checkerboard'}`}
               style={previewText ? { backgroundColor: previewColor } : undefined}
             >
               {previewText ? (
                 <div className="absolute inset-x-0 bottom-0 flex items-center justify-between gap-3 bg-black/40 px-3.5 py-2.5 text-white backdrop-blur-md">
-                  <span className="min-w-0 truncate font-mono text-xs sm:text-sm font-semibold tracking-tight">
-                    {previewText}
-                  </span>
+                  <span className="min-w-0 truncate font-mono text-xs font-semibold tracking-tight sm:text-sm">{previewText}</span>
                   <span className="shrink-0 rounded-full bg-white/15 px-2 py-0.5 font-mono text-[10px] font-semibold uppercase tracking-wider text-white/90">
                     {baseHex ?? 'preview'}
                   </span>
                 </div>
               ) : (
                 <div className="absolute inset-0 flex items-center justify-center px-4 text-center">
-                  <span className="rounded-full bg-white/85 dark:bg-slate-900/85 px-3 py-1.5 text-xs font-medium text-slate-500 dark:text-slate-400 shadow-sm backdrop-blur">
+                  <span className="rounded-full bg-white/85 px-3 py-1.5 text-xs font-medium text-slate-500 shadow-sm backdrop-blur dark:bg-slate-900/85 dark:text-slate-400">
                     Type a color or pick one below to preview it here
                   </span>
                 </div>
@@ -310,60 +311,62 @@ export default function ConverterWorkspace({
         </section>
 
         {/* Result card */}
-        <section className="lg:col-span-5 rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm overflow-hidden flex flex-col">
-          <div className="flex items-center justify-between px-4 py-3 border-b border-slate-200 dark:border-slate-700 bg-slate-50/80 dark:bg-slate-800/50">
+        <section className={`${cardClass} lg:col-span-5`}>
+          <div className={cardHeadClass}>
             <div className="flex items-center gap-2">
-              <span className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Converted Result</span>
-              <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 dark:bg-emerald-500/10 px-2 py-0.5 text-[10px] font-semibold text-emerald-600 dark:text-emerald-400">
+              <span className={eyebrowClass}>Converted Result</span>
+              <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 px-2 py-0.5 text-[10px] font-semibold text-emerald-600 dark:bg-emerald-500/10 dark:text-emerald-400">
                 <span className="h-1 w-1 rounded-full bg-emerald-500" /> Converted
               </span>
             </div>
             {conversion.output && (
               <button
+                type="button"
                 onClick={() => handleCopy(conversion.output, 'result')}
-                className="text-xs font-semibold text-rose-500 hover:text-rose-600 dark:hover:text-rose-400 cursor-pointer"
+                className="cursor-pointer text-xs font-semibold text-rose-500 hover:text-rose-600 dark:hover:text-rose-400"
               >
                 {copiedKey === 'result' ? 'Copied!' : 'Copy'}
               </button>
             )}
           </div>
 
-          <div className="flex-1 p-4 flex flex-col gap-4">
+          <div className="flex flex-1 flex-col gap-4 p-4 sm:p-5" aria-live="polite" aria-atomic="true">
             {conversion.error ? (
-              <div className="flex items-start gap-3 rounded-xl border border-red-200 dark:border-red-800 bg-red-50 dark:bg-red-900/20 p-4 text-sm text-red-600 dark:text-red-400">
-                <svg className="w-5 h-5 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <div className="flex items-start gap-3 rounded-2xl border border-red-200 bg-red-50 p-4 text-sm text-red-600 dark:border-red-800 dark:bg-red-900/20 dark:text-red-400">
+                <svg className="mt-0.5 h-5 w-5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
                 </svg>
                 <div>
-                  <p className="font-semibold mb-1">Invalid color value</p>
-                  <p className="text-xs font-mono break-words">{conversion.error}</p>
+                  <p className="mb-1 font-semibold">Invalid color value</p>
+                  <p className="break-words font-mono text-xs">{conversion.error}</p>
                 </div>
               </div>
             ) : conversion.output ? (
               <>
-                <div className="rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/50 p-4">
-                  <div className="text-[10px] font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-1.5">Output</div>
-                  <code className="block break-all font-mono text-xl sm:text-2xl font-bold tracking-tight text-slate-900 dark:text-white">
+                <div className="rounded-2xl border border-[var(--border)] bg-[var(--bg-secondary)]/70 p-4">
+                  <div className="mb-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-slate-500 dark:text-slate-400">Output</div>
+                  <code className="block break-all font-mono text-xl font-bold tracking-tight text-slate-900 dark:text-white sm:text-2xl">
                     {conversion.output}
                   </code>
                 </div>
                 {resultSwatch && (
                   <button
+                    type="button"
                     onClick={() => handleCopy(resultSwatch, 'swatch')}
-                    className="group relative h-24 w-full rounded-xl border border-black/10 dark:border-white/10 overflow-hidden cursor-pointer"
+                    className="group relative h-24 w-full cursor-pointer overflow-hidden rounded-2xl border border-black/10 dark:border-white/10"
                     style={{ backgroundColor: resultSwatch }}
                     title={`Copy ${resultSwatch}`}
                   >
-                    <span className="absolute inset-x-0 bottom-0 flex items-center justify-between gap-2 bg-black/35 px-3 py-1.5 text-[11px] font-mono font-semibold text-white backdrop-blur-sm">
+                    <span className="absolute inset-x-0 bottom-0 flex items-center justify-between gap-2 bg-black/35 px-3 py-1.5 font-mono text-[11px] font-semibold text-white backdrop-blur-sm">
                       <span>{resultSwatch}</span>
-                      <span className="opacity-0 group-hover:opacity-100 transition-opacity">{copiedKey === 'swatch' ? 'Copied!' : 'Click to copy'}</span>
+                      <span className="opacity-0 transition-opacity group-hover:opacity-100">{copiedKey === 'swatch' ? 'Copied!' : 'Click to copy'}</span>
                     </span>
                   </button>
                 )}
               </>
             ) : (
-              <div className="flex-1 flex flex-col items-center justify-center text-center py-8 text-slate-400 dark:text-slate-500">
-                <svg className="w-9 h-9 mb-2 text-slate-300 dark:text-slate-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <div className="flex flex-1 flex-col items-center justify-center py-8 text-center text-slate-500 dark:text-slate-400">
+                <svg className="mb-2 h-9 w-9 text-slate-300 dark:text-slate-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M13 10V3L4 14h7v7l9-11h-7z" />
                 </svg>
                 <p className="text-sm">Result updates instantly as you type.</p>
@@ -371,12 +374,12 @@ export default function ConverterWorkspace({
             )}
           </div>
 
-          <div className="flex flex-wrap items-center gap-2 p-4 border-t border-slate-200 dark:border-slate-700 bg-slate-50/60 dark:bg-slate-800/30">
+          <div className="flex flex-wrap items-center gap-2 border-t border-[var(--border)] bg-[var(--bg-secondary)]/50 p-4">
             <Button
               onClick={() => handleCopy(conversion.output, 'result')}
               disabled={!conversion.output}
               size="sm"
-              icon={<svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" /></svg>}
+              icon={<svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" /></svg>}
             >
               {copiedKey === 'result' ? 'Copied!' : 'Copy Result'}
             </Button>
@@ -385,18 +388,13 @@ export default function ConverterWorkspace({
               onClick={handleCopyAll}
               disabled={!formats.length}
               size="sm"
-              icon={<svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" /></svg>}
+              icon={<svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" /></svg>}
             >
               {copiedKey === 'all' ? 'Copied All!' : 'Copy All Formats'}
             </Button>
             {bidirectional && reverseFn && (
-              <Button variant="ghost" onClick={handleSwap} size="sm" icon={<svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M7 16V4m0 0L3 8m4-4l4 4m6 0v12m0 0l4-4m-4 4l-4-4" /></svg>}>
+              <Button variant="ghost" onClick={handleSwap} size="sm" icon={<svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M7 16V4m0 0L3 8m4-4l4 4m6 0v12m0 0l4-4m-4 4l-4-4" /></svg>}>
                 Swap
-              </Button>
-            )}
-            {exampleInput && (
-              <Button variant="ghost" onClick={() => setInput(exampleInput)} size="sm">
-                Load Example
               </Button>
             )}
           </div>
@@ -404,44 +402,46 @@ export default function ConverterWorkspace({
       </div>
 
       {/* All formats */}
-      <section className="rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm overflow-hidden">
-        <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 border-b border-slate-200 dark:border-slate-700 bg-slate-50/80 dark:bg-slate-800/50">
+      <section className={cardClass}>
+        <div className={cardHeadClass}>
           <div>
             <h2 className="text-sm font-bold text-slate-900 dark:text-white">All Color Formats</h2>
-            <p className="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">
+            <p className="mt-0.5 text-[11px] text-slate-500 dark:text-slate-400">
               {baseHex ? `Same color expressed in 10 color spaces — from ${baseHex}` : 'Enter a valid color to see it in every format'}
             </p>
           </div>
           {formats.length > 0 && (
             <button
+              type="button"
               onClick={handleCopyAll}
-              className="rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-rose-300 dark:hover:border-rose-700 hover:text-rose-600 dark:hover:text-rose-400 transition-colors cursor-pointer"
+              className="cursor-pointer rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 py-1.5 text-xs font-semibold text-slate-700 transition-colors hover:border-rose-300 hover:text-rose-600 dark:text-slate-200 dark:hover:border-rose-700 dark:hover:text-rose-400"
             >
               {copiedKey === 'all' ? 'Copied All!' : 'Copy All'}
             </button>
           )}
         </div>
         {formats.length > 0 ? (
-          <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-5 gap-2 p-4">
+          <div className="grid grid-cols-1 gap-2 p-4 sm:grid-cols-2 sm:p-5 xl:grid-cols-5">
             {formats.map(f => (
               <button
                 key={f.key}
+                type="button"
                 onClick={() => handleCopy(f.value, f.key)}
                 title={`Copy ${f.label}: ${f.value}`}
-                className="group text-left rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50/60 dark:bg-slate-800/40 px-3 py-2.5 hover:border-rose-300 dark:hover:border-rose-700 hover:bg-white dark:hover:bg-slate-800 transition-all cursor-pointer"
+                className="group cursor-pointer rounded-xl border border-[var(--border)] bg-[var(--bg-secondary)]/60 px-3 py-2.5 text-left transition-all hover:border-rose-300 hover:bg-[var(--surface)] hover:shadow-soft dark:hover:border-rose-700"
               >
                 <div className="flex items-center justify-between gap-2">
-                  <span className="text-[10px] font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500">{f.label}</span>
-                  <span className="text-[10px] font-medium text-rose-500 opacity-0 group-hover:opacity-100 transition-opacity">
+                  <span className="text-[10px] font-semibold uppercase tracking-[0.14em] text-slate-500 dark:text-slate-400">{f.label}</span>
+                  <span className="text-[10px] font-medium text-rose-500 opacity-0 transition-opacity group-hover:opacity-100">
                     {copiedKey === f.key ? 'Copied' : 'Copy'}
                   </span>
                 </div>
-                <div className="mt-0.5 font-mono text-xs text-slate-800 dark:text-slate-100 break-all">{f.value}</div>
+                <div className="mt-0.5 break-all font-mono text-xs text-slate-800 dark:text-slate-100">{f.value}</div>
               </button>
             ))}
           </div>
         ) : (
-          <div className="p-8 text-center text-sm text-slate-400 dark:text-slate-500">
+          <div className="p-8 text-center text-sm text-slate-500 dark:text-slate-400">
             Waiting for a valid color value…
           </div>
         )}

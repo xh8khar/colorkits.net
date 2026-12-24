@@ -10,16 +10,16 @@ interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
 }
 
 const variants: Record<string, string> = {
-  primary: 'bg-rose-500 hover:bg-rose-600 text-white shadow-sm',
-  secondary: 'bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-900 dark:text-slate-100 border border-slate-200 dark:border-slate-700',
-  ghost: 'hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-400',
-  danger: 'bg-red-500 hover:bg-red-600 text-white',
+  primary: 'bg-rose-500 hover:bg-rose-600 text-white shadow-sm shadow-rose-500/25',
+  secondary: 'bg-[var(--surface)] hover:bg-[var(--bg-secondary)] text-slate-900 dark:text-slate-100 border border-[var(--border)] hover:border-[var(--border-strong)]',
+  ghost: 'hover:bg-[var(--bg-secondary)] text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white',
+  danger: 'bg-red-500 hover:bg-red-600 text-white shadow-sm shadow-red-500/25',
 }
 
 const sizes: Record<string, string> = {
   sm: 'px-3 py-1.5 text-xs gap-1.5',
   md: 'px-4 py-2 text-sm gap-2',
-  lg: 'px-6 py-3 text-base gap-2',
+  lg: 'px-5 py-2.5 text-sm gap-2',
 }
 
 const Button = forwardRef<HTMLButtonElement, ButtonProps>(
@@ -28,7 +28,7 @@ const Button = forwardRef<HTMLButtonElement, ButtonProps>(
       <button
         ref={ref}
         disabled={disabled || loading}
-        className={`inline-flex items-center justify-center rounded-lg font-medium transition-all duration-150 active:scale-95 disabled:opacity-50 disabled:pointer-events-none cursor-pointer ${variants[variant]} ${sizes[size]} ${className}`}
+        className={`inline-flex items-center justify-center rounded-xl font-semibold transition-all duration-150 active:scale-[0.98] disabled:opacity-50 disabled:pointer-events-none cursor-pointer ${variants[variant]} ${sizes[size]} ${className}`}
         {...props}
       >
         {loading ? (

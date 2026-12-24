@@ -160,16 +160,16 @@ function UtilityHeader({
           <span className="h-1.5 w-1.5 rounded-full bg-cyan-500" />
           Utility · {utilityLabels[utilityType]}
         </span>
-        <h1 className="mt-3 text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white mb-2">{title}</h1>
+        <h1 className="mt-3 heading-display text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-2">{title}</h1>
         <p className="text-slate-600 dark:text-slate-400 leading-relaxed">{description}</p>
       </div>
       <div className="flex flex-wrap gap-2 text-[11px] font-medium">
-        <span className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1 text-slate-600 dark:text-slate-300">
+        <span className="inline-flex items-center gap-1.5 rounded-full border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1 text-slate-600 dark:text-slate-300">
           <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse" />
           Live results
         </span>
-        <span className="inline-flex items-center rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1 text-slate-600 dark:text-slate-300">Runs in your browser</span>
-        <span className="inline-flex items-center rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1 text-slate-600 dark:text-slate-300">One-click copy</span>
+        <span className="inline-flex items-center rounded-full border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1 text-slate-600 dark:text-slate-300">Runs in your browser</span>
+        <span className="inline-flex items-center rounded-full border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1 text-slate-600 dark:text-slate-300">One-click copy</span>
       </div>
     </div>
   )
@@ -189,9 +189,9 @@ function Panel({
   className?: string
 }) {
   return (
-    <section className={`rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm overflow-hidden ${className}`}>
+    <section className={`rounded-2xl border border-[var(--border)] bg-[var(--surface)] shadow-sm overflow-hidden ${className}`}>
       {(title || actions) && (
-        <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 border-b border-slate-200 dark:border-slate-700 bg-slate-50/80 dark:bg-slate-800/50">
+        <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 border-b border-[var(--border)] bg-[var(--bg-secondary)]/70">
           <div>
             {title && <h2 className="text-sm font-bold text-slate-900 dark:text-white">{title}</h2>}
             {subtitle && <p className="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">{subtitle}</p>}
@@ -217,15 +217,15 @@ function CodePanel({
 }) {
   const copy = useCopy()
   return (
-    <section className="rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm overflow-hidden">
-      <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 border-b border-slate-200 dark:border-slate-700 bg-slate-50/80 dark:bg-slate-800/50">
+    <section className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] shadow-sm overflow-hidden">
+      <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 border-b border-[var(--border)] bg-[var(--bg-secondary)]/70">
         <div>
           <h2 className="text-sm font-bold text-slate-900 dark:text-white">{title}</h2>
           {filename && <p className="text-[11px] font-mono text-slate-500 dark:text-slate-400 mt-0.5">{filename}</p>}
         </div>
         <div className="flex items-center gap-2">
           {language && (
-            <span className="rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">{language}</span>
+            <span className="rounded-full border border-[var(--border)] bg-[var(--surface)] px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">{language}</span>
           )}
           <Button size="sm" variant="secondary" onClick={() => copy(code, title)} disabled={!code} icon={<CopyIcon />}>
             Copy
@@ -235,7 +235,7 @@ function CodePanel({
       {code ? (
         <pre className="p-4 sm:p-5 bg-slate-950 text-slate-100 font-mono text-xs leading-relaxed overflow-auto max-h-[480px] whitespace-pre">{code}</pre>
       ) : (
-        <div className="p-10 text-center text-sm text-slate-400 dark:text-slate-500">Add at least one color to generate output.</div>
+        <div className="p-10 text-center text-sm text-slate-500 dark:text-slate-400">Add at least one color to generate output.</div>
       )}
     </section>
   )
@@ -261,7 +261,7 @@ function ColorPickerField({
         value={isValid ? value : '#888888'}
         onChange={e => { setDraft(null); onChange(e.target.value) }}
         aria-label={`${ariaLabel} picker`}
-        className="h-10 w-10 shrink-0 cursor-pointer rounded-lg border border-slate-200 dark:border-slate-700 bg-transparent p-0.5"
+        className="h-10 w-10 shrink-0 cursor-pointer rounded-lg border border-[var(--border)] bg-transparent p-0.5"
       />
       <input
         type="text"
@@ -276,7 +276,7 @@ function ColorPickerField({
         spellCheck={false}
         aria-label={`${ariaLabel} hex value`}
         placeholder="#ff0044"
-        className="min-w-0 flex-1 w-full px-3 py-2 text-sm font-mono rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-rose-500/40 focus:border-rose-400 transition"
+        className="min-w-0 flex-1 w-full px-3 py-2 text-sm font-mono rounded-lg border border-[var(--border)] bg-[var(--bg-secondary)] text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-rose-500/40 focus:border-rose-400 transition"
       />
     </div>
   )
@@ -314,20 +314,20 @@ function EntryEditor({
   return (
     <div className="space-y-2">
       {entries.map((entry, i) => (
-        <div key={i} className="flex items-center gap-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50/60 dark:bg-slate-800/40 p-2">
+        <div key={i} className="flex items-center gap-2 rounded-xl border border-[var(--border)] bg-[var(--bg-secondary)]/60 p-2">
           <input
             type="text"
             value={entry.name}
             onChange={e => update(i, 'name', e.target.value)}
             aria-label={`${namePrefix} ${i + 1} name`}
             spellCheck={false}
-            className="w-24 sm:w-32 shrink-0 px-2.5 py-2 text-xs font-mono rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-rose-500/40 focus:border-rose-400"
+            className="w-24 sm:w-32 shrink-0 px-2.5 py-2 text-xs font-mono rounded-lg border border-[var(--border)] bg-[var(--surface)] text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-rose-500/40 focus:border-rose-400"
           />
           <ColorPickerField value={entry.hex} onChange={hex => update(i, 'hex', hex)} ariaLabel={`${entry.name || `Color ${i + 1}`}`} />
           <button
             onClick={() => remove(i)}
             disabled={entries.length <= min}
-            className="p-1.5 rounded-lg text-slate-400 hover:text-red-500 hover:bg-red-50 dark:hover:bg-red-900/20 disabled:opacity-30 disabled:pointer-events-none transition-colors cursor-pointer shrink-0"
+            className="p-1.5 rounded-lg text-slate-500 dark:text-slate-400 hover:text-red-500 hover:bg-red-50 dark:hover:bg-red-900/20 disabled:opacity-30 disabled:pointer-events-none transition-colors cursor-pointer shrink-0"
             title="Remove color"
             aria-label={`Remove ${entry.name || `color ${i + 1}`}`}
           >
@@ -338,7 +338,7 @@ function EntryEditor({
       <button
         onClick={add}
         disabled={entries.length >= max}
-        className="flex w-full items-center justify-center gap-1.5 rounded-xl border border-dashed border-slate-300 dark:border-slate-600 bg-slate-50/50 dark:bg-slate-800/20 px-3 py-2.5 text-xs font-semibold text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 hover:border-rose-300 dark:hover:border-rose-700 disabled:opacity-40 disabled:pointer-events-none transition-colors cursor-pointer"
+        className="flex w-full items-center justify-center gap-1.5 rounded-xl border border-dashed border-[var(--border-strong)] bg-[var(--bg-secondary)]/40 px-3 py-2.5 text-xs font-semibold text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 hover:border-rose-300 dark:hover:border-rose-700 disabled:opacity-40 disabled:pointer-events-none transition-colors cursor-pointer"
       >
         <PlusIcon />
         {addLabel}
@@ -373,10 +373,10 @@ function ColorNameFinder() {
       </div>
       <div className="lg:col-span-7">
         <Panel title="Closest CSS Color Name" subtitle="Nearest standard CSS named color">
-          <div className="flex items-center gap-4 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50/60 dark:bg-slate-800/40 p-4">
+          <div className="flex items-center gap-4 rounded-xl border border-[var(--border)] bg-[var(--bg-secondary)]/60 p-4">
             <div className="h-16 w-16 shrink-0 rounded-xl border border-black/10 dark:border-white/10 shadow-inner" style={{ backgroundColor: hex }} />
             <div className="min-w-0 flex-1">
-              <p className="text-[10px] font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500">Closest match</p>
+              <p className="text-[10px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Closest match</p>
               <p className="text-2xl font-bold text-slate-900 dark:text-white capitalize truncate">{name}</p>
               <p className="font-mono text-sm text-slate-500 dark:text-slate-400 mt-0.5">{hex}</p>
             </div>
@@ -451,10 +451,10 @@ function RandomColorGenerator() {
                 key={label}
                 onClick={() => copy(value, label)}
                 title={`Copy ${label}: ${value}`}
-                className="group rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50/60 dark:bg-slate-800/40 px-3 py-2.5 text-left hover:border-rose-300 dark:hover:border-rose-700 hover:bg-white dark:hover:bg-slate-800 transition-all cursor-pointer"
+                className="group rounded-xl border border-[var(--border)] bg-[var(--bg-secondary)]/60 px-3 py-2.5 text-left hover:border-rose-300 dark:hover:border-rose-700 hover:bg-white dark:hover:bg-slate-800 transition-all cursor-pointer"
               >
                 <span className="flex items-center justify-between gap-2">
-                  <span className="text-[10px] font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500">{label}</span>
+                  <span className="text-[10px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">{label}</span>
                   <span className="text-[10px] font-medium text-rose-500 opacity-0 group-hover:opacity-100 transition-opacity">Copy</span>
                 </span>
                 <span className="mt-0.5 block truncate font-mono text-xs font-semibold text-slate-800 dark:text-slate-100">{value}</span>
@@ -551,7 +551,7 @@ function ColorWheel() {
               onPointerMove={e => { if (draggingRef.current) pickAt(e.clientX, e.clientY) }}
               onPointerUp={() => { draggingRef.current = false }}
               onPointerCancel={() => { draggingRef.current = false }}
-              className="w-full max-w-[300px] aspect-square rounded-full cursor-crosshair touch-none select-none border border-slate-200 dark:border-slate-700 shadow-inner bg-white"
+              className="w-full max-w-[300px] aspect-square rounded-full cursor-crosshair touch-none select-none border border-[var(--border)] shadow-inner bg-white"
             />
           </div>
           <div className="mt-5">
@@ -567,10 +567,10 @@ function ColorWheel() {
         <Panel title="Color Harmonies" subtitle="Click a swatch to copy its HEX value">
           <div className="space-y-3">
             {harmonies.map(h => (
-              <div key={h.label} className="rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50/60 dark:bg-slate-800/40 p-3">
+              <div key={h.label} className="rounded-xl border border-[var(--border)] bg-[var(--bg-secondary)]/60 p-3">
                 <div className="flex items-center justify-between gap-2 mb-2">
                   <h3 className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">{h.label}</h3>
-                  <span className="text-[10px] text-slate-400 dark:text-slate-500">{h.colors.length} {h.colors.length === 1 ? 'color' : 'colors'}</span>
+                  <span className="text-[10px] text-slate-500 dark:text-slate-400">{h.colors.length} {h.colors.length === 1 ? 'color' : 'colors'}</span>
                 </div>
                 <div className="flex gap-2">
                   {h.colors.map((c, i) => (
@@ -637,7 +637,7 @@ function ColorSimilarity() {
       <Panel title="Color Difference Result" subtitle="Delta E (CIE76) perceptual color difference">
         {score >= 0 ? (
           <div className="grid grid-cols-1 md:grid-cols-12 gap-5 items-center">
-            <div className="md:col-span-5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50/60 dark:bg-slate-800/40 p-5 text-center">
+            <div className="md:col-span-5 rounded-xl border border-[var(--border)] bg-[var(--bg-secondary)]/60 p-5 text-center">
               <p className="text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Delta E Score</p>
               <p className={`mt-1 text-5xl font-bold tracking-tight ${level.color}`}>{score}</p>
               <p className={`mt-1 text-xs font-semibold ${level.color}`}>{level.label}</p>
@@ -647,13 +647,13 @@ function ColorSimilarity() {
                 <div className="h-12 w-12 rounded-lg border border-black/10 dark:border-white/10 shadow-inner shrink-0" style={{ backgroundColor: color1 }} />
                 <div className="h-12 w-12 rounded-lg border border-black/10 dark:border-white/10 shadow-inner shrink-0" style={{ backgroundColor: color2 }} />
                 <div className="min-w-0 flex-1">
-                  <div className="h-2.5 w-full rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
+                  <div className="h-2.5 w-full rounded-full bg-[var(--bg-tertiary)] overflow-hidden">
                     <div
                       className={`h-full rounded-full transition-all duration-300 ${level.bg}`}
                       style={{ width: `${Math.min(Math.max(score, 0), 100)}%` }}
                     />
                   </div>
-                  <div className="flex justify-between mt-1.5 text-[10px] text-slate-400 dark:text-slate-500">
+                  <div className="flex justify-between mt-1.5 text-[10px] text-slate-500 dark:text-slate-400">
                     <span>0 · identical</span>
                     <span>100 · very different</span>
                   </div>
@@ -693,7 +693,7 @@ function DesignTokenGenerator() {
                 value={tokenName}
                 onChange={e => setTokenName(e.target.value)}
                 spellCheck={false}
-                className="w-full px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm font-mono text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-rose-500/40 focus:border-rose-400"
+                className="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--bg-secondary)] text-sm font-mono text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-rose-500/40 focus:border-rose-400"
               />
             </div>
             <div>
@@ -701,7 +701,7 @@ function DesignTokenGenerator() {
               <select
                 value={tokenType}
                 onChange={e => setTokenType(e.target.value)}
-                className="w-full px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-rose-500/40 focus:border-rose-400"
+                className="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--bg-secondary)] text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-rose-500/40 focus:border-rose-400"
               >
                 <option value="color">Color</option>
                 <option value="spacing">Spacing</option>
@@ -778,7 +778,7 @@ function ReactThemeGenerator() {
             value={themeName}
             onChange={e => setThemeName(e.target.value)}
             spellCheck={false}
-            className="w-full px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm font-mono text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-rose-500/40 focus:border-rose-400"
+            className="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--bg-secondary)] text-sm font-mono text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-rose-500/40 focus:border-rose-400"
           />
         </Panel>
         <Panel title="Theme Colors" subtitle="Name and color pairs for your React theme">
@@ -843,7 +843,7 @@ function CssVariablesGenerator() {
             value={prefix}
             onChange={e => setPrefix(e.target.value)}
             spellCheck={false}
-            className="w-full px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm font-mono text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-rose-500/40 focus:border-rose-400"
+            className="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--bg-secondary)] text-sm font-mono text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-rose-500/40 focus:border-rose-400"
           />
         </Panel>
         <Panel title="Color Variables" subtitle="Each entry generates a CSS custom property">
@@ -880,7 +880,7 @@ function ScssVariablesGenerator() {
             value={prefix}
             onChange={e => setPrefix(e.target.value)}
             spellCheck={false}
-            className="w-full px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm font-mono text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-rose-500/40 focus:border-rose-400"
+            className="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--bg-secondary)] text-sm font-mono text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-rose-500/40 focus:border-rose-400"
           />
         </Panel>
         <Panel title="SCSS Variables" subtitle="Each entry generates an SCSS variable">
@@ -918,7 +918,7 @@ function AndroidXmlGenerator() {
             value={prefix}
             onChange={e => setPrefix(e.target.value)}
             spellCheck={false}
-            className="w-full px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm font-mono text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-rose-500/40 focus:border-rose-400"
+            className="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--bg-secondary)] text-sm font-mono text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-rose-500/40 focus:border-rose-400"
           />
         </Panel>
         <Panel title="Android Colors" subtitle="Colors are prefixed for your colors.xml resources">
@@ -978,14 +978,14 @@ function FigmaExport() {
         <Panel title="Palette Colors" subtitle="Names and colors included in your Figma JSON">
           <div className="space-y-2">
             {entries.map((entry, i) => (
-              <div key={i} className="flex items-center gap-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50/60 dark:bg-slate-800/40 p-2">
+              <div key={i} className="flex items-center gap-2 rounded-xl border border-[var(--border)] bg-[var(--bg-secondary)]/60 p-2">
                 <input
                   type="text"
                   value={entry.name}
                   onChange={e => setEntries(entries.map((item, idx) => idx === i ? { ...item, name: e.target.value } : item))}
                   aria-label={`Color ${i + 1} name`}
                   spellCheck={false}
-                  className="w-24 sm:w-32 shrink-0 px-2.5 py-2 text-xs font-mono rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-rose-500/40 focus:border-rose-400"
+                  className="w-24 sm:w-32 shrink-0 px-2.5 py-2 text-xs font-mono rounded-lg border border-[var(--border)] bg-[var(--surface)] text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-rose-500/40 focus:border-rose-400"
                 />
                 <ColorPickerField
                   value={entry.hex}
@@ -995,7 +995,7 @@ function FigmaExport() {
                 <button
                   onClick={() => { if (entries.length > 1) setEntries(entries.filter((_, idx) => idx !== i)) }}
                   disabled={entries.length <= 1}
-                  className="p-1.5 rounded-lg text-slate-400 hover:text-red-500 hover:bg-red-50 dark:hover:bg-red-900/20 disabled:opacity-30 disabled:pointer-events-none transition-colors cursor-pointer shrink-0"
+                  className="p-1.5 rounded-lg text-slate-500 dark:text-slate-400 hover:text-red-500 hover:bg-red-50 dark:hover:bg-red-900/20 disabled:opacity-30 disabled:pointer-events-none transition-colors cursor-pointer shrink-0"
                   title="Remove color"
                   aria-label={`Remove ${entry.name || `color ${i + 1}`}`}
                 >
@@ -1005,7 +1005,7 @@ function FigmaExport() {
             ))}
             <button
               onClick={() => setEntries([...entries, { name: `Color${entries.length + 1}`, hex: '#888888' }])}
-              className="flex w-full items-center justify-center gap-1.5 rounded-xl border border-dashed border-slate-300 dark:border-slate-600 bg-slate-50/50 dark:bg-slate-800/20 px-3 py-2.5 text-xs font-semibold text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 hover:border-rose-300 dark:hover:border-rose-700 transition-colors cursor-pointer"
+              className="flex w-full items-center justify-center gap-1.5 rounded-xl border border-dashed border-[var(--border-strong)] bg-[var(--bg-secondary)]/40 px-3 py-2.5 text-xs font-semibold text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 hover:border-rose-300 dark:hover:border-rose-700 transition-colors cursor-pointer"
             >
               <PlusIcon />
               Add Color
@@ -1043,14 +1043,14 @@ function AseExport() {
         <Panel title="Swatch Palette" subtitle="Color names and RGB values for your ASE data">
           <div className="space-y-2">
             {entries.map((entry, i) => (
-              <div key={i} className="flex items-center gap-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50/60 dark:bg-slate-800/40 p-2">
+              <div key={i} className="flex items-center gap-2 rounded-xl border border-[var(--border)] bg-[var(--bg-secondary)]/60 p-2">
                 <input
                   type="text"
                   value={entry.name}
                   onChange={e => setEntries(entries.map((item, idx) => idx === i ? { ...item, name: e.target.value } : item))}
                   aria-label={`Swatch ${i + 1} name`}
                   spellCheck={false}
-                  className="w-24 sm:w-32 shrink-0 px-2.5 py-2 text-xs font-mono rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-rose-500/40 focus:border-rose-400"
+                  className="w-24 sm:w-32 shrink-0 px-2.5 py-2 text-xs font-mono rounded-lg border border-[var(--border)] bg-[var(--surface)] text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-rose-500/40 focus:border-rose-400"
                 />
                 <ColorPickerField
                   value={entry.hex}
@@ -1060,7 +1060,7 @@ function AseExport() {
                 <button
                   onClick={() => { if (entries.length > 1) setEntries(entries.filter((_, idx) => idx !== i)) }}
                   disabled={entries.length <= 1}
-                  className="p-1.5 rounded-lg text-slate-400 hover:text-red-500 hover:bg-red-50 dark:hover:bg-red-900/20 disabled:opacity-30 disabled:pointer-events-none transition-colors cursor-pointer shrink-0"
+                  className="p-1.5 rounded-lg text-slate-500 dark:text-slate-400 hover:text-red-500 hover:bg-red-50 dark:hover:bg-red-900/20 disabled:opacity-30 disabled:pointer-events-none transition-colors cursor-pointer shrink-0"
                   title="Remove swatch"
                   aria-label={`Remove ${entry.name || `swatch ${i + 1}`}`}
                 >
@@ -1070,7 +1070,7 @@ function AseExport() {
             ))}
             <button
               onClick={() => setEntries([...entries, { name: `Color${entries.length + 1}`, hex: '#888888' }])}
-              className="flex w-full items-center justify-center gap-1.5 rounded-xl border border-dashed border-slate-300 dark:border-slate-600 bg-slate-50/50 dark:bg-slate-800/20 px-3 py-2.5 text-xs font-semibold text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 hover:border-rose-300 dark:hover:border-rose-700 transition-colors cursor-pointer"
+              className="flex w-full items-center justify-center gap-1.5 rounded-xl border border-dashed border-[var(--border-strong)] bg-[var(--bg-secondary)]/40 px-3 py-2.5 text-xs font-semibold text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 hover:border-rose-300 dark:hover:border-rose-700 transition-colors cursor-pointer"
             >
               <PlusIcon />
               Add Swatch
@@ -1112,7 +1112,7 @@ function PaletteImporter() {
             rows={10}
             spellCheck={false}
             aria-label="Paste colors"
-            className="w-full p-3.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/60 font-mono text-sm text-slate-900 dark:text-white resize-y focus:outline-none focus:ring-2 focus:ring-rose-500/40 focus:border-rose-400"
+            className="w-full p-3.5 rounded-xl border border-[var(--border)] bg-[var(--bg-secondary)]/60 font-mono text-sm text-slate-900 dark:text-white resize-y focus:outline-none focus:ring-2 focus:ring-rose-500/40 focus:border-rose-400"
           />
           <Button onClick={parseInput} className="w-full mt-4" icon={<PlusIcon />}>
             Parse Colors
@@ -1128,7 +1128,7 @@ function PaletteImporter() {
                   key={`${c}-${i}`}
                   onClick={() => copy(c, 'HEX')}
                   title={`Copy ${c}`}
-                  className="group text-left rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50/60 dark:bg-slate-800/40 p-2 hover:border-rose-300 dark:hover:border-rose-700 transition-colors cursor-pointer"
+                  className="group text-left rounded-xl border border-[var(--border)] bg-[var(--bg-secondary)]/60 p-2 hover:border-rose-300 dark:hover:border-rose-700 transition-colors cursor-pointer"
                 >
                   <span className="block h-16 w-full rounded-lg border border-black/10 dark:border-white/10 shadow-inner" style={{ backgroundColor: c }} />
                   <span className="mt-2 flex items-center justify-between gap-2 px-0.5">
@@ -1139,9 +1139,9 @@ function PaletteImporter() {
               ))}
             </div>
           ) : (
-            <div className="rounded-xl border-2 border-dashed border-slate-300 dark:border-slate-600 bg-slate-50/60 dark:bg-slate-800/30 px-6 py-10 text-center">
+            <div className="rounded-xl border-2 border-dashed border-[var(--border-strong)] bg-[var(--bg-secondary)]/50 px-6 py-10 text-center">
               <p className="text-sm font-medium text-slate-600 dark:text-slate-300">No colors parsed yet</p>
-              <p className="text-xs text-slate-400 dark:text-slate-500 mt-1">Paste your palette on the left and click “Parse Colors”.</p>
+              <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">Paste your palette on the left and click “Parse Colors”.</p>
             </div>
           )}
         </Panel>
@@ -1204,12 +1204,12 @@ function ColorPlayground() {
         <Panel title="Playground Colors" subtitle="Add up to 8 colors and edit them live">
           <div className="space-y-2">
             {colors.map((c, i) => (
-              <div key={i} className="flex items-center gap-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50/60 dark:bg-slate-800/40 p-2">
+              <div key={i} className="flex items-center gap-2 rounded-xl border border-[var(--border)] bg-[var(--bg-secondary)]/60 p-2">
                 <ColorPickerField value={c} onChange={hex => updateColor(i, hex)} ariaLabel={`Playground color ${i + 1}`} />
                 <button
                   onClick={() => removeColor(i)}
                   disabled={colors.length <= 2}
-                  className="p-1.5 rounded-lg text-slate-400 hover:text-red-500 hover:bg-red-50 dark:hover:bg-red-900/20 disabled:opacity-30 disabled:pointer-events-none transition-colors cursor-pointer shrink-0"
+                  className="p-1.5 rounded-lg text-slate-500 dark:text-slate-400 hover:text-red-500 hover:bg-red-50 dark:hover:bg-red-900/20 disabled:opacity-30 disabled:pointer-events-none transition-colors cursor-pointer shrink-0"
                   title="Remove color"
                   aria-label={`Remove color ${i + 1}`}
                 >
@@ -1220,7 +1220,7 @@ function ColorPlayground() {
             <button
               onClick={addColor}
               disabled={colors.length >= 8}
-              className="flex w-full items-center justify-center gap-1.5 rounded-xl border border-dashed border-slate-300 dark:border-slate-600 bg-slate-50/50 dark:bg-slate-800/20 px-3 py-2.5 text-xs font-semibold text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 hover:border-rose-300 dark:hover:border-rose-700 disabled:opacity-40 disabled:pointer-events-none transition-colors cursor-pointer"
+              className="flex w-full items-center justify-center gap-1.5 rounded-xl border border-dashed border-[var(--border-strong)] bg-[var(--bg-secondary)]/40 px-3 py-2.5 text-xs font-semibold text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 hover:border-rose-300 dark:hover:border-rose-700 disabled:opacity-40 disabled:pointer-events-none transition-colors cursor-pointer"
             >
               <PlusIcon />
               Add Color
@@ -1236,7 +1236,7 @@ function ColorPlayground() {
                 className={`px-3 py-2 text-xs font-semibold rounded-lg capitalize border transition-all cursor-pointer ${
                   view === v
                     ? 'bg-rose-500 text-white border-rose-500 shadow-sm'
-                    : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:border-rose-300 dark:hover:border-rose-700'
+                    : 'bg-[var(--surface)] text-slate-600 dark:text-slate-300 border-[var(--border)] hover:border-rose-300 dark:hover:border-rose-700'
                 }`}
               >
                 {v}
@@ -1262,7 +1262,7 @@ function ColorPlayground() {
                   key={i}
                   onClick={() => copy(c, 'HEX')}
                   title={`Copy ${c}`}
-                  className="group text-left rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50/60 dark:bg-slate-800/40 p-2 hover:border-rose-300 dark:hover:border-rose-700 transition-colors cursor-pointer"
+                  className="group text-left rounded-xl border border-[var(--border)] bg-[var(--bg-secondary)]/60 p-2 hover:border-rose-300 dark:hover:border-rose-700 transition-colors cursor-pointer"
                 >
                   <span className="block h-20 w-full rounded-lg border border-black/10 dark:border-white/10 shadow-inner" style={{ backgroundColor: c }} />
                   <span className="mt-2 flex items-center justify-between gap-2 px-0.5">
@@ -1351,7 +1351,7 @@ export default function UtilityTool({ title, description, utilityType }: Utility
 
   return (
     <ToolContent title={title} description={description} howToUse={content.howToUse} faq={content.faq} relatedTools={content.relatedTools}>
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 animate-fade-in">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8 lg:py-10 animate-fade-in">
         <UtilityHeader title={title} description={description} utilityType={utilityType} />
         <div className="mb-5 flex items-start gap-2.5 rounded-xl border border-cyan-100 dark:border-cyan-900/40 bg-cyan-50/60 dark:bg-cyan-500/5 px-3.5 py-3 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
           <svg className="w-4 h-4 shrink-0 mt-0.5 text-cyan-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">

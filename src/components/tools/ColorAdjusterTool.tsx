@@ -337,23 +337,23 @@ export default function ColorAdjusterTool({ title, description, adjustmentType }
 
   return (
     <ToolContent title={title} description={description} howToUse={content.howToUse} faq={content.faq} relatedTools={content.relatedTools}>
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 animate-fade-in">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8 lg:py-10 animate-fade-in">
         <div className="mb-7 flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-3xl">
             <span className="inline-flex items-center gap-1.5 rounded-full border border-teal-200 bg-teal-50 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-teal-700 dark:border-teal-500/30 dark:bg-teal-500/10 dark:text-teal-400">
               <span className="h-1.5 w-1.5 rounded-full bg-teal-500" />
               Adjustments · {adjustmentLabels[adjustmentType]}
             </span>
-            <h1 className="mt-3 text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white mb-2">{title}</h1>
+            <h1 className="mt-3 heading-display text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-2">{title}</h1>
             <p className="text-slate-600 dark:text-slate-400 leading-relaxed">{description}</p>
           </div>
           <div className="flex flex-wrap gap-2 text-[11px] font-medium">
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1 text-slate-600 dark:text-slate-300">
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1 text-slate-600 dark:text-slate-300">
               <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse" />
               Live results
             </span>
-            <span className="inline-flex items-center rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1 text-slate-600 dark:text-slate-300">Runs in your browser</span>
-            <span className="inline-flex items-center rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1 text-slate-600 dark:text-slate-300">One-click copy</span>
+            <span className="inline-flex items-center rounded-full border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1 text-slate-600 dark:text-slate-300">Runs in your browser</span>
+            <span className="inline-flex items-center rounded-full border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1 text-slate-600 dark:text-slate-300">One-click copy</span>
           </div>
         </div>
 
@@ -365,7 +365,7 @@ export default function ColorAdjusterTool({ title, description, adjustmentType }
               actions={
                 <button
                   onClick={handleRandomColor}
-                  className="rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-rose-300 dark:hover:border-rose-700 hover:text-rose-600 dark:hover:text-rose-400 transition-colors cursor-pointer"
+                  className="rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-rose-300 dark:hover:border-rose-700 hover:text-rose-600 dark:hover:text-rose-400 transition-colors cursor-pointer"
                 >
                   Random
                 </button>
@@ -374,11 +374,11 @@ export default function ColorAdjusterTool({ title, description, adjustmentType }
               <div className="space-y-4">
                 <ColorField label="Base color" value={baseColor} onChange={setBaseColor} />
                 <div className="flex flex-wrap gap-2">
-                  <span className="inline-flex items-center gap-1.5 rounded-lg bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 px-2.5 py-1 text-[11px] font-mono text-slate-600 dark:text-slate-300">
-                    <span className="text-slate-400 dark:text-slate-500">RGB</span> {baseR}, {baseG}, {baseB}
+                  <span className="inline-flex items-center gap-1.5 rounded-lg bg-[var(--bg-secondary)]/60 border border-[var(--border)] px-2.5 py-1 text-[11px] font-mono text-slate-600 dark:text-slate-300">
+                    <span className="text-slate-500 dark:text-slate-400">RGB</span> {baseR}, {baseG}, {baseB}
                   </span>
-                  <span className="inline-flex items-center gap-1.5 rounded-lg bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 px-2.5 py-1 text-[11px] font-mono text-slate-600 dark:text-slate-300">
-                    <span className="text-slate-400 dark:text-slate-500">HSL</span> {(() => {
+                  <span className="inline-flex items-center gap-1.5 rounded-lg bg-[var(--bg-secondary)]/60 border border-[var(--border)] px-2.5 py-1 text-[11px] font-mono text-slate-600 dark:text-slate-300">
+                    <span className="text-slate-500 dark:text-slate-400">HSL</span> {(() => {
                       const [h, s, l] = rgbToHslValues(baseR, baseG, baseB)
                       return `${Math.round(h)}°, ${Math.round(s)}%, ${Math.round(l)}%`
                     })()}
@@ -386,15 +386,15 @@ export default function ColorAdjusterTool({ title, description, adjustmentType }
                 </div>
 
                 {isBlendType && (
-                  <div className="pt-4 border-t border-slate-200 dark:border-slate-700 space-y-3">
+                  <div className="pt-4 border-t border-[var(--border)] space-y-3">
                     <ColorField label={adjustmentType === 'mixer' ? 'Color 2 (blend target)' : 'Color 2 (blend color)'} value={secondColor} onChange={setSecondColor} />
                     <div className="flex items-center gap-2">
-                      <div className="flex-1 h-8 rounded-lg border border-slate-200 dark:border-slate-700 overflow-hidden flex">
+                      <div className="flex-1 h-8 rounded-lg border border-[var(--border)] overflow-hidden flex">
                         <span className="flex-1" style={{ backgroundColor: baseColor }} />
                         <span className="flex-1" style={{ backgroundColor: secondColor }} />
                         <span className="flex-1" style={{ backgroundColor: adjustedColor }} />
                       </div>
-                      <span className="text-[10px] font-semibold uppercase tracking-wider text-slate-400 shrink-0">Mix → Result</span>
+                      <span className="text-[10px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 shrink-0">Mix → Result</span>
                     </div>
                   </div>
                 )}
@@ -407,7 +407,7 @@ export default function ColorAdjusterTool({ title, description, adjustmentType }
               actions={
                 <button
                   onClick={handleReset}
-                  className="rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-rose-300 dark:hover:border-rose-700 hover:text-rose-600 dark:hover:text-rose-400 transition-colors cursor-pointer"
+                  className="rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-rose-300 dark:hover:border-rose-700 hover:text-rose-600 dark:hover:text-rose-400 transition-colors cursor-pointer"
                 >
                   Reset
                 </button>
@@ -425,7 +425,7 @@ export default function ColorAdjusterTool({ title, description, adjustmentType }
                           className={`rounded-full px-2.5 py-1 text-[11px] font-semibold transition-colors cursor-pointer ${
                             amount === preset
                               ? 'bg-rose-500 text-white'
-                              : 'border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:border-rose-300 dark:hover:border-rose-700 hover:text-rose-600 dark:hover:text-rose-400'
+                              : 'border border-[var(--border)] bg-[var(--surface)] text-slate-600 dark:text-slate-300 hover:border-rose-300 dark:hover:border-rose-700 hover:text-rose-600 dark:hover:text-rose-400'
                           }`}
                         >
                           {preset}%
@@ -470,7 +470,7 @@ export default function ColorAdjusterTool({ title, description, adjustmentType }
                           className={`rounded-full px-2.5 py-1 text-[11px] font-semibold transition-colors cursor-pointer ${
                             opacityVal === preset
                               ? 'bg-rose-500 text-white'
-                              : 'border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:border-rose-300 dark:hover:border-rose-700 hover:text-rose-600 dark:hover:text-rose-400'
+                              : 'border border-[var(--border)] bg-[var(--surface)] text-slate-600 dark:text-slate-300 hover:border-rose-300 dark:hover:border-rose-700 hover:text-rose-600 dark:hover:text-rose-400'
                           }`}
                         >
                           {preset}%
@@ -511,7 +511,7 @@ export default function ColorAdjusterTool({ title, description, adjustmentType }
                           className={`px-2.5 py-2 text-xs rounded-lg capitalize font-medium transition-colors cursor-pointer ${
                             blendMode === mode
                               ? 'bg-rose-500 text-white shadow-sm'
-                              : 'border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:border-rose-300 dark:hover:border-rose-700 hover:text-rose-600 dark:hover:text-rose-400'
+                              : 'border border-[var(--border)] bg-[var(--surface)] text-slate-600 dark:text-slate-300 hover:border-rose-300 dark:hover:border-rose-700 hover:text-rose-600 dark:hover:text-rose-400'
                           }`}
                         >
                           {mode.replace('-', ' ')}
@@ -560,7 +560,7 @@ export default function ColorAdjusterTool({ title, description, adjustmentType }
                     <span>Alpha {Math.round(adjustedAlpha * 100)}%</span>
                     <span>Transparent</span>
                   </div>
-                  <div className="relative h-4 rounded-full overflow-hidden border border-slate-200 dark:border-slate-700 checkerboard">
+                  <div className="relative h-4 rounded-full overflow-hidden border border-[var(--border)] checkerboard">
                     <div className="absolute inset-0" style={{ background: `linear-gradient(to right, ${adjustedRgb}, rgba(${adjR}, ${adjG}, ${adjB}, 0))` }} />
                   </div>
                 </div>
@@ -573,7 +573,7 @@ export default function ColorAdjusterTool({ title, description, adjustmentType }
               actions={
                 <button
                   onClick={() => copy(outputEntries.map(f => `${f.label}: ${f.value}`).join('\n'), 'All values')}
-                  className="rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-rose-300 dark:hover:border-rose-700 hover:text-rose-600 dark:hover:text-rose-400 transition-colors cursor-pointer"
+                  className="rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-rose-300 dark:hover:border-rose-700 hover:text-rose-600 dark:hover:text-rose-400 transition-colors cursor-pointer"
                 >
                   Copy All
                 </button>
@@ -585,10 +585,10 @@ export default function ColorAdjusterTool({ title, description, adjustmentType }
                     key={entry.label}
                     onClick={() => copy(entry.value, entry.label)}
                     title={`Copy ${entry.label}: ${entry.value}`}
-                    className="group text-left rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50/60 dark:bg-slate-800/40 px-3.5 py-3 hover:border-rose-300 dark:hover:border-rose-700 hover:bg-white dark:hover:bg-slate-800 transition-all cursor-pointer"
+                    className="group text-left rounded-xl border border-[var(--border)] bg-[var(--bg-secondary)]/60 px-3.5 py-3 hover:border-rose-300 dark:hover:border-rose-700 hover:bg-white dark:hover:bg-slate-800 transition-all cursor-pointer"
                   >
                     <div className="flex items-center justify-between gap-2">
-                      <span className="text-[10px] font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500">{entry.label}</span>
+                      <span className="text-[10px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">{entry.label}</span>
                       <span className="text-[10px] font-semibold text-rose-500 opacity-0 group-hover:opacity-100 transition-opacity">Click to copy</span>
                     </div>
                     <span className="mt-1 block text-sm font-mono text-slate-800 dark:text-slate-100 break-all">{entry.value}</span>
@@ -596,16 +596,16 @@ export default function ColorAdjusterTool({ title, description, adjustmentType }
                 ))}
               </div>
               <div className="mt-4 flex flex-wrap items-center gap-2 text-[11px] text-slate-500 dark:text-slate-400">
-                <span className="rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1">
+                <span className="rounded-full border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1">
                   Adjustment: <span className="font-semibold text-slate-700 dark:text-slate-200">{adjustmentLabels[adjustmentType]}</span>
                 </span>
                 {isAmountType && (
-                  <span className="rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1">
+                  <span className="rounded-full border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1">
                     Amount: <span className="font-semibold text-slate-700 dark:text-slate-200">{amount}%</span>
                   </span>
                 )}
                 {isOpacityType && (
-                  <span className="rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1">
+                  <span className="rounded-full border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1">
                     Alpha: <span className="font-semibold text-slate-700 dark:text-slate-200">{Math.round(adjustedAlpha * 100)}%</span>
                   </span>
                 )}
@@ -646,8 +646,8 @@ function amountRightLabel(type: AdjustmentType): string {
 
 function Panel({ title, subtitle, actions, children }: { title: string; subtitle?: string; actions?: ReactNode; children: ReactNode }) {
   return (
-    <section className="rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm overflow-hidden">
-      <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 border-b border-slate-200 dark:border-slate-700 bg-slate-50/80 dark:bg-slate-800/50">
+    <section className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] shadow-sm overflow-hidden">
+      <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 border-b border-[var(--border)] bg-[var(--bg-secondary)]/70">
         <div>
           <h2 className="text-sm font-bold text-slate-900 dark:text-white">{title}</h2>
           {subtitle && <p className="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">{subtitle}</p>}
@@ -672,7 +672,7 @@ function ColorField({ label, value, onChange }: { label: string; value: string; 
           value={value}
           onChange={e => { setDraft(null); onChange(e.target.value) }}
           aria-label={`${label} picker`}
-          className="h-10 w-10 shrink-0 cursor-pointer rounded-lg border border-slate-200 dark:border-slate-700 bg-transparent p-0.5"
+          className="h-10 w-10 shrink-0 cursor-pointer rounded-lg border border-[var(--border)] bg-transparent p-0.5"
         />
         <input
           type="text"
@@ -687,7 +687,7 @@ function ColorField({ label, value, onChange }: { label: string; value: string; 
           spellCheck={false}
           aria-label={`${label} hex value`}
           placeholder="#f43f5e"
-          className="min-w-0 flex-1 w-full px-3 py-2 text-sm font-mono rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-rose-500/40 focus:border-rose-400 transition"
+          className="min-w-0 flex-1 w-full px-3 py-2 text-sm font-mono rounded-lg border border-[var(--border)] bg-[var(--bg-secondary)] text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-rose-500/40 focus:border-rose-400 transition"
         />
       </div>
     </div>
@@ -696,8 +696,8 @@ function ColorField({ label, value, onChange }: { label: string; value: string; 
 
 function SwatchCard({ label, value, background, textColor, highlight = false }: { label: string; value: string; background: string; textColor: string; highlight?: boolean }) {
   return (
-    <div className={`rounded-xl border overflow-hidden bg-white dark:bg-slate-900 ${highlight ? 'border-rose-300 dark:border-rose-700 ring-1 ring-rose-200 dark:ring-rose-900/50' : 'border-slate-200 dark:border-slate-700'}`}>
-      <div className="flex items-center justify-between gap-2 px-3 py-2 bg-slate-50/80 dark:bg-slate-800/50 border-b border-slate-200 dark:border-slate-700">
+    <div className={`rounded-xl border overflow-hidden bg-[var(--surface)] ${highlight ? 'border-rose-300 dark:border-rose-700 ring-1 ring-rose-200 dark:ring-rose-900/50' : 'border-[var(--border)]'}`}>
+      <div className="flex items-center justify-between gap-2 px-3 py-2 bg-[var(--bg-secondary)]/70 border-b border-[var(--border)]">
         <span className={`text-[11px] font-semibold uppercase tracking-wider ${highlight ? 'text-rose-600 dark:text-rose-400' : 'text-slate-500 dark:text-slate-400'}`}>{label}</span>
         <span className="text-[11px] font-mono text-slate-500 dark:text-slate-400 truncate">{value}</span>
       </div>
@@ -728,7 +728,7 @@ function SliderControl({ label, value, onChange, min, max, step, suffix, display
     <div>
       <div className="flex items-center justify-between mb-2">
         <label className="text-xs font-medium text-slate-500 dark:text-slate-400">{label}</label>
-        <span className="rounded-md bg-slate-100 dark:bg-slate-800 px-2 py-0.5 text-xs font-mono text-slate-700 dark:text-slate-200">
+        <span className="rounded-md bg-[var(--bg-secondary)] px-2 py-0.5 text-xs font-mono text-slate-700 dark:text-slate-200">
           {displayValue !== undefined ? displayValue : value}{suffix || ''}
         </span>
       </div>
@@ -739,12 +739,12 @@ function SliderControl({ label, value, onChange, min, max, step, suffix, display
         step={step || 1}
         value={value}
         onChange={e => onChange(Number(e.target.value))}
-        className="w-full h-1.5 rounded-full appearance-none bg-slate-200 dark:bg-slate-700 cursor-pointer accent-rose-500"
+        className="w-full h-1.5 rounded-full appearance-none bg-[var(--bg-tertiary)] cursor-pointer accent-rose-500"
       />
       {(leftLabel || rightLabel) && (
         <div className="flex justify-between mt-1.5">
-          <span className="text-[11px] text-slate-400 dark:text-slate-500">{leftLabel || ''}</span>
-          <span className="text-[11px] text-slate-400 dark:text-slate-500">{rightLabel || ''}</span>
+          <span className="text-[11px] text-slate-500 dark:text-slate-400">{leftLabel || ''}</span>
+          <span className="text-[11px] text-slate-500 dark:text-slate-400">{rightLabel || ''}</span>
         </div>
       )}
     </div>
@@ -753,7 +753,7 @@ function SliderControl({ label, value, onChange, min, max, step, suffix, display
 
 function ToggleControl({ label, value, onChange }: { label: string; value: boolean; onChange: (v: boolean) => void }) {
   return (
-    <div className="flex items-center justify-between rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50/60 dark:bg-slate-800/40 px-3.5 py-3">
+    <div className="flex items-center justify-between rounded-xl border border-[var(--border)] bg-[var(--bg-secondary)]/60 px-3.5 py-3">
       <label className="text-sm font-medium text-slate-700 dark:text-slate-200">{label}</label>
       <button
         onClick={() => onChange(!value)}

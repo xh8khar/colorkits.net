@@ -146,9 +146,9 @@ export default function ToolLayout({
   const handleClear = useCallback(() => { setInput(''); setOutput(''); setError('') }, [])
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 animate-fade-in">
+    <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8 lg:py-10 animate-fade-in">
       <div className="mb-8">
-        <h1 className="text-3xl font-bold text-slate-900 dark:text-white mb-3">{title}</h1>
+        <h1 className="heading-display text-3xl font-extrabold text-slate-900 dark:text-white mb-3">{title}</h1>
         <p className="text-slate-600 dark:text-slate-400 max-w-7xl">{description}</p>
       </div>
 
@@ -168,9 +168,9 @@ export default function ToolLayout({
           <div className="relative">
             <Button variant="ghost" size="sm" onClick={() => setHistoryOpen(!historyOpen)} icon={<svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>}>History ({history.length})</Button>
             {historyOpen && (
-              <div className="absolute left-0 top-full mt-1 w-96 max-h-64 overflow-y-auto bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg shadow-lg z-50">
+              <div className="absolute left-0 top-full mt-1 w-96 max-h-64 overflow-y-auto bg-[var(--surface)] border border-[var(--border)] rounded-lg shadow-lg z-50">
                 {history.map(entry => (
-                  <button key={entry.timestamp} className="w-full text-left px-4 py-2 hover:bg-slate-100 dark:hover:bg-slate-700 border-b border-slate-100 dark:border-slate-700 last:border-0 text-sm" onClick={() => { setInput(entry.input); setOutput(entry.output); setError(''); setHistoryOpen(false) }}>
+                  <button key={entry.timestamp} className="w-full text-left px-4 py-2 hover:bg-[var(--bg-tertiary)] border-b border-[var(--border)] last:border-0 text-sm" onClick={() => { setInput(entry.input); setOutput(entry.output); setError(''); setHistoryOpen(false) }}>
                     <div className="text-slate-500 dark:text-slate-400 text-xs">{new Date(entry.timestamp).toLocaleString()}</div>
                     <div className="truncate text-slate-700 dark:text-slate-300 mt-0.5">{entry.input.substring(0, 80)}</div>
                   </button>

@@ -129,27 +129,31 @@ export default function ToolCard({ tool }: { tool: Tool }) {
   return (
     <Link
       href={tool.slug}
-      className="group flex h-full flex-col rounded-xl border border-stone-200 bg-white p-4 transition-colors hover:border-stone-400 hover:bg-stone-50/60 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-slate-600 dark:hover:bg-slate-900"
+      className="card-hover group relative flex h-full flex-col overflow-hidden rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-4 hover:border-rose-300/80 dark:hover:border-rose-500/40"
     >
+      <span
+        aria-hidden="true"
+        className={`pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r ${meta.accent.icon.replace('bg-gradient-to-br ', '')} opacity-0 transition-opacity duration-300 group-hover:opacity-100`}
+      />
       <div className="flex items-start gap-3.5">
-        <span className={`inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg ${meta.accent.icon}`}>
+        <span className={`inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl ${meta.accent.icon}`}>
           <ToolIcon icon={tool.icon} />
         </span>
         <div className="min-w-0 flex-1">
-          <h3 className="truncate text-[15px] font-semibold text-stone-900 transition-colors group-hover:text-rose-700 dark:text-white dark:group-hover:text-rose-400">
+          <h3 className="truncate text-[15px] font-semibold text-slate-900 transition-colors group-hover:text-rose-600 dark:text-white dark:group-hover:text-rose-400">
             {tool.name}
           </h3>
-          <p className="mt-1 line-clamp-2 text-sm leading-relaxed text-stone-500 dark:text-slate-400">
+          <p className="mt-1 line-clamp-2 text-[13px] leading-relaxed text-slate-500 dark:text-slate-400">
             {tool.description}
           </p>
         </div>
       </div>
-      <div className="mt-3.5 flex items-center justify-between border-t border-stone-100 pt-3 text-[11px] font-medium text-stone-400 dark:border-slate-800 dark:text-slate-500">
+      <div className="mt-4 flex items-center justify-between border-t border-[var(--border)] pt-3 text-[11px] font-medium text-slate-500 dark:text-slate-400">
         <span className="inline-flex items-center gap-1.5">
           <span className={`h-1.5 w-1.5 rounded-full ${meta.accent.dot}`} />
           {meta.label}
         </span>
-        <span className="inline-flex items-center gap-1 text-stone-500 transition-colors group-hover:text-rose-600 dark:text-slate-400 dark:group-hover:text-rose-400">
+        <span className="inline-flex items-center gap-1 text-slate-500 transition-colors group-hover:text-rose-600 dark:text-slate-400 dark:group-hover:text-rose-400">
           Open <span aria-hidden="true" className="transition-transform group-hover:translate-x-0.5">→</span>
         </span>
       </div>

@@ -95,14 +95,14 @@ function ColorBlindnessSimulator() {
 
   return (
     <div className="space-y-6">
-      <div className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-5">
+      <div className="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-5">
         <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Color</label>
         <div className="flex items-center gap-3">
           <div className="relative">
             <input type="color" value={color} onChange={e => { setColor(e.target.value); setInput(e.target.value) }} className="absolute inset-0 w-full h-full opacity-0 cursor-pointer" />
-            <div className="w-10 h-10 rounded-lg border-2 border-slate-200 dark:border-slate-600 shadow-sm" style={{ backgroundColor: color }} />
+            <div className="w-10 h-10 rounded-lg border-2 border-[var(--border)] shadow-sm" style={{ backgroundColor: color }} />
           </div>
-          <input type="text" value={input} onChange={e => handleColorChange(e.target.value)} placeholder="#f43f5e" className="flex-1 px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-sm font-mono focus:outline-none focus:ring-2 focus:ring-rose-500" />
+          <input type="text" value={input} onChange={e => handleColorChange(e.target.value)} placeholder="#f43f5e" className="flex-1 px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--surface)] text-slate-900 dark:text-white text-sm font-mono focus:outline-none focus:ring-2 focus:ring-rose-500" />
         </div>
       </div>
 
@@ -114,7 +114,7 @@ function ColorBlindnessSimulator() {
             className={`px-3 py-1.5 text-xs font-medium rounded-lg border transition-all ${
               activeVision === vt.key
                 ? 'bg-rose-500 text-white border-rose-500'
-                : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-400 border-slate-200 dark:border-slate-700 hover:border-rose-300 dark:hover:border-rose-700'
+                : 'bg-[var(--surface)] text-slate-600 dark:text-slate-400 border-[var(--border)] hover:border-rose-300 dark:hover:border-rose-700'
             }`}
           >
             {vt.label}
@@ -126,10 +126,10 @@ function ColorBlindnessSimulator() {
         {simulations.map(sim => (
           <div key={sim.type} className="text-center">
             <div className="text-xs font-medium text-slate-500 dark:text-slate-400 mb-1">{sim.type}</div>
-            <div className="h-16 rounded-lg border border-slate-200 dark:border-slate-700 shadow-sm flex items-center justify-center" style={{ backgroundColor: sim.hex }}>
+            <div className="h-16 rounded-lg border border-[var(--border)] shadow-sm flex items-center justify-center" style={{ backgroundColor: sim.hex }}>
               <span className="text-xs font-bold text-white drop-shadow-[0_1px_2px_rgba(0,0,0,0.5)]">Aa</span>
             </div>
-            <div className="mt-1 text-xs font-mono text-slate-400 dark:text-slate-500">{sim.hex}</div>
+            <div className="mt-1 text-xs font-mono text-slate-500 dark:text-slate-400">{sim.hex}</div>
           </div>
         ))}
       </div>
@@ -162,29 +162,29 @@ function ReadabilityChecker() {
   return (
     <div className="space-y-6">
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-        <div className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-5">
+        <div className="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-5">
           <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Background</label>
           <div className="flex items-center gap-3">
             <div className="relative">
               <input type="color" value={bgColor} onChange={e => { setBgColor(e.target.value); setBgInput(e.target.value) }} className="absolute inset-0 w-full h-full opacity-0 cursor-pointer" />
-              <div className="w-10 h-10 rounded-lg border-2 border-slate-200 dark:border-slate-600 shadow-sm" style={{ backgroundColor: bgColor }} />
+              <div className="w-10 h-10 rounded-lg border-2 border-[var(--border)] shadow-sm" style={{ backgroundColor: bgColor }} />
             </div>
-            <input type="text" value={bgInput} onChange={e => handleColor(e.target.value, setBgColor, setBgInput)} className="flex-1 px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-sm font-mono focus:outline-none focus:ring-2 focus:ring-rose-500" />
+            <input type="text" value={bgInput} onChange={e => handleColor(e.target.value, setBgColor, setBgInput)} className="flex-1 px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--surface)] text-slate-900 dark:text-white text-sm font-mono focus:outline-none focus:ring-2 focus:ring-rose-500" />
           </div>
         </div>
-        <div className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-5">
+        <div className="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-5">
           <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Text Color</label>
           <div className="flex items-center gap-3">
             <div className="relative">
               <input type="color" value={textColor} onChange={e => { setTextColor(e.target.value); setTextInput(e.target.value) }} className="absolute inset-0 w-full h-full opacity-0 cursor-pointer" />
-              <div className="w-10 h-10 rounded-lg border-2 border-slate-200 dark:border-slate-600 shadow-sm" style={{ backgroundColor: textColor }} />
+              <div className="w-10 h-10 rounded-lg border-2 border-[var(--border)] shadow-sm" style={{ backgroundColor: textColor }} />
             </div>
-            <input type="text" value={textInput} onChange={e => handleColor(e.target.value, setTextColor, setTextInput)} className="flex-1 px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-sm font-mono focus:outline-none focus:ring-2 focus:ring-rose-500" />
+            <input type="text" value={textInput} onChange={e => handleColor(e.target.value, setTextColor, setTextInput)} className="flex-1 px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--surface)] text-slate-900 dark:text-white text-sm font-mono focus:outline-none focus:ring-2 focus:ring-rose-500" />
           </div>
         </div>
       </div>
 
-      <div className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-5">
+      <div className="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-5">
         <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-3">Font Size</label>
         <div className="flex flex-wrap gap-2 mb-4">
           {fontSizes.map(fs => (
@@ -194,7 +194,7 @@ function ReadabilityChecker() {
               className={`px-3 py-1.5 text-xs font-medium rounded-lg border transition-all ${
                 fontSize === fs.value
                   ? 'bg-rose-500 text-white border-rose-500'
-                  : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-400 border-slate-200 dark:border-slate-700 hover:border-rose-300'
+                  : 'bg-[var(--surface)] text-slate-600 dark:text-slate-400 border-[var(--border)] hover:border-rose-300'
               }`}
             >
               {fs.label}
@@ -221,14 +221,14 @@ function ReadabilityChecker() {
         <textarea
           value={sampleText}
           onChange={e => setSampleText(e.target.value)}
-          className="w-full px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-rose-500 resize-none"
+          className="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--surface)] text-sm focus:outline-none focus:ring-2 focus:ring-rose-500 resize-none"
           rows={2}
           placeholder="Enter sample text..."
         />
       </div>
 
       <div
-        className="rounded-xl p-6 min-h-[120px] border border-slate-200 dark:border-slate-700 transition-all"
+        className="rounded-xl p-6 min-h-[120px] border border-[var(--border)] transition-all"
         style={{ backgroundColor: bgColor, color: textColor, fontSize: `${fontSize}px` }}
       >
         <p className="leading-relaxed">{sampleText || 'The quick brown fox jumps over the lazy dog.'}</p>
@@ -253,14 +253,14 @@ function AccessiblePaletteGenerator() {
 
   return (
     <div className="space-y-6">
-      <div className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-5">
+      <div className="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-5">
         <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Base Color</label>
         <div className="flex items-center gap-3">
           <div className="relative">
             <input type="color" value={baseColor} onChange={e => { setBaseColor(e.target.value); setInput(e.target.value) }} className="absolute inset-0 w-full h-full opacity-0 cursor-pointer" />
-            <div className="w-10 h-10 rounded-lg border-2 border-slate-200 dark:border-slate-600 shadow-sm" style={{ backgroundColor: baseColor }} />
+            <div className="w-10 h-10 rounded-lg border-2 border-[var(--border)] shadow-sm" style={{ backgroundColor: baseColor }} />
           </div>
-          <input type="text" value={input} onChange={e => handleChange(e.target.value)} className="flex-1 px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-sm font-mono focus:outline-none focus:ring-2 focus:ring-rose-500" />
+          <input type="text" value={input} onChange={e => handleChange(e.target.value)} className="flex-1 px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--surface)] text-slate-900 dark:text-white text-sm font-mono focus:outline-none focus:ring-2 focus:ring-rose-500" />
         </div>
       </div>
 
@@ -271,7 +271,7 @@ function AccessiblePaletteGenerator() {
           return (
             <div
               key={item.hex}
-              className="flex items-center gap-3 rounded-lg p-3 border border-slate-200 dark:border-slate-700"
+              className="flex items-center gap-3 rounded-lg p-3 border border-[var(--border)]"
               style={{ backgroundColor: item.hex }}
             >
               <div className="flex-1 min-w-0">
@@ -324,31 +324,31 @@ function TextContrastChecker() {
   return (
     <div className="space-y-6">
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-        <div className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-5">
+        <div className="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-5">
           <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Text Color</label>
           <div className="flex items-center gap-3">
             <div className="relative">
               <input type="color" value={fgColor} onChange={e => { setFgColor(e.target.value); setFgInput(e.target.value) }} className="absolute inset-0 w-full h-full opacity-0 cursor-pointer" />
-              <div className="w-10 h-10 rounded-lg border-2 border-slate-200 dark:border-slate-600 shadow-sm" style={{ backgroundColor: fgColor }} />
+              <div className="w-10 h-10 rounded-lg border-2 border-[var(--border)] shadow-sm" style={{ backgroundColor: fgColor }} />
             </div>
-            <input type="text" value={fgInput} onChange={e => handleColor(e.target.value, setFgColor, setFgInput)} className="flex-1 px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-sm font-mono focus:outline-none focus:ring-2 focus:ring-rose-500" />
+            <input type="text" value={fgInput} onChange={e => handleColor(e.target.value, setFgColor, setFgInput)} className="flex-1 px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--surface)] text-slate-900 dark:text-white text-sm font-mono focus:outline-none focus:ring-2 focus:ring-rose-500" />
           </div>
         </div>
-        <div className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-5">
+        <div className="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-5">
           <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Background</label>
           <div className="flex items-center gap-3">
             <div className="relative">
               <input type="color" value={bgColor} onChange={e => { setBgColor(e.target.value); setBgInput(e.target.value) }} className="absolute inset-0 w-full h-full opacity-0 cursor-pointer" />
-              <div className="w-10 h-10 rounded-lg border-2 border-slate-200 dark:border-slate-600 shadow-sm" style={{ backgroundColor: bgColor }} />
+              <div className="w-10 h-10 rounded-lg border-2 border-[var(--border)] shadow-sm" style={{ backgroundColor: bgColor }} />
             </div>
-            <input type="text" value={bgInput} onChange={e => handleColor(e.target.value, setBgColor, setBgInput)} className="flex-1 px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-sm font-mono focus:outline-none focus:ring-2 focus:ring-rose-500" />
+            <input type="text" value={bgInput} onChange={e => handleColor(e.target.value, setBgColor, setBgInput)} className="flex-1 px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--surface)] text-slate-900 dark:text-white text-sm font-mono focus:outline-none focus:ring-2 focus:ring-rose-500" />
           </div>
         </div>
       </div>
 
-      <div className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-5">
+      <div className="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-5">
         <div className="text-center">
-          <div className="text-5xl font-bold text-slate-900 dark:text-white mb-2">{data.ratio.toFixed(2)}<span className="text-2xl text-slate-400 font-normal">:1</span></div>
+          <div className="text-5xl font-bold text-slate-900 dark:text-white mb-2">{data.ratio.toFixed(2)}<span className="text-2xl text-slate-500 dark:text-slate-400 font-normal">:1</span></div>
           <span className={`inline-flex items-center gap-1 px-3 py-1 rounded-full text-sm font-semibold ${
             data.level === 'AAA' ? 'bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300' :
             data.level === 'AA' || data.level === 'AA Large' ? 'bg-amber-100 dark:bg-amber-900/40 text-amber-700 dark:text-amber-300' :
@@ -360,7 +360,7 @@ function TextContrastChecker() {
       </div>
 
       <div
-        className="rounded-xl p-8 border border-slate-200 dark:border-slate-700 flex flex-col items-center justify-center min-h-[160px]"
+        className="rounded-xl p-8 border border-[var(--border)] flex flex-col items-center justify-center min-h-[160px]"
         style={{ backgroundColor: bgColor }}
       >
         <p className="text-2xl font-bold" style={{ color: fgColor }}>Sample Heading</p>
@@ -454,31 +454,31 @@ function ButtonAccessibilityChecker() {
   return (
     <div className="space-y-6">
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-        <div className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-5">
+        <div className="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-5">
           <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Button Color</label>
           <div className="flex items-center gap-3">
             <div className="relative">
               <input type="color" value={bgColor} onChange={e => { setBgColor(e.target.value); setBgInput(e.target.value) }} className="absolute inset-0 w-full h-full opacity-0 cursor-pointer" />
-              <div className="w-10 h-10 rounded-lg border-2 border-slate-200 dark:border-slate-600 shadow-sm" style={{ backgroundColor: bgColor }} />
+              <div className="w-10 h-10 rounded-lg border-2 border-[var(--border)] shadow-sm" style={{ backgroundColor: bgColor }} />
             </div>
-            <input type="text" value={bgInput} onChange={e => handleColor(e.target.value, setBgColor, setBgInput)} className="flex-1 px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-sm font-mono focus:outline-none focus:ring-2 focus:ring-rose-500" />
+            <input type="text" value={bgInput} onChange={e => handleColor(e.target.value, setBgColor, setBgInput)} className="flex-1 px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--surface)] text-slate-900 dark:text-white text-sm font-mono focus:outline-none focus:ring-2 focus:ring-rose-500" />
           </div>
         </div>
-        <div className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-5">
+        <div className="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-5">
           <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Text Color</label>
           <div className="flex items-center gap-3">
             <div className="relative">
               <input type="color" value={textColor} onChange={e => { setTextColor(e.target.value); setTextInput(e.target.value) }} className="absolute inset-0 w-full h-full opacity-0 cursor-pointer" />
-              <div className="w-10 h-10 rounded-lg border-2 border-slate-200 dark:border-slate-600 shadow-sm" style={{ backgroundColor: textColor }} />
+              <div className="w-10 h-10 rounded-lg border-2 border-[var(--border)] shadow-sm" style={{ backgroundColor: textColor }} />
             </div>
-            <input type="text" value={textInput} onChange={e => handleColor(e.target.value, setTextColor, setTextInput)} className="flex-1 px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-sm font-mono focus:outline-none focus:ring-2 focus:ring-rose-500" />
+            <input type="text" value={textInput} onChange={e => handleColor(e.target.value, setTextColor, setTextInput)} className="flex-1 px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--surface)] text-slate-900 dark:text-white text-sm font-mono focus:outline-none focus:ring-2 focus:ring-rose-500" />
           </div>
         </div>
       </div>
 
-      <div className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-5">
+      <div className="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-5">
         <div className="text-center mb-4">
-          <div className="text-4xl font-bold text-slate-900 dark:text-white mb-1">{data.ratio.toFixed(2)}<span className="text-xl text-slate-400 font-normal">:1</span></div>
+          <div className="text-4xl font-bold text-slate-900 dark:text-white mb-1">{data.ratio.toFixed(2)}<span className="text-xl text-slate-500 dark:text-slate-400 font-normal">:1</span></div>
           <span className={`inline-flex items-center gap-1 px-3 py-1 rounded-full text-sm font-semibold ${
             data.level === 'AAA' ? 'bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300' :
             data.level === 'AA' || data.level === 'AA Large' ? 'bg-amber-100 dark:bg-amber-900/40 text-amber-700 dark:text-amber-300' :
@@ -565,20 +565,20 @@ function LinkAccessibilityChecker() {
           { color: linkColor, input: linkInput, label: 'Link Color', setter: setLinkColor, inputSetter: setLinkInput },
           { color: hoverColor, input: hoverInput, label: 'Hover Color', setter: setHoverColor, inputSetter: setHoverInput },
         ].map(item => (
-          <div key={item.label} className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-4">
+          <div key={item.label} className="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-4">
             <label className="block text-xs font-medium text-slate-700 dark:text-slate-300 mb-2">{item.label}</label>
             <div className="flex items-center gap-3">
               <div className="relative shrink-0">
                 <input type="color" value={item.color} onChange={e => { item.setter(e.target.value); item.inputSetter(e.target.value) }} className="absolute inset-0 w-full h-full opacity-0 cursor-pointer" />
-                <div className="w-8 h-8 rounded-lg border-2 border-slate-200 dark:border-slate-600 shadow-sm" style={{ backgroundColor: item.color }} />
+                <div className="w-8 h-8 rounded-lg border-2 border-[var(--border)] shadow-sm" style={{ backgroundColor: item.color }} />
               </div>
-              <input type="text" value={item.input} onChange={e => handleColor(e.target.value, item.setter, item.inputSetter)} className="flex-1 px-2 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-xs font-mono focus:outline-none focus:ring-2 focus:ring-rose-500" />
+              <input type="text" value={item.input} onChange={e => handleColor(e.target.value, item.setter, item.inputSetter)} className="flex-1 px-2 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--surface)] text-slate-900 dark:text-white text-xs font-mono focus:outline-none focus:ring-2 focus:ring-rose-500" />
             </div>
           </div>
         ))}
       </div>
 
-      <div className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-6" style={{ backgroundColor: bgColor }}>
+      <div className="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-6" style={{ backgroundColor: bgColor }}>
         <p className="mb-4" style={{ color: `rgba(0,0,0,${luminance(bgColor) > 0.5 ? 0.8 : 0.8})` }}>
           This is a paragraph with a{' '}
           <a href="#" className="underline font-medium transition-colors" style={{ color: linkColor }}
@@ -628,31 +628,31 @@ function UITester() {
   return (
     <div className="space-y-6">
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-        <div className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-5">
+        <div className="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-5">
           <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Background</label>
           <div className="flex items-center gap-3">
             <div className="relative">
               <input type="color" value={bgColor} onChange={e => { setBgColor(e.target.value); setBgInput(e.target.value) }} className="absolute inset-0 w-full h-full opacity-0 cursor-pointer" />
-              <div className="w-10 h-10 rounded-lg border-2 border-slate-200 dark:border-slate-600 shadow-sm" style={{ backgroundColor: bgColor }} />
+              <div className="w-10 h-10 rounded-lg border-2 border-[var(--border)] shadow-sm" style={{ backgroundColor: bgColor }} />
             </div>
-            <input type="text" value={bgInput} onChange={e => handleColor(e.target.value, setBgColor, setBgInput)} className="flex-1 px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-sm font-mono focus:outline-none focus:ring-2 focus:ring-rose-500" />
+            <input type="text" value={bgInput} onChange={e => handleColor(e.target.value, setBgColor, setBgInput)} className="flex-1 px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--surface)] text-slate-900 dark:text-white text-sm font-mono focus:outline-none focus:ring-2 focus:ring-rose-500" />
           </div>
         </div>
-        <div className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-5">
+        <div className="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-5">
           <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Text Color</label>
           <div className="flex items-center gap-3">
             <div className="relative">
               <input type="color" value={fgColor} onChange={e => { setFgColor(e.target.value); setFgInput(e.target.value) }} className="absolute inset-0 w-full h-full opacity-0 cursor-pointer" />
-              <div className="w-10 h-10 rounded-lg border-2 border-slate-200 dark:border-slate-600 shadow-sm" style={{ backgroundColor: fgColor }} />
+              <div className="w-10 h-10 rounded-lg border-2 border-[var(--border)] shadow-sm" style={{ backgroundColor: fgColor }} />
             </div>
-            <input type="text" value={fgInput} onChange={e => handleColor(e.target.value, setFgColor, setFgInput)} className="flex-1 px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-sm font-mono focus:outline-none focus:ring-2 focus:ring-rose-500" />
+            <input type="text" value={fgInput} onChange={e => handleColor(e.target.value, setFgColor, setFgInput)} className="flex-1 px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--surface)] text-slate-900 dark:text-white text-sm font-mono focus:outline-none focus:ring-2 focus:ring-rose-500" />
           </div>
         </div>
       </div>
 
-      <div className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-5">
+      <div className="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-5">
         <div className="text-center mb-4">
-          <div className="text-4xl font-bold text-slate-900 dark:text-white mb-1">{data.ratio.toFixed(2)}<span className="text-xl text-slate-400 font-normal">:1</span></div>
+          <div className="text-4xl font-bold text-slate-900 dark:text-white mb-1">{data.ratio.toFixed(2)}<span className="text-xl text-slate-500 dark:text-slate-400 font-normal">:1</span></div>
           <span className={`inline-flex items-center gap-1 px-3 py-1 rounded-full text-sm font-semibold ${
             data.level === 'AAA' ? 'bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300' :
             data.level === 'AA' || data.level === 'AA Large' ? 'bg-amber-100 dark:bg-amber-900/40 text-amber-700 dark:text-amber-300' :
@@ -683,26 +683,26 @@ function ContrastMatrix() {
 
   return (
     <div className="space-y-6">
-      <div className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-5">
+      <div className="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-5">
         <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Base Color</label>
         <div className="flex items-center gap-3">
           <div className="relative">
             <input type="color" value={baseColor} onChange={e => { setBaseColor(e.target.value); setInput(e.target.value) }} className="absolute inset-0 w-full h-full opacity-0 cursor-pointer" />
-            <div className="w-10 h-10 rounded-lg border-2 border-slate-200 dark:border-slate-600 shadow-sm" style={{ backgroundColor: baseColor }} />
+            <div className="w-10 h-10 rounded-lg border-2 border-[var(--border)] shadow-sm" style={{ backgroundColor: baseColor }} />
           </div>
-          <input type="text" value={input} onChange={e => handleChange(e.target.value)} className="flex-1 px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-sm font-mono focus:outline-none focus:ring-2 focus:ring-rose-500" />
+          <input type="text" value={input} onChange={e => handleChange(e.target.value)} className="flex-1 px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--surface)] text-slate-900 dark:text-white text-sm font-mono focus:outline-none focus:ring-2 focus:ring-rose-500" />
         </div>
       </div>
 
       <div className="overflow-x-auto">
         <div className="inline-grid gap-px" style={{ gridTemplateColumns: `100px repeat(${colors.length}, 80px)` }}>
-          <div className="bg-slate-100 dark:bg-slate-700 p-2 text-xs font-medium text-slate-600 dark:text-slate-300" />
+          <div className="bg-[var(--bg-tertiary)] p-2 text-xs font-medium text-slate-600 dark:text-slate-300" />
           {colors.map(c => (
-            <div key={c} className="bg-slate-100 dark:bg-slate-700 p-2 text-xs font-mono text-slate-600 dark:text-slate-300 truncate text-center">{c}</div>
+            <div key={c} className="bg-[var(--bg-tertiary)] p-2 text-xs font-mono text-slate-600 dark:text-slate-300 truncate text-center">{c}</div>
           ))}
           {colors.map((rowColor, ri) => (
             <>
-              <div key={rowColor} className="bg-slate-100 dark:bg-slate-700 p-2 text-xs font-mono text-slate-600 dark:text-slate-300 truncate flex items-center gap-1">
+              <div key={rowColor} className="bg-[var(--bg-tertiary)] p-2 text-xs font-mono text-slate-600 dark:text-slate-300 truncate flex items-center gap-1">
                 <span className="w-3 h-3 rounded shrink-0 inline-block border" style={{ backgroundColor: rowColor }} />
                 <span className="truncate">{rowColor}</span>
               </div>
@@ -756,14 +756,14 @@ function DarkModePreview() {
           { color: textColor, input: textInput, label: 'Text Color', setter: setTextColor, inputSetter: setTextInput },
           { color: accentColor, input: accentInput, label: 'Accent', setter: setAccentColor, inputSetter: setAccentInput },
         ].map(item => (
-          <div key={item.label} className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-4">
+          <div key={item.label} className="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-4">
             <label className="block text-xs font-medium text-slate-700 dark:text-slate-300 mb-2">{item.label}</label>
             <div className="flex items-center gap-3">
               <div className="relative shrink-0">
                 <input type="color" value={item.color} onChange={e => { item.setter(e.target.value); item.inputSetter(e.target.value) }} className="absolute inset-0 w-full h-full opacity-0 cursor-pointer" />
-                <div className="w-8 h-8 rounded-lg border-2 border-slate-200 dark:border-slate-600 shadow-sm" style={{ backgroundColor: item.color }} />
+                <div className="w-8 h-8 rounded-lg border-2 border-[var(--border)] shadow-sm" style={{ backgroundColor: item.color }} />
               </div>
-              <input type="text" value={item.input} onChange={e => handleChange(e.target.value, item.setter, item.inputSetter)} className="flex-1 px-2 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-xs font-mono focus:outline-none focus:ring-2 focus:ring-rose-500" />
+              <input type="text" value={item.input} onChange={e => handleChange(e.target.value, item.setter, item.inputSetter)} className="flex-1 px-2 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--surface)] text-slate-900 dark:text-white text-xs font-mono focus:outline-none focus:ring-2 focus:ring-rose-500" />
             </div>
           </div>
         ))}
@@ -822,14 +822,14 @@ function LightModePreview() {
           { color: textColor, input: textInput, label: 'Text Color', setter: setTextColor, inputSetter: setTextInput },
           { color: accentColor, input: accentInput, label: 'Accent', setter: setAccentColor, inputSetter: setAccentInput },
         ].map(item => (
-          <div key={item.label} className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-4">
+          <div key={item.label} className="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-4">
             <label className="block text-xs font-medium text-slate-700 dark:text-slate-300 mb-2">{item.label}</label>
             <div className="flex items-center gap-3">
               <div className="relative shrink-0">
                 <input type="color" value={item.color} onChange={e => { item.setter(e.target.value); item.inputSetter(e.target.value) }} className="absolute inset-0 w-full h-full opacity-0 cursor-pointer" />
-                <div className="w-8 h-8 rounded-lg border-2 border-slate-200 dark:border-slate-600 shadow-sm" style={{ backgroundColor: item.color }} />
+                <div className="w-8 h-8 rounded-lg border-2 border-[var(--border)] shadow-sm" style={{ backgroundColor: item.color }} />
               </div>
-              <input type="text" value={item.input} onChange={e => handleChange(e.target.value, item.setter, item.inputSetter)} className="flex-1 px-2 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-xs font-mono focus:outline-none focus:ring-2 focus:ring-rose-500" />
+              <input type="text" value={item.input} onChange={e => handleChange(e.target.value, item.setter, item.inputSetter)} className="flex-1 px-2 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--surface)] text-slate-900 dark:text-white text-xs font-mono focus:outline-none focus:ring-2 focus:ring-rose-500" />
             </div>
           </div>
         ))}
@@ -950,7 +950,7 @@ function ReportGenerator() {
       </div>
 
       {results.map((r, i) => (
-        <div key={r.id} className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-5 space-y-4">
+        <div key={r.id} className="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-5 space-y-4">
           <div className="flex items-center justify-between">
             <span className="text-sm font-medium text-slate-700 dark:text-slate-300">Pair {i + 1}</span>
             {results.length > 1 && (
@@ -963,9 +963,9 @@ function ReportGenerator() {
               <div className="flex items-center gap-2">
                 <div className="relative shrink-0">
                   <input type="color" value={r.fg} onChange={e => updatePair(r.id, 'fg', e.target.value)} className="absolute inset-0 w-full h-full opacity-0 cursor-pointer" />
-                  <div className="w-8 h-8 rounded-lg border-2 border-slate-200 dark:border-slate-600 shadow-sm" style={{ backgroundColor: r.fg }} />
+                  <div className="w-8 h-8 rounded-lg border-2 border-[var(--border)] shadow-sm" style={{ backgroundColor: r.fg }} />
                 </div>
-                <input type="text" value={r.fgInput} onChange={e => updatePair(r.id, 'fgInput', e.target.value)} className="flex-1 px-2 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-xs font-mono focus:outline-none focus:ring-2 focus:ring-rose-500" />
+                <input type="text" value={r.fgInput} onChange={e => updatePair(r.id, 'fgInput', e.target.value)} className="flex-1 px-2 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--surface)] text-slate-900 dark:text-white text-xs font-mono focus:outline-none focus:ring-2 focus:ring-rose-500" />
               </div>
             </div>
             <div>
@@ -973,9 +973,9 @@ function ReportGenerator() {
               <div className="flex items-center gap-2">
                 <div className="relative shrink-0">
                   <input type="color" value={r.bg} onChange={e => updatePair(r.id, 'bg', e.target.value)} className="absolute inset-0 w-full h-full opacity-0 cursor-pointer" />
-                  <div className="w-8 h-8 rounded-lg border-2 border-slate-200 dark:border-slate-600 shadow-sm" style={{ backgroundColor: r.bg }} />
+                  <div className="w-8 h-8 rounded-lg border-2 border-[var(--border)] shadow-sm" style={{ backgroundColor: r.bg }} />
                 </div>
-                <input type="text" value={r.bgInput} onChange={e => updatePair(r.id, 'bgInput', e.target.value)} className="flex-1 px-2 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-xs font-mono focus:outline-none focus:ring-2 focus:ring-rose-500" />
+                <input type="text" value={r.bgInput} onChange={e => updatePair(r.id, 'bgInput', e.target.value)} className="flex-1 px-2 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--surface)] text-slate-900 dark:text-white text-xs font-mono focus:outline-none focus:ring-2 focus:ring-rose-500" />
               </div>
             </div>
           </div>
@@ -996,14 +996,14 @@ function ReportGenerator() {
               UI: {r.passUI ? '✓' : '✗'}
             </span>
           </div>
-          <div className="h-10 rounded-lg border border-slate-200 dark:border-slate-700 flex items-center justify-center text-sm font-medium" style={{ backgroundColor: r.bg, color: r.fg }}>
+          <div className="h-10 rounded-lg border border-[var(--border)] flex items-center justify-center text-sm font-medium" style={{ backgroundColor: r.bg, color: r.fg }}>
             Sample Text Preview
           </div>
         </div>
       ))}
 
       {results.length > 0 && (
-        <div className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-5">
+        <div className="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-5">
           <h4 className="text-sm font-semibold text-slate-900 dark:text-white mb-3">Summary</h4>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
             <div className="text-center">
@@ -1068,39 +1068,39 @@ function ComplianceChecker() {
 
   return (
     <div className="space-y-6">
-      <div className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-5">
+      <div className="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-5">
         <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Color Palette (one hex per line)</label>
         <textarea
           value={textInput}
           onChange={e => setTextInput(e.target.value)}
-          className="w-full px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-sm font-mono focus:outline-none focus:ring-2 focus:ring-rose-500 resize-none"
+          className="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--surface)] text-slate-900 dark:text-white text-sm font-mono focus:outline-none focus:ring-2 focus:ring-rose-500 resize-none"
           rows={6}
           placeholder="#3b82f6&#10;#ffffff&#10;#1e293b"
         />
         <div className="flex flex-wrap gap-2 mt-3">
           {colors.map(c => (
-            <div key={c} className="flex items-center gap-1.5 px-2 py-1 rounded-lg border border-slate-200 dark:border-slate-700 text-xs font-mono text-slate-600 dark:text-slate-400">
-              <span className="w-3 h-3 rounded border border-slate-300 dark:border-slate-600 shrink-0" style={{ backgroundColor: c }} />
+            <div key={c} className="flex items-center gap-1.5 px-2 py-1 rounded-lg border border-[var(--border)] text-xs font-mono text-slate-600 dark:text-slate-400">
+              <span className="w-3 h-3 rounded border border-[var(--border-strong)] shrink-0" style={{ backgroundColor: c }} />
               {c}
             </div>
           ))}
         </div>
-        <div className="mt-2 text-xs text-slate-400">{colors.length} valid colors, {matrix.length} combinations</div>
+        <div className="mt-2 text-xs text-slate-500 dark:text-slate-400">{colors.length} valid colors, {matrix.length} combinations</div>
       </div>
 
       {matrix.length > 0 && (
         <>
-          <div className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-5">
+          <div className="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-5">
             <h4 className="text-sm font-semibold text-slate-900 dark:text-white mb-3">Compliance Matrix</h4>
             <div className="overflow-x-auto">
               <table className="w-full text-xs">
                 <thead>
-                  <tr className="border-b border-slate-200 dark:border-slate-700">
+                  <tr className="border-b border-[var(--border)]">
                     <th className="text-left py-2 pr-3 text-slate-500 dark:text-slate-400 font-medium">FG / BG</th>
                     {colors.map(c => (
                       <th key={c} className="py-2 px-2 text-center font-medium">
                         <div className="flex items-center justify-center gap-1">
-                          <span className="w-3 h-3 rounded border border-slate-300 dark:border-slate-600 shrink-0" style={{ backgroundColor: c }} />
+                          <span className="w-3 h-3 rounded border border-[var(--border-strong)] shrink-0" style={{ backgroundColor: c }} />
                           <span className="text-xs font-mono truncate max-w-[60px]">{c}</span>
                         </div>
                       </th>
@@ -1109,10 +1109,10 @@ function ComplianceChecker() {
                 </thead>
                 <tbody>
                   {colors.map(fg => (
-                    <tr key={fg} className="border-b border-slate-100 dark:border-slate-700/50">
+                    <tr key={fg} className="border-b border-[var(--border)]/50">
                       <td className="py-2 pr-3">
                         <div className="flex items-center gap-1">
-                          <span className="w-3 h-3 rounded border border-slate-300 dark:border-slate-600 shrink-0" style={{ backgroundColor: fg }} />
+                          <span className="w-3 h-3 rounded border border-[var(--border-strong)] shrink-0" style={{ backgroundColor: fg }} />
                           <span className="text-xs font-mono">{fg}</span>
                         </div>
                       </td>
@@ -1138,17 +1138,17 @@ function ComplianceChecker() {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-            <div className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-5 text-center">
+            <div className="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-5 text-center">
               <div className="text-2xl font-bold text-slate-900 dark:text-white">{summary.total}</div>
               <div className="text-xs text-slate-500 dark:text-slate-400">Total Combinations</div>
             </div>
-            <div className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-5 text-center">
+            <div className="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-5 text-center">
               <div className={`text-2xl font-bold ${summary.passRate >= 80 ? 'text-emerald-600 dark:text-emerald-400' : summary.passRate >= 50 ? 'text-amber-600 dark:text-amber-400' : 'text-red-600 dark:text-red-400'}`}>
                 {summary.passRate}%
               </div>
               <div className="text-xs text-slate-500 dark:text-slate-400">Pass Rate (4.5:1)</div>
             </div>
-            <div className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-5 text-center">
+            <div className="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-5 text-center">
               <div className={`text-2xl font-bold ${summary.failingCount > 0 ? 'text-red-600 dark:text-red-400' : 'text-emerald-600 dark:text-emerald-400'}`}>
                 {summary.failingCount}
               </div>
@@ -1157,7 +1157,7 @@ function ComplianceChecker() {
           </div>
 
           {summary.hasIssues && (
-            <div className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-5">
+            <div className="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-5">
               <h4 className="text-sm font-semibold text-slate-900 dark:text-white mb-3">Compliance Issues & Suggestions</h4>
               <div className="space-y-2">
                 {summary.failingPairs.map((p, i) => {
@@ -1293,7 +1293,7 @@ function WCAGExport() {
         const p = pairs[i]
         if (!p) return null
         return (
-          <div key={p.id} className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-5 space-y-3">
+          <div key={p.id} className="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-5 space-y-3">
             <div className="flex items-center justify-between">
               <span className="text-sm font-medium text-slate-700 dark:text-slate-300">Pair {i + 1}</span>
               {pairs.length > 1 && (
@@ -1306,9 +1306,9 @@ function WCAGExport() {
                 <div className="flex items-center gap-2">
                   <div className="relative shrink-0">
                     <input type="color" value={p.fg} onChange={e => updatePair(p.id, 'fg', e.target.value)} className="absolute inset-0 w-full h-full opacity-0 cursor-pointer" />
-                    <div className="w-8 h-8 rounded-lg border-2 border-slate-200 dark:border-slate-600 shadow-sm" style={{ backgroundColor: p.fg }} />
+                    <div className="w-8 h-8 rounded-lg border-2 border-[var(--border)] shadow-sm" style={{ backgroundColor: p.fg }} />
                   </div>
-                  <input type="text" value={p.fgInput} onChange={e => updatePair(p.id, 'fgInput', e.target.value)} className="flex-1 px-2 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-xs font-mono focus:outline-none focus:ring-2 focus:ring-rose-500" />
+                  <input type="text" value={p.fgInput} onChange={e => updatePair(p.id, 'fgInput', e.target.value)} className="flex-1 px-2 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--surface)] text-slate-900 dark:text-white text-xs font-mono focus:outline-none focus:ring-2 focus:ring-rose-500" />
                 </div>
               </div>
               <div>
@@ -1316,9 +1316,9 @@ function WCAGExport() {
                 <div className="flex items-center gap-2">
                   <div className="relative shrink-0">
                     <input type="color" value={p.bg} onChange={e => updatePair(p.id, 'bg', e.target.value)} className="absolute inset-0 w-full h-full opacity-0 cursor-pointer" />
-                    <div className="w-8 h-8 rounded-lg border-2 border-slate-200 dark:border-slate-600 shadow-sm" style={{ backgroundColor: p.bg }} />
+                    <div className="w-8 h-8 rounded-lg border-2 border-[var(--border)] shadow-sm" style={{ backgroundColor: p.bg }} />
                   </div>
-                  <input type="text" value={p.bgInput} onChange={e => updatePair(p.id, 'bgInput', e.target.value)} className="flex-1 px-2 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-xs font-mono focus:outline-none focus:ring-2 focus:ring-rose-500" />
+                  <input type="text" value={p.bgInput} onChange={e => updatePair(p.id, 'bgInput', e.target.value)} className="flex-1 px-2 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--surface)] text-slate-900 dark:text-white text-xs font-mono focus:outline-none focus:ring-2 focus:ring-rose-500" />
                 </div>
               </div>
             </div>
@@ -1326,7 +1326,7 @@ function WCAGExport() {
         )
       })}
 
-      <div className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-5 space-y-4">
+      <div className="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-5 space-y-4">
         <div className="flex items-center gap-3">
           <span className="text-sm font-medium text-slate-700 dark:text-slate-300">Export Format:</span>
           {(['csv', 'json', 'text'] as const).map(f => (
@@ -1336,7 +1336,7 @@ function WCAGExport() {
               className={`px-3 py-1.5 text-xs font-medium rounded-lg border transition-all ${
                 format === f
                   ? 'bg-rose-500 text-white border-rose-500'
-                  : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-400 border-slate-200 dark:border-slate-700 hover:border-rose-300'
+                  : 'bg-[var(--surface)] text-slate-600 dark:text-slate-400 border-[var(--border)] hover:border-rose-300'
               }`}
             >
               {f.toUpperCase()}
@@ -1346,7 +1346,7 @@ function WCAGExport() {
 
         <div>
           <label className="block text-xs font-medium text-slate-500 dark:text-slate-400 mb-1.5">Preview</label>
-          <pre className="w-full px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 text-slate-800 dark:text-slate-200 text-xs font-mono overflow-auto max-h-48 whitespace-pre">{report}</pre>
+          <pre className="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--bg-secondary)] text-slate-800 dark:text-slate-200 text-xs font-mono overflow-auto max-h-48 whitespace-pre">{report}</pre>
         </div>
 
         <div className="flex gap-2">
@@ -1396,7 +1396,7 @@ export default function AccessibilityTool({ title, description, toolType }: Acce
     <ToolContent title={title} description={description} howToUse={content.howToUse} faq={content.faq} relatedTools={content.relatedTools}>
       <div className="animate-fade-in">
       <div className="mb-8">
-        <h1 className="text-3xl font-bold text-slate-900 dark:text-white mb-3">{title}</h1>
+        <h1 className="heading-display text-3xl font-extrabold text-slate-900 dark:text-white mb-3">{title}</h1>
         <p className="text-slate-600 dark:text-slate-400 max-w-7xl">{description}</p>
       </div>
       {renderContent()}

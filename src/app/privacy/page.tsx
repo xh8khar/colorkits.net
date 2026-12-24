@@ -23,8 +23,17 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-16 animate-fade-in">
-      <h1 className="text-3xl font-bold text-slate-900 dark:text-white mb-6">Privacy Policy</h1>
+    <div className="animate-fade-in">
+      <section className="hero-mesh border-b border-[var(--border)]">
+        <div className="mx-auto max-w-3xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
+          <p className="inline-flex items-center gap-2 rounded-full border border-[var(--border)] bg-[var(--surface)]/80 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-rose-600 shadow-soft dark:text-rose-400">
+            <span className="h-1.5 w-1.5 rounded-full bg-rose-500" />
+            ColorKits
+          </p>
+          <h1 className="heading-display mt-4 text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-4xl">Privacy Policy</h1>
+        </div>
+      </section>
+      <div className="mx-auto max-w-3xl px-4 py-12 sm:px-6 sm:py-14 lg:px-8">
       <div className="prose prose-slate dark:prose-invert max-w-none">
         <p>Last updated: December 2026</p>
         <h2>Information We Collect</h2>
@@ -39,6 +48,7 @@ export default function PrivacyPage() {
         <p>No user data is stored on our servers. All conversions are 100% client-side.</p>
         <h2>Contact</h2>
         <p>Email: <a href="mailto:contact@colorkits.net" className="text-rose-500">contact@colorkits.net</a></p>
+      </div>
       </div>
     </div>
   )

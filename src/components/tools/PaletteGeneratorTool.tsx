@@ -360,7 +360,7 @@ export default function PaletteGeneratorTool({ title, description, paletteType }
 
   return (
     <ToolContent title={title} description={description} howToUse={content.howToUse} faq={content.faq} relatedTools={content.relatedTools}>
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 animate-fade-in">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8 lg:py-10 animate-fade-in">
         {/* Header */}
         <div className="mb-7 flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-3xl">
@@ -368,23 +368,23 @@ export default function PaletteGeneratorTool({ title, description, paletteType }
               <span className="h-1.5 w-1.5 rounded-full bg-purple-500" />
               Palette Generator · {typeLabel}
             </span>
-            <h1 className="mt-3 text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white mb-2">{title}</h1>
+            <h1 className="mt-3 heading-display text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-2">{title}</h1>
             <p className="text-slate-600 dark:text-slate-400 leading-relaxed">
               {typeLabels[paletteType]?.description || description}
             </p>
           </div>
           <div className="flex flex-wrap gap-2 text-[11px] font-medium">
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1 text-slate-600 dark:text-slate-300">
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1 text-slate-600 dark:text-slate-300">
               <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse" />
               {colors.length} color bars
             </span>
-            <span className="inline-flex items-center rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1 text-slate-600 dark:text-slate-300">Click to copy</span>
-            <span className="inline-flex items-center rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1 text-slate-600 dark:text-slate-300">Lock &amp; regenerate</span>
+            <span className="inline-flex items-center rounded-full border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1 text-slate-600 dark:text-slate-300">Click to copy</span>
+            <span className="inline-flex items-center rounded-full border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1 text-slate-600 dark:text-slate-300">Lock &amp; regenerate</span>
           </div>
         </div>
 
         {/* Controls */}
-        <section className="rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm overflow-hidden mb-4">
+        <section className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] shadow-sm overflow-hidden mb-4">
           <div className="flex flex-col xl:flex-row xl:items-center gap-4 p-4">
             {needsBase ? (
               <div className="flex flex-wrap items-center gap-3">
@@ -395,7 +395,7 @@ export default function PaletteGeneratorTool({ title, description, paletteType }
                     value={baseColor}
                     onChange={handleBaseColorChange}
                     aria-label="Choose base color"
-                    className="w-10 h-10 rounded-lg border border-slate-200 dark:border-slate-700 cursor-pointer bg-transparent p-0.5"
+                    className="w-10 h-10 rounded-lg border border-[var(--border)] cursor-pointer bg-transparent p-0.5"
                   />
                 </div>
                 <input
@@ -404,7 +404,7 @@ export default function PaletteGeneratorTool({ title, description, paletteType }
                   onChange={handleHexInput}
                   spellCheck={false}
                   aria-label="Base color HEX value"
-                  className="px-3 py-2 text-sm border border-slate-200 dark:border-slate-700 rounded-lg bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white w-28 font-mono focus:outline-none focus:ring-2 focus:ring-rose-500/40 focus:border-rose-400"
+                  className="px-3 py-2 text-sm border border-[var(--border)] rounded-lg bg-[var(--bg-secondary)] text-slate-900 dark:text-white w-28 font-mono focus:outline-none focus:ring-2 focus:ring-rose-500/40 focus:border-rose-400"
                   placeholder="#ff0000"
                 />
                 <span className="text-[11px] text-slate-500 dark:text-slate-400 hidden sm:inline">Generates a palette from this color</span>
@@ -443,7 +443,7 @@ export default function PaletteGeneratorTool({ title, description, paletteType }
               <Button variant="secondary" size="sm" onClick={exportArray}>Array</Button>
             </div>
           </div>
-          <div className="px-4 py-2.5 border-t border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-800/40 flex flex-wrap items-center gap-x-4 gap-y-1 text-[11px] text-slate-500 dark:text-slate-400">
+          <div className="px-4 py-2.5 border-t border-[var(--border)] bg-[var(--bg-secondary)]/60 flex flex-wrap items-center gap-x-4 gap-y-1 text-[11px] text-slate-500 dark:text-slate-400">
             <span>{anyLocked ? 'Locked colors are preserved when you regenerate or change the base color.' : 'Tip: lock any bar to keep its color when regenerating.'}</span>
             <span className="hidden sm:inline text-slate-300 dark:text-slate-600">•</span>
             <span>Click any bar or HEX code to copy it.</span>
@@ -451,7 +451,7 @@ export default function PaletteGeneratorTool({ title, description, paletteType }
         </section>
 
         {/* Palette bars */}
-        <section className="rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm overflow-hidden mb-4">
+        <section className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] shadow-sm overflow-hidden mb-4">
           <div className="flex w-full h-[280px] sm:h-[360px] overflow-x-auto">
             {colors.map((color, i) => {
               const textColor = textColorForBg(color.hex)

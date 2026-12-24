@@ -146,7 +146,7 @@ export function hexToHwb(input: string): string {
 
 export function hwbToHex(input: string): string {
   const { h, w, b } = parseHwb(input)
-  const s = parseFloat(h as any) || 0
+  const s = h
   const white = w / 100
   const black = b / 100
   if (white + black >= 1) {

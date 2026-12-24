@@ -11,12 +11,12 @@ interface OutputPanelProps {
 export default function OutputPanel({ label, value, placeholder = '', error, colorPreview }: OutputPanelProps) {
   if (error) {
     return (
-      <div className="flex flex-col rounded-xl border border-red-400 bg-white dark:bg-slate-900 overflow-hidden">
-        <div className="flex items-center justify-between px-4 py-2 border-b border-red-200 dark:border-red-800 bg-red-50 dark:bg-red-900/20">
-          <span className="text-xs font-semibold text-red-500 uppercase tracking-wider">{label}</span>
+      <div className="flex flex-col overflow-hidden rounded-3xl border border-red-300 bg-[var(--surface)] shadow-soft dark:border-red-800">
+        <div className="flex items-center justify-between border-b border-red-200 bg-red-50 px-4 py-3 dark:border-red-800 dark:bg-red-900/20">
+          <span className="text-[11px] font-semibold uppercase tracking-[0.14em] text-red-500">{label}</span>
         </div>
         <div className="flex items-start gap-3 p-4 text-sm text-red-600 dark:text-red-400">
-          <svg className="w-5 h-5 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <svg className="mt-0.5 h-5 w-5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
           </svg>
           <pre className="whitespace-pre-wrap font-mono text-xs">{error}</pre>
@@ -26,51 +26,51 @@ export default function OutputPanel({ label, value, placeholder = '', error, col
   }
 
   return (
-    <div className="flex flex-col rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 overflow-hidden">
-      <div className="flex items-center justify-between px-4 py-2 border-b border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/50">
-        <span className="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider">
+    <div className="flex flex-col overflow-hidden rounded-3xl border border-[var(--border)] bg-[var(--surface)] shadow-soft">
+      <div className="flex items-center justify-between border-b border-[var(--border)] bg-[var(--bg-secondary)]/70 px-4 py-3">
+        <span className="text-[11px] font-semibold uppercase tracking-[0.14em] text-slate-500 dark:text-slate-400">
           {label}
-          {value && <span className="ml-2 font-normal text-slate-400">({value.length} chars)</span>}
+          {value && <span className="ml-2 font-normal normal-case tracking-normal text-slate-500 dark:text-slate-400">({value.length} chars)</span>}
         </span>
         {colorPreview && (
           <div className="flex items-center gap-2">
-            <span className="text-xs text-slate-400">{colorPreview}</span>
-            <span className="w-5 h-5 rounded border border-slate-300 dark:border-slate-600" style={{ backgroundColor: colorPreview }} />
+            <span className="font-mono text-xs text-slate-500 dark:text-slate-400">{colorPreview}</span>
+            <span className="h-5 w-5 rounded-md border border-black/10 dark:border-white/15" style={{ backgroundColor: colorPreview }} />
           </div>
         )}
       </div>
       {colorPreview && value && (
-        <div className="relative w-full h-20 flex items-center justify-center border-b border-slate-200 dark:border-slate-700" style={{ backgroundColor: colorPreview }}>
+        <div className="relative flex h-20 w-full items-center justify-center border-b border-[var(--border)]" style={{ backgroundColor: colorPreview }}>
           {(() => {
             const hex = colorPreview.startsWith('#') ? colorPreview : '#' + colorPreview
-            const r = parseInt(hex.slice(1,3), 16)
-            const g = parseInt(hex.slice(3,5), 16)
-            const b = parseInt(hex.slice(5,7), 16)
+            const r = parseInt(hex.slice(1, 3), 16)
+            const g = parseInt(hex.slice(3, 5), 16)
+            const b = parseInt(hex.slice(5, 7), 16)
             const luminance = (0.299 * r + 0.587 * g + 0.114 * b) / 255
             const textColor = luminance > 0.5 ? '#1e293b' : '#f8fafc'
             return (
-              <span className="font-mono font-bold text-lg tracking-wider" style={{ color: textColor }}>
+              <span className="font-mono text-lg font-bold tracking-wider" style={{ color: textColor }}>
                 {colorPreview}
               </span>
             )
           })()}
         </div>
       )}
-      <div className="relative flex-1 min-h-[140px]">
+      <div className="relative min-h-[140px] flex-1">
         {!value && placeholder && (
-          <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
+          <div className="pointer-events-none absolute inset-0 flex items-center justify-center">
             <div className="text-center">
-              <svg className="w-8 h-8 mx-auto mb-2 text-slate-300 dark:text-slate-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <svg className="mx-auto mb-2 h-8 w-8 text-slate-300 dark:text-slate-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M13 10V3L4 14h7v7l9-11h-7z" />
               </svg>
-              <p className="text-slate-400 dark:text-slate-500 text-sm">{placeholder}</p>
+              <p className="text-sm text-slate-500 dark:text-slate-400">{placeholder}</p>
             </div>
           </div>
         )}
         <textarea
           value={value}
           readOnly
-          className="w-full min-h-[140px] p-4 font-mono text-sm bg-transparent text-slate-900 dark:text-white resize-none focus:outline-none"
+          className="min-h-[140px] w-full resize-none bg-transparent p-4 font-mono text-sm text-slate-900 outline-none dark:text-white"
           spellCheck={false}
         />
       </div>

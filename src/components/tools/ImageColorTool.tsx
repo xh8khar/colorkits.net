@@ -413,27 +413,39 @@ export default function ImageColorTool({ title, description, toolType }: ImageCo
         navigator.clipboard.writeText(color)
         addToast(`Copied ${color}`, 'success')
       }}
-      className="group relative flex flex-col items-center gap-1.5 p-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 hover:shadow-md transition-all duration-200"
+      className="group relative flex flex-col items-center gap-1.5 p-3 rounded-xl border border-[var(--border)] bg-[var(--surface)] hover:shadow-md transition-all duration-200"
     >
       <div
-        className="w-full h-16 rounded-lg border border-slate-200 dark:border-slate-600"
+        className="w-full h-16 rounded-lg border border-[var(--border)]"
         style={{ backgroundColor: color }}
       />
       <span className="text-xs font-mono font-medium text-slate-700 dark:text-slate-300">{color}</span>
       {pct !== undefined && (
-        <span className="text-[10px] text-slate-400 dark:text-slate-500">{pct}%</span>
+        <span className="text-[10px] text-slate-500 dark:text-slate-400">{pct}%</span>
       )}
-      <span className="text-[10px] text-slate-400 dark:text-slate-500 truncate max-w-full">{label}</span>
+      <span className="text-[10px] text-slate-500 dark:text-slate-400 truncate max-w-full">{label}</span>
       <div className="absolute inset-0 rounded-xl ring-1 ring-inset ring-transparent group-hover:ring-rose-500/30 transition-all" />
     </button>
   )
 
   return (
     <ToolContent title={title} description={description} howToUse={content.howToUse} faq={content.faq} relatedTools={content.relatedTools}>
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 animate-fade-in">
-      <div className="mb-8">
-        <h1 className="text-3xl font-bold text-slate-900 dark:text-white mb-3">{title}</h1>
-        <p className="text-slate-600 dark:text-slate-400 max-w-7xl">{description}</p>
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8 lg:py-10 animate-fade-in">
+      <div className="mb-8 flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
+        <div className="max-w-3xl">
+          <span className="inline-flex items-center gap-1.5 rounded-full border border-orange-200 bg-orange-50 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-orange-600 dark:border-orange-500/30 dark:bg-orange-500/10 dark:text-orange-400">
+            <span className="h-1.5 w-1.5 rounded-full bg-orange-500" />
+            Image Color Tool
+          </span>
+          <h1 className="heading-display mt-3 text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-2">{title}</h1>
+          <p className="text-slate-600 dark:text-slate-400 leading-relaxed max-w-3xl">{description}</p>
+        </div>
+        <div className="flex flex-wrap gap-2 text-[11px] font-semibold">
+          <span className="inline-flex items-center gap-1.5 rounded-full border border-[var(--border)] bg-[var(--surface)] px-3 py-1.5 text-slate-600 dark:text-slate-300">
+            <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse" /> Runs locally
+          </span>
+          <span className="inline-flex items-center rounded-full border border-[var(--border)] bg-[var(--surface)] px-3 py-1.5 text-slate-600 dark:text-slate-300">No upload</span>
+        </div>
       </div>
 
       {(screenshotToolTypes as unknown as string[]).includes(toolType) && (
@@ -452,14 +464,23 @@ export default function ImageColorTool({ title, description, toolType }: ImageCo
       )}
 
       <div
+        role="button"
+        tabIndex={0}
+        aria-label={image ? 'Replace uploaded image' : 'Upload an image to extract colors'}
         onDragOver={(e) => { e.preventDefault(); setIsDragOver(true) }}
         onDragLeave={() => setIsDragOver(false)}
         onDrop={handleDrop}
         onClick={() => fileRef.current?.click()}
+        onKeyDown={(e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault()
+            fileRef.current?.click()
+          }
+        }}
         className={`relative flex flex-col items-center justify-center p-12 mb-6 rounded-2xl border-2 border-dashed transition-all cursor-pointer ${
           isDragOver
             ? 'border-rose-500 bg-rose-50 dark:bg-rose-500/10'
-            : 'border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-800/50 hover:border-slate-400 dark:hover:border-slate-500'
+            : 'border-[var(--border-strong)] bg-[var(--bg-secondary)]/70 hover:border-slate-400 dark:hover:border-slate-500'
         }`}
       >
         <input ref={fileRef} type="file" accept="image/*" className="hidden" onChange={handleFileSelect} />
@@ -473,8 +494,8 @@ export default function ImageColorTool({ title, description, toolType }: ImageCo
           </div>
         ) : image ? (
           <div className="flex flex-col items-center gap-3">
-            <img src={image} alt="Preview" className="max-h-48 rounded-lg shadow-sm" />
-            <p className="text-xs text-slate-400 dark:text-slate-500">{fileName}</p>
+            <img src={image} alt="Preview" width={192} height={128} className="max-h-48 rounded-lg shadow-sm" />
+            <p className="text-xs text-slate-500 dark:text-slate-400">{fileName}</p>
             <button
               onClick={(e) => { e.stopPropagation(); setImage(null); setColors([]); setDominant(null); setAverage(null); setHistogram([]) }}
               className="text-xs text-rose-500 hover:text-rose-600 underline"
@@ -490,7 +511,7 @@ export default function ImageColorTool({ title, description, toolType }: ImageCo
             <p className="text-slate-500 dark:text-slate-400 text-sm font-medium">
               {(screenshotToolTypes as unknown as string[]).includes(toolType) ? 'Upload a screenshot image instead' : 'Drop an image here or click to browse'}
             </p>
-            <p className="text-xs text-slate-400 dark:text-slate-500">
+            <p className="text-xs text-slate-500 dark:text-slate-400">
               {(screenshotToolTypes as unknown as string[]).includes(toolType) ? 'Take a screenshot and upload it — supports JPG, PNG, GIF, WebP' : 'Supports JPG, PNG, GIF, WebP'}
             </p>
           </div>
@@ -505,7 +526,7 @@ export default function ImageColorTool({ title, description, toolType }: ImageCo
               {dominant && (
                 <button
                   onClick={handleCopyDominant}
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors"
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-lg bg-[var(--bg-secondary)] text-slate-600 dark:text-slate-400 hover:bg-[var(--bg-tertiary)] transition-colors"
                 >
                   <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
@@ -516,7 +537,7 @@ export default function ImageColorTool({ title, description, toolType }: ImageCo
               {colors.length > 0 && (
                 <button
                   onClick={handleCopyColors}
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors"
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-lg bg-[var(--bg-secondary)] text-slate-600 dark:text-slate-400 hover:bg-[var(--bg-tertiary)] transition-colors"
                 >
                   <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
@@ -528,10 +549,10 @@ export default function ImageColorTool({ title, description, toolType }: ImageCo
           </div>
 
           {(toolType === 'dominant-color' || toolType === 'average-color') && dominant && (
-            <div className="p-6 rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900">
+            <div className="p-6 rounded-2xl border border-[var(--border)] bg-[var(--surface)]">
               <div className="flex items-center gap-6">
                 <div
-                  className="w-24 h-24 rounded-2xl border-2 border-slate-200 dark:border-slate-600 shadow-lg shrink-0"
+                  className="w-24 h-24 rounded-2xl border-2 border-[var(--border)] shadow-lg shrink-0"
                   style={{ backgroundColor: toolType === 'average-color' && average ? average.hex : dominant.hex }}
                 />
                 <div>
@@ -544,7 +565,7 @@ export default function ImageColorTool({ title, description, toolType }: ImageCo
                         navigator.clipboard.writeText(toolType === 'average-color' && average ? average.hex : dominant.hex)
                         addToast('Copied', 'success')
                       }}
-                      className="p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-400"
+                      className="p-1.5 rounded-lg hover:bg-[var(--bg-secondary)] text-slate-500 dark:text-slate-400"
                     >
                       <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
@@ -555,7 +576,7 @@ export default function ImageColorTool({ title, description, toolType }: ImageCo
                     RGB({toolType === 'average-color' && average ? `${average.r}, ${average.g}, ${average.b}` : `${dominant.r}, ${dominant.g}, ${dominant.b}`})
                   </p>
                   {dominant.percentage > 0 && (
-                    <p className="text-xs text-slate-400 dark:text-slate-500 mt-1">
+                    <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">
                       Covers {dominant.percentage}% of image
                     </p>
                   )}
@@ -579,11 +600,11 @@ export default function ImageColorTool({ title, description, toolType }: ImageCo
             </div>
           )}
 
-          {toolType === 'pixel-analyzer' && image && imageDataRef.current && (
-            <div className="p-6 rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900">
+          {toolType === 'pixel-analyzer' && image && (
+            <div className="p-6 rounded-2xl border border-[var(--border)] bg-[var(--surface)]">
               <h3 className="text-sm font-semibold text-slate-700 dark:text-slate-300 mb-3">Pixel Analyzer</h3>
               <p className="text-xs text-slate-500 dark:text-slate-400 mb-4">Hover over the zoomed view to inspect individual pixels</p>
-              <div className="overflow-auto max-h-96 rounded-lg border border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-800">
+              <div className="overflow-auto max-h-96 rounded-lg border border-[var(--border)] bg-[var(--surface)]">
                 <canvas
                   ref={pixelCanvasRef}
                   className="block cursor-crosshair"
@@ -592,9 +613,9 @@ export default function ImageColorTool({ title, description, toolType }: ImageCo
                 />
               </div>
               {pixelCoords && pixelInfo && (
-                <div className="mt-4 flex flex-wrap items-center gap-4 p-3 rounded-lg bg-slate-50 dark:bg-slate-800/50">
+                <div className="mt-4 flex flex-wrap items-center gap-4 p-3 rounded-lg bg-[var(--bg-secondary)]/70">
                   <div
-                    className="w-10 h-10 rounded-lg border-2 border-slate-200 dark:border-slate-600 shrink-0"
+                    className="w-10 h-10 rounded-lg border-2 border-[var(--border)] shrink-0"
                     style={{ backgroundColor: pixelInfo.hex }}
                   />
                   <div className="space-y-0.5">
@@ -608,14 +629,14 @@ export default function ImageColorTool({ title, description, toolType }: ImageCo
           )}
 
           {toolType === 'brand-color-finder' && colors.length > 0 && (
-            <div className="p-6 rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900">
+            <div className="p-6 rounded-2xl border border-[var(--border)] bg-[var(--surface)]">
               <h3 className="text-sm font-semibold text-slate-700 dark:text-slate-300 mb-3">Brand Color Matches</h3>
               <p className="text-xs text-slate-500 dark:text-slate-400 mb-4">Dominant colors matched against known brand color palettes</p>
               <div className="space-y-2">
                 {findBrandMatches(colors).map((match, i) => (
-                  <div key={i} className="flex items-center gap-3 p-3 rounded-lg bg-slate-50 dark:bg-slate-800/50">
+                  <div key={i} className="flex items-center gap-3 p-3 rounded-lg bg-[var(--bg-secondary)]/70">
                     <div
-                      className="w-8 h-8 rounded-lg border border-slate-200 dark:border-slate-600 shrink-0"
+                      className="w-8 h-8 rounded-lg border border-[var(--border)] shrink-0"
                       style={{ backgroundColor: match.brand.hex }}
                     />
                     <div className="flex-1 min-w-0">
@@ -624,27 +645,27 @@ export default function ImageColorTool({ title, description, toolType }: ImageCo
                     </div>
                     <div className="text-right shrink-0">
                       <p className="text-sm font-semibold text-emerald-600 dark:text-emerald-400">{match.similarity}%</p>
-                      <p className="text-[10px] text-slate-400">match</p>
+                      <p className="text-[10px] text-slate-500 dark:text-slate-400">match</p>
                     </div>
                     <div
-                      className="w-6 h-6 rounded border border-slate-200 dark:border-slate-600 shrink-0"
+                      className="w-6 h-6 rounded border border-[var(--border)] shrink-0"
                       style={{ backgroundColor: match.extracted.hex }}
                       title="Extracted color"
                     />
                   </div>
                 ))}
                 {findBrandMatches(colors).length === 0 && (
-                  <p className="text-sm text-slate-400 dark:text-slate-500 text-center py-4">No close brand color matches found</p>
+                  <p className="text-sm text-slate-500 dark:text-slate-400 text-center py-4">No close brand color matches found</p>
                 )}
               </div>
             </div>
           )}
 
           {toolType === 'gradient-from-image' && gradientColors.length >= 2 && (
-            <div className="p-6 rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900">
+            <div className="p-6 rounded-2xl border border-[var(--border)] bg-[var(--surface)]">
               <h3 className="text-sm font-semibold text-slate-700 dark:text-slate-300 mb-3">Generated Gradient</h3>
               <div
-                className="h-16 rounded-xl border border-slate-200 dark:border-slate-600"
+                className="h-16 rounded-xl border border-[var(--border)]"
                 style={{
                   background: `linear-gradient(90deg, ${gradientColors.join(', ')})`,
                 }}
@@ -658,7 +679,7 @@ export default function ImageColorTool({ title, description, toolType }: ImageCo
           )}
 
           {toolType === 'histogram' && histogram.length > 0 && (
-            <div className="p-6 rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900">
+            <div className="p-6 rounded-2xl border border-[var(--border)] bg-[var(--surface)]">
               <h3 className="text-sm font-semibold text-slate-700 dark:text-slate-300 mb-3">Luminance Distribution</h3>
               <div className="flex items-end gap-[2px] h-32">
                 {histogram.map((v, i) => (
@@ -670,7 +691,7 @@ export default function ImageColorTool({ title, description, toolType }: ImageCo
                   />
                 ))}
               </div>
-              <div className="flex justify-between mt-2 text-[10px] text-slate-400 dark:text-slate-500">
+              <div className="flex justify-between mt-2 text-[10px] text-slate-500 dark:text-slate-400">
                 <span>Dark</span>
                 <span>Light</span>
               </div>
@@ -682,8 +703,8 @@ export default function ImageColorTool({ title, description, toolType }: ImageCo
       )}
 
       {!image && !loading && (
-        <div className="p-8 rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900">
-          <div className="text-center text-slate-400 dark:text-slate-500">
+        <div className="p-8 rounded-2xl border border-[var(--border)] bg-[var(--surface)]">
+          <div className="text-center text-slate-500 dark:text-slate-400">
             <svg className="w-16 h-16 mx-auto mb-4 text-slate-200 dark:text-slate-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1} d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
             </svg>

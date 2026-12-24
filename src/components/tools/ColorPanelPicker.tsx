@@ -35,7 +35,7 @@ export default function ColorPanelPicker({ toolId, onSelect }: ColorPanelPickerP
   return (
     <div className="flex flex-wrap items-center gap-3">
       <label
-        className="relative inline-flex h-14 w-14 shrink-0 cursor-pointer items-center justify-center overflow-hidden rounded-xl border border-black/10 dark:border-white/15 shadow-inner ring-2 ring-white dark:ring-slate-900"
+        className="group relative inline-flex h-12 w-12 shrink-0 cursor-pointer items-center justify-center overflow-hidden rounded-2xl border border-black/10 shadow-inner ring-2 ring-[var(--surface)] transition-transform hover:scale-105 dark:border-white/15"
         title="Open color picker"
       >
         <input
@@ -50,7 +50,7 @@ export default function ColorPanelPicker({ toolId, onSelect }: ColorPanelPickerP
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01" />
         </svg>
       </label>
-      <div className="flex flex-1 flex-wrap gap-1.5 min-w-[180px]">
+      <div className="flex min-w-[180px] flex-1 flex-wrap gap-1.5">
         {QUICK_COLORS.map(hex => (
           <button
             key={hex}
@@ -58,7 +58,7 @@ export default function ColorPanelPicker({ toolId, onSelect }: ColorPanelPickerP
             onClick={() => apply(hex)}
             title={`Use ${hex.toUpperCase()}`}
             aria-label={`Select ${hex.toUpperCase()}`}
-            className={`h-6 w-6 rounded-lg border transition-transform hover:scale-110 cursor-pointer ${
+            className={`h-6 w-6 cursor-pointer rounded-lg border transition-all hover:scale-110 ${
               selected === hex ? 'border-rose-500 ring-2 ring-rose-400/40' : 'border-black/10 dark:border-white/15'
             }`}
             style={{ backgroundColor: hex }}

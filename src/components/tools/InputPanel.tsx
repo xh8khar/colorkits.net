@@ -21,12 +21,12 @@ export default function InputPanel({ label, value, onChange, placeholder = '' }:
   }, [onChange])
 
   return (
-    <div className="flex flex-col rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 overflow-hidden">
-      <div className="flex items-center justify-between px-4 py-2 border-b border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/50">
-        <span className="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider">{label}</span>
-        <label className="cursor-pointer text-xs text-slate-400 hover:text-slate-600 dark:hover:text-slate-300">
+    <div className="flex flex-col overflow-hidden rounded-3xl border border-[var(--border)] bg-[var(--surface)] shadow-soft">
+      <div className="flex items-center justify-between border-b border-[var(--border)] bg-[var(--bg-secondary)]/70 px-4 py-3">
+        <span className="text-[11px] font-semibold uppercase tracking-[0.14em] text-slate-500 dark:text-slate-400">{label}</span>
+        <label className="inline-flex cursor-pointer items-center gap-1.5 rounded-lg px-2 py-1 text-xs font-medium text-slate-500 transition-colors hover:bg-[var(--bg-tertiary)] hover:text-slate-700 dark:text-slate-400 dark:hover:text-slate-200">
           <input ref={fileRef} type="file" accept=".txt,.css" className="hidden" onChange={handleFile} />
-          <svg className="w-4 h-4 inline mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12" />
           </svg>
           Choose File
@@ -36,7 +36,7 @@ export default function InputPanel({ label, value, onChange, placeholder = '' }:
         value={value}
         onChange={e => onChange(e.target.value)}
         placeholder={placeholder}
-        className="w-full min-h-[200px] p-4 font-mono text-sm bg-transparent text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 resize-y focus:outline-none"
+        className="min-h-[200px] w-full resize-y bg-transparent p-4 font-mono text-sm text-slate-900 outline-none placeholder:text-slate-400 dark:text-white dark:placeholder:text-slate-500"
         spellCheck={false}
       />
     </div>

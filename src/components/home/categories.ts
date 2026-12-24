@@ -21,7 +21,7 @@ export const CATEGORY_META: CategoryMeta[] = [
     icon: 'code',
     description: 'HEX, RGB, HSL, CMYK, LAB, OKLCH and developer code conversions.',
     accent: {
-      icon: 'bg-blue-50 text-blue-600 dark:bg-blue-500/10 dark:text-blue-400',
+      icon: 'bg-gradient-to-br from-blue-500 to-indigo-500 text-white shadow-sm shadow-blue-500/25',
       badge: 'bg-blue-50 text-blue-700 dark:bg-blue-500/10 dark:text-blue-300',
       dot: 'bg-blue-500',
     },
@@ -32,7 +32,7 @@ export const CATEGORY_META: CategoryMeta[] = [
     icon: 'picker',
     description: 'Pick colors from screens, images, pixels and native color inputs.',
     accent: {
-      icon: 'bg-amber-50 text-amber-600 dark:bg-amber-500/10 dark:text-amber-400',
+      icon: 'bg-gradient-to-br from-amber-400 to-orange-500 text-white shadow-sm shadow-amber-500/25',
       badge: 'bg-amber-50 text-amber-700 dark:bg-amber-500/10 dark:text-amber-300',
       dot: 'bg-amber-500',
     },
@@ -43,7 +43,7 @@ export const CATEGORY_META: CategoryMeta[] = [
     icon: 'palette',
     description: 'Generate harmonious palettes for brands, interfaces and themes.',
     accent: {
-      icon: 'bg-purple-50 text-purple-600 dark:bg-purple-500/10 dark:text-purple-400',
+      icon: 'bg-gradient-to-br from-purple-500 to-fuchsia-500 text-white shadow-sm shadow-purple-500/25',
       badge: 'bg-purple-50 text-purple-700 dark:bg-purple-500/10 dark:text-purple-300',
       dot: 'bg-purple-500',
     },
@@ -54,7 +54,7 @@ export const CATEGORY_META: CategoryMeta[] = [
     icon: 'gradient',
     description: 'Build linear, radial, conic, mesh and animated CSS gradients.',
     accent: {
-      icon: 'bg-pink-50 text-pink-600 dark:bg-pink-500/10 dark:text-pink-400',
+      icon: 'bg-gradient-to-br from-pink-500 to-rose-500 text-white shadow-sm shadow-pink-500/25',
       badge: 'bg-pink-50 text-pink-700 dark:bg-pink-500/10 dark:text-pink-300',
       dot: 'bg-pink-500',
     },
@@ -65,7 +65,7 @@ export const CATEGORY_META: CategoryMeta[] = [
     icon: 'contrast',
     description: 'Check WCAG, APCA, contrast ratios and color-blindness safety.',
     accent: {
-      icon: 'bg-emerald-50 text-emerald-600 dark:bg-emerald-500/10 dark:text-emerald-400',
+      icon: 'bg-gradient-to-br from-emerald-500 to-teal-500 text-white shadow-sm shadow-emerald-500/25',
       badge: 'bg-emerald-50 text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300',
       dot: 'bg-emerald-500',
     },
@@ -76,7 +76,7 @@ export const CATEGORY_META: CategoryMeta[] = [
     icon: 'image',
     description: 'Extract palettes, find dominant colors and analyze any image.',
     accent: {
-      icon: 'bg-orange-50 text-orange-600 dark:bg-orange-500/10 dark:text-orange-400',
+      icon: 'bg-gradient-to-br from-orange-500 to-amber-500 text-white shadow-sm shadow-orange-500/25',
       badge: 'bg-orange-50 text-orange-700 dark:bg-orange-500/10 dark:text-orange-300',
       dot: 'bg-orange-500',
     },
@@ -87,7 +87,7 @@ export const CATEGORY_META: CategoryMeta[] = [
     icon: 'adjust',
     description: 'Lighten, darken, blend, balance and fine-tune colors.',
     accent: {
-      icon: 'bg-teal-50 text-teal-600 dark:bg-teal-500/10 dark:text-teal-400',
+      icon: 'bg-gradient-to-br from-teal-500 to-cyan-500 text-white shadow-sm shadow-teal-500/25',
       badge: 'bg-teal-50 text-teal-700 dark:bg-teal-500/10 dark:text-teal-300',
       dot: 'bg-teal-500',
     },
@@ -98,7 +98,7 @@ export const CATEGORY_META: CategoryMeta[] = [
     icon: 'swatch',
     description: 'Browse named colors, flags, brands, teams and color libraries.',
     accent: {
-      icon: 'bg-indigo-50 text-indigo-600 dark:bg-indigo-500/10 dark:text-indigo-400',
+      icon: 'bg-gradient-to-br from-indigo-500 to-violet-500 text-white shadow-sm shadow-indigo-500/25',
       badge: 'bg-indigo-50 text-indigo-700 dark:bg-indigo-500/10 dark:text-indigo-300',
       dot: 'bg-indigo-500',
     },
@@ -109,7 +109,7 @@ export const CATEGORY_META: CategoryMeta[] = [
     icon: 'wand',
     description: 'Export, import, share and manage color assets and snippets.',
     accent: {
-      icon: 'bg-cyan-50 text-cyan-600 dark:bg-cyan-500/10 dark:text-cyan-400',
+      icon: 'bg-gradient-to-br from-cyan-500 to-sky-500 text-white shadow-sm shadow-cyan-500/25',
       badge: 'bg-cyan-50 text-cyan-700 dark:bg-cyan-500/10 dark:text-cyan-300',
       dot: 'bg-cyan-500',
     },
@@ -122,7 +122,7 @@ export const ALL_CATEGORY: CategoryMeta = {
   icon: 'layout',
   description: 'Every free color tool on ColorKits in one place.',
   accent: {
-    icon: 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300',
+    icon: 'bg-gradient-to-br from-slate-700 to-slate-900 text-white shadow-sm dark:from-slate-200 dark:to-white dark:text-slate-900',
     badge: 'bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300',
     dot: 'bg-slate-500',
   },

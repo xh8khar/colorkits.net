@@ -38,8 +38,8 @@ const presetGradients: Record<string, { colors: string[]; angle?: number; type: 
 
 function CardSection({ title, actions, children }: { title: string; actions?: ReactNode; children: ReactNode }) {
   return (
-    <section className="rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm overflow-hidden">
-      <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 border-b border-slate-200 dark:border-slate-700 bg-slate-50/80 dark:bg-slate-800/50">
+    <section className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] shadow-sm overflow-hidden">
+      <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 border-b border-[var(--border)] bg-[var(--bg-secondary)]/70">
         <h2 className="text-sm font-bold text-slate-900 dark:text-white">{title}</h2>
         {actions}
       </div>
@@ -73,17 +73,17 @@ function GradientHeader({
           <span className="h-1.5 w-1.5 rounded-full bg-pink-500" />
           Gradient Generator · {gradientTypeLabel(gradientType)}
         </span>
-        <h1 className="mt-3 text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white mb-2">{title}</h1>
+        <h1 className="mt-3 heading-display text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-2">{title}</h1>
         <p className="text-slate-600 dark:text-slate-400 leading-relaxed">{description}</p>
       </div>
       <div className="flex flex-wrap gap-2 text-[11px] font-medium">
-        <span className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1 text-slate-600 dark:text-slate-300">
+        <span className="inline-flex items-center gap-1.5 rounded-full border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1 text-slate-600 dark:text-slate-300">
           <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse" />
           Live preview
         </span>
-        <span className="inline-flex items-center rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1 text-slate-600 dark:text-slate-300">CSS + SVG output</span>
+        <span className="inline-flex items-center rounded-full border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1 text-slate-600 dark:text-slate-300">CSS + SVG output</span>
         {(meta ?? []).map(item => (
-          <span key={item} className="inline-flex items-center rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1 text-slate-600 dark:text-slate-300">{item}</span>
+          <span key={item} className="inline-flex items-center rounded-full border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1 text-slate-600 dark:text-slate-300">{item}</span>
         ))}
       </div>
     </div>
@@ -130,12 +130,12 @@ function MeshGradient({ title, description }: { title: string; description: stri
   }, [addToast])
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 animate-fade-in">
+    <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8 lg:py-10 animate-fade-in">
       <GradientHeader title={title} description={description} gradientType="mesh" meta={['9 control points']} />
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-5">
         <div className="lg:col-span-2 space-y-5">
           <CardSection title="Mesh Preview">
-            <div className="w-full h-[420px] rounded-xl border border-slate-200 dark:border-slate-600 shadow-inner" style={{ background: meshBackground }} />
+            <div className="w-full h-[420px] rounded-xl border border-[var(--border)] shadow-inner" style={{ background: meshBackground }} />
           </CardSection>
           <CardSection title="CSS Code" actions={<Button variant="ghost" size="sm" onClick={handleCopy}>Copy CSS</Button>}>
             <pre className="p-4 text-xs font-mono text-slate-800 dark:text-slate-200 overflow-x-auto whitespace-pre">{meshCss}</pre>
@@ -146,7 +146,7 @@ function MeshGradient({ title, description }: { title: string; description: stri
             <div className="grid grid-cols-3 gap-3">
               {points.map(p => (
                 <div key={p.id} className="flex flex-col items-center gap-1">
-                  <input type="color" value={p.color} onChange={e => updateColor(p.id, e.target.value)} className="w-12 h-12 rounded border border-slate-300 dark:border-slate-600 cursor-pointer bg-transparent" />
+                  <input type="color" value={p.color} onChange={e => updateColor(p.id, e.target.value)} className="w-12 h-12 rounded border border-[var(--border-strong)] cursor-pointer bg-transparent" />
                   <span className="text-[10px] font-mono text-slate-500 dark:text-slate-400">{p.color}</span>
                 </div>
               ))}
@@ -218,12 +218,12 @@ ${stopsXml}
   }
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 animate-fade-in">
+    <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8 lg:py-10 animate-fade-in">
       <GradientHeader title={title} description={description} gradientType="grain" meta={['SVG noise filter']} />
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-5">
         <div className="lg:col-span-2 space-y-5">
           <CardSection title="Grain Preview">
-            <div className="relative w-full h-80 rounded-xl border border-slate-200 dark:border-slate-600 overflow-hidden shadow-inner">
+            <div className="relative w-full h-80 rounded-xl border border-[var(--border)] overflow-hidden shadow-inner">
               <div className="absolute inset-0" style={{ background: gradientCss }} />
               <svg className="absolute inset-0 w-full h-full" style={{ opacity: intensity / 100 }}>
                 <defs>
@@ -245,11 +245,11 @@ ${stopsXml}
             <div className="relative h-8 rounded-lg overflow-hidden mb-3" style={{ background: gradientCss }} />
             {stops.map(stop => (
               <div key={stop.id} className="flex items-center gap-2 mb-2">
-                <input type="color" value={stop.color} onChange={e => updateStop(stop.id, { color: e.target.value })} className="w-8 h-8 rounded border border-slate-300 dark:border-slate-600 cursor-pointer bg-transparent" />
-                <input type="text" value={stop.color} onChange={e => { const v = e.target.value; if (isValidHex(v)) updateStop(stop.id, { color: v }) }} className="w-24 px-2 py-1 text-xs font-mono rounded border border-slate-200 dark:border-slate-700 bg-transparent text-slate-800 dark:text-slate-200" />
-                <input type="range" min={0} max={100} value={stop.position} onChange={e => updateStop(stop.id, { position: Number(e.target.value) })} className="flex-1 h-1.5 rounded-full appearance-none bg-slate-200 dark:bg-slate-700 cursor-pointer accent-rose-500" />
-                <span className="text-xs text-slate-400 w-8">{stop.position}%</span>
-                <button onClick={() => removeStop(stop.id)} className="p-1 text-slate-400 hover:text-red-500 transition-colors">
+                <input type="color" value={stop.color} onChange={e => updateStop(stop.id, { color: e.target.value })} className="w-8 h-8 rounded border border-[var(--border-strong)] cursor-pointer bg-transparent" />
+                <input type="text" value={stop.color} onChange={e => { const v = e.target.value; if (isValidHex(v)) updateStop(stop.id, { color: v }) }} className="w-24 px-2 py-1 text-xs font-mono rounded border border-[var(--border)] bg-transparent text-slate-800 dark:text-slate-200" />
+                <input type="range" min={0} max={100} value={stop.position} onChange={e => updateStop(stop.id, { position: Number(e.target.value) })} className="flex-1 h-1.5 rounded-full appearance-none bg-[var(--bg-tertiary)] cursor-pointer accent-rose-500" />
+                <span className="text-xs text-slate-500 dark:text-slate-400 w-8">{stop.position}%</span>
+                <button onClick={() => removeStop(stop.id)} className="p-1 text-slate-500 dark:text-slate-400 hover:text-red-500 transition-colors">
                   <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" /></svg>
                 </button>
               </div>
@@ -260,7 +260,7 @@ ${stopsXml}
           </CardSection>
           <CardSection title="Grain Intensity">
             <div className="flex items-center gap-4">
-              <input type="range" min={0} max={100} value={intensity} onChange={e => setIntensity(Number(e.target.value))} className="flex-1 h-1.5 rounded-full appearance-none bg-slate-200 dark:bg-slate-700 cursor-pointer accent-rose-500" />
+              <input type="range" min={0} max={100} value={intensity} onChange={e => setIntensity(Number(e.target.value))} className="flex-1 h-1.5 rounded-full appearance-none bg-[var(--bg-tertiary)] cursor-pointer accent-rose-500" />
               <span className="text-xs font-mono text-slate-600 dark:text-slate-400 w-10 text-right">{intensity}%</span>
             </div>
           </CardSection>
@@ -330,12 +330,12 @@ ${stopsXml}
   }
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 animate-fade-in">
+    <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8 lg:py-10 animate-fade-in">
       <GradientHeader title={title} description={description} gradientType="noise" meta={['Turbulence + blend modes']} />
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-5">
         <div className="lg:col-span-2 space-y-5">
           <CardSection title="Noise Preview">
-            <div className="relative w-full h-80 rounded-xl border border-slate-200 dark:border-slate-600 overflow-hidden shadow-inner">
+            <div className="relative w-full h-80 rounded-xl border border-[var(--border)] overflow-hidden shadow-inner">
               <div className="absolute inset-0" style={{ background: gradientCss }} />
               <svg className="absolute inset-0 w-full h-full" style={{ mixBlendMode: blendMode as React.CSSProperties['mixBlendMode'], opacity: 0.6 }}>
                 <defs>
@@ -357,11 +357,11 @@ ${stopsXml}
             <div className="relative h-8 rounded-lg overflow-hidden mb-3" style={{ background: gradientCss }} />
             {stops.map(stop => (
               <div key={stop.id} className="flex items-center gap-2 mb-2">
-                <input type="color" value={stop.color} onChange={e => updateStop(stop.id, { color: e.target.value })} className="w-8 h-8 rounded border border-slate-300 dark:border-slate-600 cursor-pointer bg-transparent" />
-                <input type="text" value={stop.color} onChange={e => { const v = e.target.value; if (isValidHex(v)) updateStop(stop.id, { color: v }) }} className="w-24 px-2 py-1 text-xs font-mono rounded border border-slate-200 dark:border-slate-700 bg-transparent text-slate-800 dark:text-slate-200" />
-                <input type="range" min={0} max={100} value={stop.position} onChange={e => updateStop(stop.id, { position: Number(e.target.value) })} className="flex-1 h-1.5 rounded-full appearance-none bg-slate-200 dark:bg-slate-700 cursor-pointer accent-rose-500" />
-                <span className="text-xs text-slate-400 w-8">{stop.position}%</span>
-                <button onClick={() => removeStop(stop.id)} className="p-1 text-slate-400 hover:text-red-500 transition-colors">
+                <input type="color" value={stop.color} onChange={e => updateStop(stop.id, { color: e.target.value })} className="w-8 h-8 rounded border border-[var(--border-strong)] cursor-pointer bg-transparent" />
+                <input type="text" value={stop.color} onChange={e => { const v = e.target.value; if (isValidHex(v)) updateStop(stop.id, { color: v }) }} className="w-24 px-2 py-1 text-xs font-mono rounded border border-[var(--border)] bg-transparent text-slate-800 dark:text-slate-200" />
+                <input type="range" min={0} max={100} value={stop.position} onChange={e => updateStop(stop.id, { position: Number(e.target.value) })} className="flex-1 h-1.5 rounded-full appearance-none bg-[var(--bg-tertiary)] cursor-pointer accent-rose-500" />
+                <span className="text-xs text-slate-500 dark:text-slate-400 w-8">{stop.position}%</span>
+                <button onClick={() => removeStop(stop.id)} className="p-1 text-slate-500 dark:text-slate-400 hover:text-red-500 transition-colors">
                   <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" /></svg>
                 </button>
               </div>
@@ -374,15 +374,15 @@ ${stopsXml}
             <div className="space-y-4">
               <div>
                 <span className="text-xs text-slate-500 dark:text-slate-400 block mb-1">Scale: {scale}</span>
-                <input type="range" min={5} max={200} value={scale} onChange={e => setScale(Number(e.target.value))} className="w-full h-1.5 rounded-full appearance-none bg-slate-200 dark:bg-slate-700 cursor-pointer accent-rose-500" />
+                <input type="range" min={5} max={200} value={scale} onChange={e => setScale(Number(e.target.value))} className="w-full h-1.5 rounded-full appearance-none bg-[var(--bg-tertiary)] cursor-pointer accent-rose-500" />
               </div>
               <div>
                 <span className="text-xs text-slate-500 dark:text-slate-400 block mb-1">Octaves: {octaves}</span>
-                <input type="range" min={1} max={8} step={1} value={octaves} onChange={e => setOctaves(Number(e.target.value))} className="w-full h-1.5 rounded-full appearance-none bg-slate-200 dark:bg-slate-700 cursor-pointer accent-rose-500" />
+                <input type="range" min={1} max={8} step={1} value={octaves} onChange={e => setOctaves(Number(e.target.value))} className="w-full h-1.5 rounded-full appearance-none bg-[var(--bg-tertiary)] cursor-pointer accent-rose-500" />
               </div>
               <div>
                 <span className="text-xs text-slate-500 dark:text-slate-400 block mb-1">Blend Mode</span>
-                <select value={blendMode} onChange={e => setBlendMode(e.target.value)} className="w-full px-2 py-1.5 text-xs rounded border border-slate-200 dark:border-slate-700 bg-transparent text-slate-800 dark:text-slate-200">
+                <select value={blendMode} onChange={e => setBlendMode(e.target.value)} className="w-full px-2 py-1.5 text-xs rounded border border-[var(--border)] bg-transparent text-slate-800 dark:text-slate-200">
                   {blendModes.map(m => <option key={m} value={m}>{m}</option>)}
                 </select>
               </div>
@@ -480,12 +480,12 @@ ${dots}
   }, [addToast])
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 animate-fade-in">
+    <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8 lg:py-10 animate-fade-in">
       <GradientHeader title={title} description={description} gradientType="svg-mesh" meta={['9 control points', 'SVG blur filter']} />
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-5">
         <div className="lg:col-span-2 space-y-5">
           <CardSection title="SVG Mesh Preview">
-            <div className="w-full h-[420px] rounded-xl border border-slate-200 dark:border-slate-600 overflow-hidden bg-white dark:bg-slate-800 shadow-inner">
+            <div className="w-full h-[420px] rounded-xl border border-[var(--border)] overflow-hidden bg-[var(--surface)] shadow-inner">
               <svg width="100%" height="100%" viewBox="0 0 400 400" className="w-full h-full">
                 <defs>
                   <filter id="svg-mesh-blur">
@@ -535,7 +535,7 @@ ${dots}
             <div className="grid grid-cols-3 gap-3">
               {points.map(p => (
                 <div key={p.id} className="flex flex-col items-center gap-1">
-                  <input type="color" value={p.color} onChange={e => updateColor(p.id, e.target.value)} className="w-12 h-12 rounded border border-slate-300 dark:border-slate-600 cursor-pointer bg-transparent" />
+                  <input type="color" value={p.color} onChange={e => updateColor(p.id, e.target.value)} className="w-12 h-12 rounded border border-[var(--border-strong)] cursor-pointer bg-transparent" />
                   <span className="text-[10px] font-mono text-slate-500 dark:text-slate-400">{p.color}</span>
                 </div>
               ))}
@@ -753,7 +753,7 @@ ${sortedStops.map(s => `      <stop offset="${s.position}%" stop-color="${s.colo
 
   return (
     <ToolContent title={title} description={description} howToUse={content.howToUse} faq={content.faq} relatedTools={content.relatedTools}>
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 animate-fade-in">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8 lg:py-10 animate-fade-in">
         <GradientHeader
           title={title}
           description={description}
@@ -764,27 +764,27 @@ ${sortedStops.map(s => `      <stop offset="${s.position}%" stop-color="${s.colo
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 mb-6">
           <div className="lg:col-span-7 space-y-5">
             {/* Preview */}
-            <section className="rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm overflow-hidden">
-              <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 border-b border-slate-200 dark:border-slate-700 bg-slate-50/80 dark:bg-slate-800/50">
+            <section className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] shadow-sm overflow-hidden">
+              <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 border-b border-[var(--border)] bg-[var(--bg-secondary)]/70">
                 <div className="flex items-center gap-2">
                   <h2 className="text-sm font-bold text-slate-900 dark:text-white">Live Preview</h2>
                   <span className="inline-flex items-center rounded-full border border-pink-200 bg-pink-50 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-pink-600 dark:border-pink-500/30 dark:bg-pink-500/10 dark:text-pink-400">
                     {gradientTypeLabel(gradientType)}
                   </span>
                 </div>
-                <label className="inline-flex items-center gap-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1.5 text-xs font-medium text-slate-600 dark:text-slate-300 cursor-pointer hover:border-rose-300 dark:hover:border-rose-700 transition-colors">
+                <label className="inline-flex items-center gap-2 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1.5 text-xs font-medium text-slate-600 dark:text-slate-300 cursor-pointer hover:border-rose-300 dark:hover:border-rose-700 transition-colors">
                   <input
                     type="checkbox"
                     checked={animate}
                     onChange={e => setAnimate(e.target.checked)}
-                    className="rounded border-slate-300 dark:border-slate-600 accent-rose-500"
+                    className="rounded border-[var(--border-strong)] accent-rose-500"
                   />
                   Animate
                 </label>
               </div>
 
               <div className="p-4 sm:p-5">
-                <div className="rounded-xl border border-black/5 dark:border-white/10 overflow-hidden shadow-inner bg-slate-100 dark:bg-slate-800">
+                <div className="rounded-xl border border-black/5 dark:border-white/10 overflow-hidden shadow-inner bg-[var(--bg-secondary)]">
                   {gradientType === 'text' ? (
                     <div
                       className="px-6 flex items-center justify-center text-center select-none"
@@ -885,11 +885,11 @@ ${sortedStops.map(s => `      <stop offset="${s.position}%" stop-color="${s.colo
             </section>
 
             {/* Code */}
-            <section className="rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm overflow-hidden">
-              <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 border-b border-slate-200 dark:border-slate-700 bg-slate-50/80 dark:bg-slate-800/50">
+            <section className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] shadow-sm overflow-hidden">
+              <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 border-b border-[var(--border)] bg-[var(--bg-secondary)]/70">
                 <h2 className="text-sm font-bold text-slate-900 dark:text-white">Gradient Code</h2>
                 <div className="flex items-center gap-2">
-                  <div className="inline-flex rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 p-0.5">
+                  <div className="inline-flex rounded-lg border border-[var(--border)] bg-[var(--surface)] p-0.5">
                     {(['css', 'svg'] as const).map(tab => (
                       <button
                         key={tab}
@@ -915,11 +915,11 @@ ${sortedStops.map(s => `      <stop offset="${s.position}%" stop-color="${s.colo
 
           <div className="lg:col-span-5 space-y-5">
             {/* Color stops */}
-            <section className="rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm overflow-hidden">
-              <div className="flex items-center justify-between gap-2 px-4 py-3 border-b border-slate-200 dark:border-slate-700 bg-slate-50/80 dark:bg-slate-800/50">
+            <section className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] shadow-sm overflow-hidden">
+              <div className="flex items-center justify-between gap-2 px-4 py-3 border-b border-[var(--border)] bg-[var(--bg-secondary)]/70">
                 <div className="flex items-center gap-2">
                   <h2 className="text-sm font-bold text-slate-900 dark:text-white">Color Stops</h2>
-                  <span className="rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2 py-0.5 text-[10px] font-semibold text-slate-500 dark:text-slate-400">{stops.length}/8</span>
+                  <span className="rounded-full border border-[var(--border)] bg-[var(--surface)] px-2 py-0.5 text-[10px] font-semibold text-slate-500 dark:text-slate-400">{stops.length}/8</span>
                 </div>
                 <Button
                   size="sm"
@@ -939,14 +939,14 @@ ${sortedStops.map(s => `      <stop offset="${s.position}%" stop-color="${s.colo
                 <div className="h-12 w-full rounded-xl border border-black/10 dark:border-white/10 shadow-inner mb-4" style={{ background: gradientBackground }} />
                 <div className="space-y-2.5">
                   {stops.map((stop, index) => (
-                    <div key={stop.id} className="flex flex-col sm:flex-row sm:items-center gap-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50/60 dark:bg-slate-800/40 p-2.5">
+                    <div key={stop.id} className="flex flex-col sm:flex-row sm:items-center gap-2.5 rounded-xl border border-[var(--border)] bg-[var(--bg-secondary)]/60 p-2.5">
                       <div className="flex items-center gap-2 shrink-0">
                         <input
                           type="color"
                           value={isValidHex(stop.color) ? stop.color : '#888888'}
                           onChange={e => updateStop(stop.id, { color: e.target.value })}
                           aria-label={`Stop ${index + 1} color`}
-                          className="w-10 h-10 rounded-lg border border-slate-300 dark:border-slate-600 cursor-pointer bg-transparent shrink-0"
+                          className="w-10 h-10 rounded-lg border border-[var(--border-strong)] cursor-pointer bg-transparent shrink-0"
                         />
                         <input
                           type="text"
@@ -957,7 +957,7 @@ ${sortedStops.map(s => `      <stop offset="${s.position}%" stop-color="${s.colo
                           }}
                           aria-label={`Stop ${index + 1} HEX value`}
                           spellCheck={false}
-                          className="w-24 px-2 py-1.5 text-xs font-mono rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-200 focus:outline-none focus:ring-2 focus:ring-rose-500/40 focus:border-rose-400"
+                          className="w-24 px-2 py-1.5 text-xs font-mono rounded-lg border border-[var(--border)] bg-[var(--surface)] text-slate-800 dark:text-slate-200 focus:outline-none focus:ring-2 focus:ring-rose-500/40 focus:border-rose-400"
                         />
                       </div>
                       <div className="flex items-center gap-2 flex-1 min-w-0">
@@ -968,14 +968,14 @@ ${sortedStops.map(s => `      <stop offset="${s.position}%" stop-color="${s.colo
                           value={stop.position}
                           onChange={e => updateStop(stop.id, { position: Number(e.target.value) })}
                           aria-label={`Stop ${index + 1} position`}
-                          className="flex-1 h-1.5 rounded-full appearance-none bg-slate-200 dark:bg-slate-700 cursor-pointer accent-rose-500"
+                          className="flex-1 h-1.5 rounded-full appearance-none bg-[var(--bg-tertiary)] cursor-pointer accent-rose-500"
                         />
                         <span className="text-[11px] font-mono text-slate-500 dark:text-slate-400 w-9 text-right shrink-0">{stop.position}%</span>
                       </div>
                       <button
                         onClick={() => removeStop(stop.id)}
                         disabled={stops.length <= 2}
-                        className="self-end sm:self-auto p-1.5 rounded-lg text-slate-400 hover:text-red-500 hover:bg-red-50 dark:hover:bg-red-900/20 disabled:opacity-30 disabled:pointer-events-none transition-colors cursor-pointer shrink-0"
+                        className="self-end sm:self-auto p-1.5 rounded-lg text-slate-500 dark:text-slate-400 hover:text-red-500 hover:bg-red-50 dark:hover:bg-red-900/20 disabled:opacity-30 disabled:pointer-events-none transition-colors cursor-pointer shrink-0"
                         title="Remove stop"
                         aria-label={`Remove stop ${index + 1}`}
                       >
@@ -990,8 +990,8 @@ ${sortedStops.map(s => `      <stop offset="${s.position}%" stop-color="${s.colo
             </section>
 
             {/* Options */}
-            <section className="rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm overflow-hidden">
-              <div className="px-4 py-3 border-b border-slate-200 dark:border-slate-700 bg-slate-50/80 dark:bg-slate-800/50">
+            <section className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] shadow-sm overflow-hidden">
+              <div className="px-4 py-3 border-b border-[var(--border)] bg-[var(--bg-secondary)]/70">
                 <h2 className="text-sm font-bold text-slate-900 dark:text-white">Gradient Settings</h2>
               </div>
               <div className="p-4 sm:p-5 space-y-5">
@@ -1006,7 +1006,7 @@ ${sortedStops.map(s => `      <stop offset="${s.position}%" stop-color="${s.colo
                           className={`px-3 py-2 text-xs font-semibold rounded-lg capitalize border transition-all cursor-pointer ${
                             gradientStyle === type
                               ? 'bg-rose-500 text-white border-rose-500 shadow-sm'
-                              : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:border-rose-300 dark:hover:border-rose-700'
+                              : 'bg-[var(--surface)] text-slate-600 dark:text-slate-300 border-[var(--border)] hover:border-rose-300 dark:hover:border-rose-700'
                           }`}
                         >
                           {type}
@@ -1029,7 +1029,7 @@ ${sortedStops.map(s => `      <stop offset="${s.position}%" stop-color="${s.colo
                       value={angle}
                       onChange={e => setAngle(Number(e.target.value))}
                       aria-label="Gradient angle"
-                      className="w-full h-1.5 rounded-full appearance-none bg-slate-200 dark:bg-slate-700 cursor-pointer accent-rose-500"
+                      className="w-full h-1.5 rounded-full appearance-none bg-[var(--bg-tertiary)] cursor-pointer accent-rose-500"
                     />
                   </div>
                 ) : (
@@ -1053,22 +1053,22 @@ ${sortedStops.map(s => `      <stop offset="${s.position}%" stop-color="${s.colo
                       value={animationDuration}
                       onChange={e => setAnimationDuration(Number(e.target.value))}
                       aria-label="Animation duration"
-                      className="w-full h-1.5 rounded-full appearance-none bg-slate-200 dark:bg-slate-700 cursor-pointer accent-rose-500"
+                      className="w-full h-1.5 rounded-full appearance-none bg-[var(--bg-tertiary)] cursor-pointer accent-rose-500"
                     />
                   </div>
                 )}
               </div>
-              <div className="grid grid-cols-3 border-t border-slate-200 dark:border-slate-700 bg-slate-50/60 dark:bg-slate-800/30">
-                <div className="px-4 py-3 border-r border-slate-200 dark:border-slate-700">
-                  <span className="block text-[10px] font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500">Type</span>
+              <div className="grid grid-cols-3 border-t border-[var(--border)] bg-[var(--bg-secondary)]/50">
+                <div className="px-4 py-3 border-r border-[var(--border)]">
+                  <span className="block text-[10px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Type</span>
                   <span className="block mt-0.5 text-xs font-mono font-semibold text-slate-700 dark:text-slate-200 capitalize">{gradientStyle}</span>
                 </div>
-                <div className="px-4 py-3 border-r border-slate-200 dark:border-slate-700">
-                  <span className="block text-[10px] font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500">Angle</span>
+                <div className="px-4 py-3 border-r border-[var(--border)]">
+                  <span className="block text-[10px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Angle</span>
                   <span className="block mt-0.5 text-xs font-mono font-semibold text-slate-700 dark:text-slate-200">{gradientStyle === 'radial' ? 'Center' : `${angle}°`}</span>
                 </div>
                 <div className="px-4 py-3">
-                  <span className="block text-[10px] font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500">Stops</span>
+                  <span className="block text-[10px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Stops</span>
                   <span className="block mt-0.5 text-xs font-mono font-semibold text-slate-700 dark:text-slate-200">{stops.length}</span>
                 </div>
               </div>
@@ -1078,8 +1078,8 @@ ${sortedStops.map(s => `      <stop offset="${s.position}%" stop-color="${s.colo
 
         {/* Presets */}
         {showPresets && (
-          <section className="rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm overflow-hidden">
-            <div className="px-4 py-3 border-b border-slate-200 dark:border-slate-700 bg-slate-50/80 dark:bg-slate-800/50">
+          <section className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] shadow-sm overflow-hidden">
+            <div className="px-4 py-3 border-b border-[var(--border)] bg-[var(--bg-secondary)]/70">
               <h2 className="text-sm font-bold text-slate-900 dark:text-white">Quick Presets</h2>
               <p className="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">Click a preset to load its colors, angle, and gradient type.</p>
             </div>
@@ -1088,7 +1088,7 @@ ${sortedStops.map(s => `      <stop offset="${s.position}%" stop-color="${s.colo
                 <button
                   key={name}
                   onClick={() => loadPreset(name)}
-                  className="group text-left rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50/60 dark:bg-slate-800/40 p-2 hover:border-rose-300 dark:hover:border-rose-700 hover:shadow-sm transition-all cursor-pointer"
+                  className="group text-left rounded-xl border border-[var(--border)] bg-[var(--bg-secondary)]/60 p-2 hover:border-rose-300 dark:hover:border-rose-700 hover:shadow-sm transition-all cursor-pointer"
                 >
                   <div
                     className="h-20 w-full rounded-lg border border-black/5 dark:border-white/10 shadow-inner"
@@ -1096,7 +1096,7 @@ ${sortedStops.map(s => `      <stop offset="${s.position}%" stop-color="${s.colo
                   />
                   <div className="flex items-center justify-between gap-2 mt-2 px-0.5">
                     <span className="text-xs font-semibold capitalize text-slate-700 dark:text-slate-200">{name}</span>
-                    <span className="text-[10px] font-mono text-slate-400 dark:text-slate-500">{preset.colors.length} stops</span>
+                    <span className="text-[10px] font-mono text-slate-500 dark:text-slate-400">{preset.colors.length} stops</span>
                   </div>
                 </button>
               ))}

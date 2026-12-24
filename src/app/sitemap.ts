@@ -11,6 +11,8 @@ import { learnPosts } from '@/lib/learn/posts'
 
 export const dynamic = 'force-static'
 
+const STATIC_LASTMOD = new Date('2026-12-24')
+
 import { SITE_URL as BASE_URL } from '@/lib/site'
 
 const staticPages = [
@@ -29,43 +31,43 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...staticPages.map(p => ({
       url: `${BASE_URL}${p.path}/`,
-      lastModified: new Date(),
+      lastModified: STATIC_LASTMOD,
       changeFrequency: p.changeFrequency,
       priority: p.priority,
     })),
     ...tools.map(t => ({
       url: `${BASE_URL}${t.slug.replace(/\/+$/, '')}/`,
-      lastModified: new Date(),
+      lastModified: STATIC_LASTMOD,
       changeFrequency: 'weekly' as const,
       priority: 0.8,
     })),
     ...FLAG_COUNTRIES.map(c => ({
       url: `${BASE_URL}${flagCountryPath(c.id)}`,
-      lastModified: new Date(),
+      lastModified: STATIC_LASTMOD,
       changeFrequency: 'monthly' as const,
       priority: 0.7,
     })),
     ...FOOTBALL_TEAMS.map(t => ({
       url: `${BASE_URL}/${t.slug}/`,
-      lastModified: new Date(),
+      lastModified: STATIC_LASTMOD,
       changeFrequency: 'monthly' as const,
       priority: 0.7,
     })),
     ...CRICKET_TEAMS.map(t => ({
       url: `${BASE_URL}/${t.slug}/`,
-      lastModified: new Date(),
+      lastModified: STATIC_LASTMOD,
       changeFrequency: 'monthly' as const,
       priority: 0.7,
     })),
     ...ALL_LEAGUE_TEAMS.map(t => ({
       url: `${BASE_URL}/${t.slug}/`,
-      lastModified: new Date(),
+      lastModified: STATIC_LASTMOD,
       changeFrequency: 'monthly' as const,
       priority: 0.7,
     })),
     ...COMPANY_LOGOS.map(c => ({
       url: `${BASE_URL}/${c.slug}-company-color-codes/`,
-      lastModified: new Date(),
+      lastModified: STATIC_LASTMOD,
       changeFrequency: 'monthly' as const,
       priority: 0.7,
     })),
