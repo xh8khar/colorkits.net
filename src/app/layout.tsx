@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import './globals.css'
 import LayoutShell from '@/components/layout/LayoutShell'
 import { ToastProvider } from '@/components/ui/Toast'
+import ConsentBanner from '@/components/ui/ConsentBanner'
 
 import { SITE_URL } from '@/lib/site'
 
@@ -39,8 +40,13 @@ export const metadata: Metadata = {
     images: ['/og-image.png'],
   },
   icons: {
-    icon: { url: '/favicon.svg', type: 'image/svg+xml' },
-    apple: { url: '/apple-touch-icon.svg', type: 'image/svg+xml' },
+    icon: [
+      { url: '/favicon.ico', sizes: 'any' },
+      { url: '/favicon.svg', type: 'image/svg+xml' },
+      { url: '/icon-192.png', sizes: '192x192', type: 'image/png' },
+      { url: '/icon-512.png', sizes: '512x512', type: 'image/png' },
+    ],
+    apple: { url: '/apple-touch-icon.png', sizes: '180x180', type: 'image/png' },
   },
   manifest: '/site.webmanifest',
   other: {
@@ -54,17 +60,36 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM-friendly site index" />
         <link rel="alternate" type="text/plain" href="/llms-full.txt" title="LLM-friendly full content and FAQs" />
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-SK4H0M2ZRK" />
         <script
           dangerouslySetInnerHTML={{
             __html: `
               window.dataLayer = window.dataLayer || [];
               function gtag(){dataLayer.push(arguments);}
+              gtag('consent', 'default', {
+                ad_storage: 'denied',
+                ad_user_data: 'denied',
+                ad_personalization: 'denied',
+                analytics_storage: 'denied',
+                functionality_storage: 'granted',
+                security_storage: 'granted'
+              });
+              try {
+                var consent = localStorage.getItem('ck_consent');
+                if (consent === 'granted' || consent === 'denied') {
+                  gtag('consent', 'update', {
+                    ad_storage: consent,
+                    ad_user_data: consent,
+                    ad_personalization: consent,
+                    analytics_storage: consent
+                  });
+                }
+              } catch (e) {}
               gtag('js', new Date());
               gtag('config', 'G-SK4H0M2ZRK');
             `,
           }}
         />
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-SK4H0M2ZRK" />
         <script
           dangerouslySetInnerHTML={{
             __html: `
@@ -102,6 +127,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
         <ToastProvider>
           <LayoutShell>{children}</LayoutShell>
+          <ConsentBanner />
         </ToastProvider>
       </body>
     </html>

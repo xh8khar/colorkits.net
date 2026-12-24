@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { navItems } from '@/lib/navigation'
+import CookieSettingsButton from '@/components/ui/CookieSettingsButton'
 
 export default function Footer() {
   const toolColumns = navItems.filter(item => item.children)
@@ -35,6 +36,7 @@ export default function Footer() {
               <li><Link href="/privacy" className="hover:text-rose-500 dark:hover:text-rose-400 transition-colors">Privacy Policy</Link></li>
               <li><Link href="/terms" className="hover:text-rose-500 dark:hover:text-rose-400 transition-colors">Terms of Service</Link></li>
               <li><Link href="/cookies" className="hover:text-rose-500 dark:hover:text-rose-400 transition-colors">Cookies</Link></li>
+              <li><CookieSettingsButton /></li>
               <li><Link href="/disclaimer" className="hover:text-rose-500 dark:hover:text-rose-400 transition-colors">Disclaimer</Link></li>
             </ul>
           </div>
