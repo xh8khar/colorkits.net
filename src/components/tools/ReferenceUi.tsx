@@ -106,7 +106,7 @@ export function AlphabetFilter({ names, active, onChange }: {
   const keys = ['ALL', ...LETTER_KEYS.filter(key => (counts.get(key) ?? 0) > 0)]
 
   return (
-    <div className="flex flex-wrap gap-1.5" role="group" aria-label="Filter by first letter">
+    <div className="no-scrollbar -mx-1 flex gap-1.5 overflow-x-auto px-1 pb-1 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0 sm:pb-0" role="group" aria-label="Filter by first letter">
       {keys.map(key => {
         const count = key === 'ALL' ? names.length : counts.get(key) ?? 0
         const isActive = active === key
@@ -115,7 +115,7 @@ export function AlphabetFilter({ names, active, onChange }: {
             key={key}
             onClick={() => onChange(key)}
             aria-pressed={isActive}
-            className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1 text-[11px] font-semibold transition-colors cursor-pointer ${
+            className={`inline-flex shrink-0 items-center gap-1 rounded-lg border px-2.5 py-1 text-[11px] font-semibold transition-colors cursor-pointer ${
               isActive
                 ? 'border-rose-500 bg-rose-500 text-white shadow-sm'
                 : 'border-[var(--border)] bg-[var(--surface)] text-slate-600 dark:text-slate-300 hover:border-rose-300 dark:hover:border-rose-700 hover:text-rose-600 dark:hover:text-rose-400'
@@ -254,29 +254,29 @@ export function ReferenceHubHero({ eyebrow, title, description, accent = 'rose',
           }}
         />
       </div>
-      <div className="relative grid grid-cols-1 lg:grid-cols-12 gap-8 p-6 sm:p-10">
-        <div className="lg:col-span-7">
-          <span className={`inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider ${a.badge}`}>
+      <div className="relative grid grid-cols-1 gap-6 p-4 sm:p-10 lg:grid-cols-12 lg:items-center lg:gap-8">
+        <div className="min-w-0 lg:col-span-7">
+          <span className={`inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3 py-1 text-[10px] font-semibold uppercase tracking-wider sm:text-[11px] ${a.badge}`}>
             <span className="h-1.5 w-1.5 rounded-full bg-white/80 animate-pulse" />
             {eyebrow}
           </span>
-          <h1 className="mt-4 text-3xl sm:text-5xl font-extrabold tracking-tight leading-[1.05]">{title}</h1>
-          <p className="mt-4 max-w-2xl text-sm sm:text-base text-slate-300 leading-relaxed">{description}</p>
-          <div className="mt-7 flex flex-wrap gap-x-8 gap-y-4">
+          <h1 className="mt-3 break-words text-[1.85rem] font-extrabold leading-[1.08] tracking-tight sm:mt-4 sm:text-5xl">{title}</h1>
+          <p className="mt-3 max-w-2xl text-[13px] leading-relaxed text-slate-300 sm:mt-4 sm:text-base">{description}</p>
+          <div className={`mt-5 gap-3 sm:mt-7 sm:flex sm:flex-wrap sm:gap-x-8 sm:gap-y-4 ${stats.length === 4 ? 'grid grid-cols-2' : 'grid grid-cols-3'}`}>
             {stats.map(stat => (
-              <div key={stat.label}>
-                <div className="text-2xl font-bold tracking-tight text-white">{stat.value}</div>
-                <div className="mt-0.5 text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">{stat.label}</div>
+              <div key={stat.label} className="min-w-0">
+                <div className="text-lg font-bold tracking-tight text-white sm:text-2xl">{stat.value}</div>
+                <div className="mt-0.5 text-[9px] font-semibold uppercase leading-snug tracking-wider text-slate-400 sm:text-[11px]">{stat.label}</div>
               </div>
             ))}
           </div>
         </div>
-        <div className="lg:col-span-5 flex items-center justify-end">
-          <div className="grid grid-cols-3 gap-2.5 w-full max-w-[320px]">
+        <div className="flex w-full items-center justify-start sm:justify-end lg:col-span-5">
+          <div className="grid w-full grid-cols-6 gap-1.5 sm:max-w-[320px] sm:grid-cols-3 sm:gap-2.5">
             {images.slice(0, 6).map((image, i) => (
               <div
                 key={image.src}
-                className={`${media === 'flag' ? 'aspect-[3/2]' : 'aspect-square'} ${i % 2 === 1 ? 'sm:translate-y-3' : ''} rounded-2xl border border-white/10 bg-white p-2 shadow-lg shadow-black/30 flex items-center justify-center`}
+                className={`${media === 'flag' ? 'aspect-[3/2]' : 'aspect-square'} ${i % 2 === 1 ? 'sm:translate-y-3' : ''} flex items-center justify-center rounded-lg border border-white/10 bg-white p-1 shadow-lg shadow-black/30 sm:rounded-2xl sm:p-2`}
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
@@ -286,7 +286,7 @@ export function ReferenceHubHero({ eyebrow, title, description, accent = 'rose',
                   decoding="async"
                   width={160}
                   height={160}
-                  className="w-full h-full object-contain"
+                  className="h-full w-full object-contain"
                 />
               </div>
             ))}
@@ -324,33 +324,33 @@ export function DetailHero({ eyebrow, title, description, colors, hexList, cssVa
           }}
         />
       </div>
-      <div className="relative p-6 sm:p-10">
-        <span className={`inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider ${a.badge}`}>
+      <div className="relative p-5 sm:p-10">
+        <span className={`inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3 py-1 text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider ${a.badge}`}>
           <span className="h-1.5 w-1.5 rounded-full bg-white/80" />
           {eyebrow}
         </span>
-        <h1 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-[1.05] max-w-4xl">{title}</h1>
-        <div className="mt-4 max-w-3xl text-sm sm:text-base text-slate-300 leading-relaxed">{description}</div>
-        <div className="mt-6 flex flex-wrap gap-2.5">
+        <h1 className="mt-3 sm:mt-4 text-[1.75rem] leading-[1.1] sm:text-4xl lg:text-5xl font-extrabold tracking-tight max-w-4xl">{title}</h1>
+        <div className="mt-3 sm:mt-4 max-w-3xl text-sm sm:text-base text-slate-300 leading-relaxed">{description}</div>
+        <div className="mt-5 sm:mt-6 flex flex-wrap gap-2 sm:gap-2.5">
           <button
             onClick={() => copy(hexList, 'all HEX codes')}
-            className="inline-flex items-center gap-2 rounded-xl bg-rose-500 hover:bg-rose-600 px-4 py-2.5 text-xs font-semibold text-white shadow-lg shadow-rose-950/40 transition-colors cursor-pointer"
+            className="inline-flex flex-1 sm:flex-none items-center justify-center gap-2 rounded-xl bg-rose-500 hover:bg-rose-600 px-3 sm:px-4 py-2.5 text-xs font-semibold text-white shadow-lg shadow-rose-950/40 transition-colors cursor-pointer"
           >
             {copiedKey === 'all HEX codes' ? <CheckIcon className="w-4 h-4" /> : <CopyIcon className="w-4 h-4" />}
             {copiedKey === 'all HEX codes' ? 'Copied all HEX' : 'Copy all HEX codes'}
           </button>
           <button
             onClick={() => copy(cssVars, 'CSS variables')}
-            className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/10 hover:bg-white/20 px-4 py-2.5 text-xs font-semibold text-white backdrop-blur transition-colors cursor-pointer"
+            className="inline-flex flex-1 sm:flex-none items-center justify-center gap-2 rounded-xl border border-white/15 bg-white/10 hover:bg-white/20 px-3 sm:px-4 py-2.5 text-xs font-semibold text-white backdrop-blur transition-colors cursor-pointer"
           >
             {copiedKey === 'CSS variables' ? <CheckIcon className="w-4 h-4" /> : <CopyIcon className="w-4 h-4" />}
             {copiedKey === 'CSS variables' ? 'Copied CSS variables' : 'Copy CSS variables'}
           </button>
         </div>
         {colors.length > 0 && (
-          <div className="mt-8">
+          <div className="mt-6 sm:mt-8">
             <div className="flex items-center justify-between mb-2">
-              <span className="text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Palette — click any color to copy its HEX</span>
+              <span className="text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Palette — tap any color to copy its HEX</span>
             </div>
             <div className="flex flex-wrap gap-2">
               {colors.map(color => {

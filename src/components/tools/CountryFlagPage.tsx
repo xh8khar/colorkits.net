@@ -69,7 +69,7 @@ export default function CountryFlagPage({ country, related }: CountryFlagPagePro
               ← All country flags
             </Link>
           }
-          hint={`These swatches come straight from the ${country.name} flag image above. After a shade that isn&apos;t listed? Pick any pixel and copy its HEX, RGB or HSL.`}
+          hint={`These swatches come straight from the ${country.name} flag image above. After a shade that isn’t listed? Pick any pixel and copy its HEX, RGB or HSL.`}
         />
       </section>
 

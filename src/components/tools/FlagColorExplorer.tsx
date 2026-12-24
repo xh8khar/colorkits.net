@@ -84,7 +84,7 @@ export default function FlagColorExplorer({ title, description, content }: FlagC
           media="flag"
         />
 
-        <div className="relative z-10 -mt-5 mx-2 sm:mx-6 mb-9 rounded-2xl border border-[var(--border)] bg-[var(--surface)]/95 backdrop-blur shadow-xl shadow-slate-900/5 p-3 sm:p-4">
+        <div className="relative z-10 mt-4 lg:-mt-5 mx-0 sm:mx-6 mb-8 lg:mb-9 rounded-2xl border border-[var(--border)] bg-[var(--surface)]/95 backdrop-blur shadow-xl shadow-slate-900/5 p-3 sm:p-4">
           <div className="flex flex-col lg:flex-row lg:items-center gap-3">
             <SearchField
               className="flex-1"
@@ -116,7 +116,7 @@ export default function FlagColorExplorer({ title, description, content }: FlagC
               <Link
                 href={flagCountryPath(selected.id)}
                 prefetch={false}
-                className="inline-flex items-center gap-1.5 rounded-xl bg-slate-900 dark:bg-white px-3.5 py-2 text-xs font-semibold text-white dark:text-slate-900 hover:bg-rose-500 dark:hover:bg-rose-500 dark:hover:text-white transition-colors whitespace-nowrap"
+                className="inline-flex items-center gap-1.5 rounded-xl bg-slate-900 dark:bg-white px-3.5 py-2 text-xs font-semibold text-white dark:text-slate-900 hover:bg-rose-500 dark:hover:bg-rose-500 dark:hover:text-white transition-colors max-w-full whitespace-normal text-left sm:whitespace-nowrap"
               >
                 View {selected.name} flag codes →
               </Link>

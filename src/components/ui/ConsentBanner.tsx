@@ -73,9 +73,9 @@ export default function ConsentBanner() {
       role="dialog"
       aria-modal="false"
       aria-label="Cookie consent"
-      className="fixed inset-x-3 bottom-3 z-[90] mx-auto max-w-3xl animate-fade-in rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-4 shadow-lift sm:inset-x-6 sm:p-5"
+      className="fixed inset-x-2 bottom-2 z-[90] mx-auto max-w-3xl animate-fade-in rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-3.5 shadow-lift sm:inset-x-6 sm:bottom-3 sm:p-5"
     >
-      <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+      <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
         <div className="flex items-start gap-3">
           <span className="hidden h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-rose-500/10 text-rose-500 sm:flex">
             <svg className="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -85,11 +85,10 @@ export default function ConsentBanner() {
               <circle cx="15.5" cy="12.5" r="1" fill="currentColor" stroke="none" />
             </svg>
           </span>
-          <div className="text-sm text-slate-600 dark:text-slate-300">
+          <div className="text-[13px] leading-snug text-slate-600 sm:text-sm dark:text-slate-300">
             <p className="font-semibold text-slate-900 dark:text-white">We value your privacy</p>
-            <p className="mt-1 leading-relaxed">
-              We use essential storage for your theme, and optional cookies for Google Analytics and advertising to improve the site.
-              You can accept or reject optional cookies, and change your choice at any time via{' '}
+            <p className="mt-0.5 sm:mt-1 leading-relaxed">
+              Essential storage keeps your theme; optional cookies power analytics and ads. Change your choice anytime via{' '}
               <Link href="/cookies/" className="font-medium text-rose-500 underline decoration-rose-300 underline-offset-2 hover:text-rose-600">
                 Cookie Policy
               </Link>
@@ -101,14 +100,14 @@ export default function ConsentBanner() {
           <button
             type="button"
             onClick={() => choose('denied')}
-            className="flex-1 cursor-pointer rounded-xl border border-[var(--border)] px-4 py-2 text-sm font-semibold text-slate-700 transition-colors hover:bg-[var(--bg-secondary)] sm:flex-none dark:text-slate-200"
+            className="flex-1 cursor-pointer rounded-xl border border-[var(--border)] px-4 py-2 text-[13px] sm:text-sm font-semibold text-slate-700 transition-colors hover:bg-[var(--bg-secondary)] sm:flex-none dark:text-slate-200"
           >
             Reject
           </button>
           <button
             type="button"
             onClick={() => choose('granted')}
-            className="flex-1 cursor-pointer rounded-xl bg-rose-500 px-4 py-2 text-sm font-semibold text-white shadow-sm shadow-rose-500/25 transition-colors hover:bg-rose-600 sm:flex-none"
+            className="flex-1 cursor-pointer rounded-xl bg-rose-500 px-4 py-2 text-[13px] sm:text-sm font-semibold text-white shadow-sm shadow-rose-500/25 transition-colors hover:bg-rose-600 sm:flex-none"
           >
             Accept all
           </button>

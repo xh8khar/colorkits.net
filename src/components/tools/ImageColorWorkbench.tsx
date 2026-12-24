@@ -126,9 +126,9 @@ export default function ImageColorWorkbench({
         {action}
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 p-4 sm:p-6">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 p-3.5 sm:p-6">
         <div className="lg:col-span-7 space-y-5">
-          <div className={`relative rounded-2xl border border-[var(--border)] overflow-hidden checkerboard flex items-center justify-center ${media === 'flag' ? 'p-4 sm:p-6 min-h-[220px]' : 'p-5 sm:p-8 min-h-[300px]'}`}>
+          <div className={`relative rounded-2xl border border-[var(--border)] overflow-hidden checkerboard flex items-center justify-center ${media === 'flag' ? 'p-3 sm:p-6 min-h-[170px] sm:min-h-[220px]' : 'p-4 sm:p-8 min-h-[220px] sm:min-h-[300px]'}`}>
             {imageError ? (
               <div className="p-8 text-center text-sm text-slate-600 dark:text-slate-300">
                 Could not load the image.
@@ -214,7 +214,7 @@ export default function ImageColorWorkbench({
 
         <div className="lg:col-span-5">
           <div className="rounded-2xl border border-[var(--border)] bg-[var(--bg-secondary)]/50 overflow-hidden flex flex-col h-full">
-            <div className="relative h-40 sm:h-44 checkerboard">
+            <div className="relative h-32 sm:h-44 checkerboard">
               <div className="absolute inset-0 transition-colors duration-150" style={{ backgroundColor: picked ? picked.hex : 'transparent' }} />
               {picked ? (
                 <div className="relative h-full flex flex-col justify-end p-4" style={{ color: readableText(picked.hex) }}>
